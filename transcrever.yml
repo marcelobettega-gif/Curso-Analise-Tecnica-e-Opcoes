@@ -1,0 +1,82 @@
+name: Transcrever lista no TubeTranscript
+
+'on':
+  workflow_dispatch:
+
+concurrency:
+  group: tubetranscript-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  transcrever:
+    if: ${{ github.ref_type == 'branch' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    permissions:
+      contents: write
+
+    steps:
+      - name: Obter arquivos do repositório
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: false
+
+      - name: Configurar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Instalar Playwright e Chromium
+        run: |
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Transcrever links pendentes
+        id: transcrever
+        run: |
+          status=0
+          python scripts/transcrever_tubetranscript.py \
+            --headless --perfil "$RUNNER_TEMP/tubetranscript-profile" || status=$?
+          if [[ "$status" == 10 ]]; then
+            echo "::warning::Lote parcial. Consulte transcricoes/pendencias.txt."
+          else
+            exit "$status"
+          fi
+
+      - name: Gravar TXT no repositório
+        id: gravar
+        if: ${{ !cancelled() && (steps.transcrever.outcome == 'success' || steps.transcrever.outcome == 'failure') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ -f transcricoes/pendencias.txt ]]; then
+            {
+              printf '### TubeTranscript\n\n'
+              head -n 1 transcricoes/pendencias.txt
+              sed -n '2 { /^Lote pausado\./p; }' transcricoes/pendencias.txt
+              printf '\nArquivos em `transcricoes/`.\n'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          git add -- transcricoes/
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Salvar transcrições do TubeTranscript'
+          gh auth setup-git --hostname github.com
+          git push origin "HEAD:$GITHUB_REF"
+
+      - name: Disponibilizar TXT se o push falhar
+        if: ${{ !cancelled() && steps.gravar.outcome == 'failure' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: transcricoes-tubetranscript
+          path: |
+            transcricoes/individuais/*.txt
+            transcricoes/transcricoes_compiladas.txt
+            transcricoes/pendencias.txt
+          if-no-files-found: ignore
