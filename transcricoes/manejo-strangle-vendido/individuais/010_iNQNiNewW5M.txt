@@ -1,0 +1,215 @@
+Manejo strangle vendido — vídeo 010/018
+Título — SHORT STRANGLE O segredo por traz de vender put e call ao mesmo tempo
+YouTube — https://www.youtube.com/watch?v=iNQNiNewW5M
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 105
+
+[0:00] Olá, aqui é o Víor, esse é o canal Eagle Educação e no vídeo de hoje nós vamos falar sobre vender call e ao mesmo tempo, se faz sentido fazer essa
+
+[0:08] estratégia, se vale a pena fazer essa estratégia. Sendo extremamente direto aqui, tem alguns cenários e que sim faz sentido fazer essa estratégia, tá? Essa
+
+[0:15] estratégia chama short strangle e é uma estratégia muito comum, né? É muito comum com opções. Geralmente o pessoal faz short strangle quando topa assumir
+
+[0:23] ação caso ela caia bastante ou topa entregar aquela ação que tem na carteira se ela subir muito. Isso é bem comum de acontecer, né? Digamos você tem lá, por
+
+[0:31] exemplo, sei lá, Itaúza, Itausa tá lá a R$ 11, você pensa: "Poxa, por 10 eu compraria mais Itaúza, por 12 eu entregaria um pouco da minha posição em
+
+[0:39] Itaúza". Então esse é um cenário bem eh comum assim em que as pessoas fazem short strangle, né? Ela vende uma lá
+
+[0:47] no 10, vende uma call lá no 12, pega um pouquinho de prêmio em cada ponta, mas a chance dela ser exercida é praticamente nula. E se ela for exercida, ela quer
+
+[0:55] assumir mais ações de Tausa depois de uma queda tão expressiva assim. E ela topa entregar também ações de Tausa depois de uma alta tão expressiva assim.
+
+[1:02] Mas o que vai acontecer é que lá, sei lá, nove em cada 10 meses, ela vai recolher o prêmio e ficar tranquila. um mzinho alguma das duas pontas vai estar
+
+[1:10] desafiada e aí ela vai rolar, ganhar mais prêmio, ver se poszinha aquilo ou então entregar mesmo a ação ou assumir mais ações. Então essa é uma estratégia
+
+[1:19] interessante, porque além de receber prêmios todos os meses e a maioria dos meses esses prêmios acabarem virando pó, né? O que vai acontecer que quando tiver
+
+[1:27] uma queda expressiva na ação, que é a hora, exatamente a hora que você tem que comprar mais ações, mas tá com medo, você vai ser obrigado a comprar as ações
+
+[1:35] porque você fez a operação short strangle. E o mesmo é o é verdadeiro, né? O contrário é verdadeiro. Quando a ação subir demais e chegar a hora de
+
+[1:43] entregar ação, mas você tá apegado e tudo mais, chegar a hora de entregar um pedacinho da sua posição ali, você vai ser obrigado a entregar esse pedacinho, porque você fez o short triangle, vendeu
+
+[1:52] a call lá em cima, né? Então isso vai fazer com que de uma forma razoavelmente saudável, você esteja sempre comprando depois de uma queda muito grande, esteja
+
+[2:00] sempre vendendo depois de uma alta muito grande. É lógico que você tem que ter parcimônia com isso, né? vai fazer numa posição que você topa a somia caso ela
+
+[2:08] caia, não vai vender demais e também vai fazer a venda de call com uma parcela da sua posição ali que você topa entregar caso ela suba, né? Não precisa
+
+[2:16] fazer com o 100% da sua posição. Bom, dito isso, vamos aqui pra tela do meu computador. Vou mostrar aqui algum exemplo de operação com Bova, tá? Você
+
+[2:25] tá vendo aqui na minha tela as opções de BOVA 11, beleza? BOVAVA 11 tá aqui, ó, R$ 138. Eu tô gravando aqui no dia 29. E se você olhar aqui, a gente tá olhando
+
+[2:33] as calls, né? Você pode pensar, por exemplo, se você tem bova na carteira, que você entregaria bova lá 150, ou seja, depois dela subir 10% num ex, né?
+
+[2:42] 150 é essa call aqui. Olha só, essa call ainda paga 45 centavos de prêmio, tá? É um prêmio razoável aqui para uma opção
+
+[2:50] que tá tão longe, né? Tá quase R$ 12, R$ 11 e alguns centavos acima do valor da ação hoje. Beleza? Então você poderia, por exemplo, falar com R 150 eu vendo lá 20, 30, 50% da minha posição de boba.
+
+[3:01] Você vai lá e faz essa vendinha de call e ao mesmo tempo, se bola cair lá para 130, eu quero alocar um pouquinho mais.
+
+[3:07] Então vamos olhar as puts aqui, ó. Você pode olhar a do 130 aqui, ó, que tá 35 centavos mais ou menos, e vender essa  aqui do 130. Então você vendeu uma
+
+[3:14] do 130, vendeu uma call do 150, entre 130 e 150, que é uma faixa de R$ 20, uma faixa bem grande, as duas opções
+
+[3:22] vão virar pó. Você vai continuar com bova na carteira, vai pegar esse prêmio, botar no bolso, reinvestir, comprar outra coisa, sei lá o que você vai fazer com esse prêmio usar, né? Não sei se B
+
+[3:31] desafiar um dos dois lados, você vai rolar ou então assumir ação ou entregar ação, dependendo de qual foi o lado desafiado, tá? E se você somar os dois
+
+[3:40] prêmios, né, 45 com 35 dá 80 centavos, que é bastante prêmio, né? Zero quase, vamos lá, 0,7% do valor da ação, alguma
+
+[3:49] coisa próxima disso, tá? Parece pouco, mas 0,7% em 1 mês, com a probabilidade tão baixinha de ser exercido é um prêmio
+
+[3:57] simplesmente absurdo, tá? Vamos aqui agora pro Eagle System, que é um sisteminha que a gente usa aqui para acompanhar as opções, para simular
+
+[4:06] estruturas, né, para fazer várias coisas aqui. E eu vou mostrar para vocês a simulação dessa estrutura. Então vou aqui no meu simulador do Eagle System,
+
+[4:13] vou botar aqui Bolva 11 pra gente ver como é que ficaria esse short strangle.
+
+[4:17] É uma posição de duas pernas, então vou adicionar outra perna aqui. Vão ser duas vendas, então vou vender uma call e eu vou vender uma também. Eu vou botar 1000 aqui, só para ficar mais didático.
+
+[4:28] E o vencimento é outubro, né? Porque o de setembro já tá muito, muito próximo. E aqui eu vou selecionar os strikes.
+
+[4:34] Então eu vou vender uma call lá do 150, né, que foi o que a gente acordou aqui no vídeo. E eu vou vender uma aqui do 130, né, também que foi o que a gente
+
+[4:44] combinou aqui no vídeo. Então os valores estão lá, né, 45,34.
+
+[4:48] Como a gente tá fazendo 1000, receberia ali R$ 790 nessa brincadeira aqui. E aqui embaixo a gente vê o gráfico da estrutura, né? Olha só como a gente tem
+
+[4:56] uma faixa gigantesca aqui em que a gente teria o lucro máximo que é R$ 790.
+
+[5:00] Quando passa ali do R50 esse lucro vai diminuindo, né? Porque aqui ele não tá considerando que você tem ação, mas o que aconteceria na prática é você
+
+[5:07] entregar a ação pro R$ 150 e ficar com R$ 790 no bolso. E aqui para baixo também seu resultado vai ficando negativo porque a ação caiu muito, você
+
+[5:15] assumiu mais ações, né? e ela tá lá desvalorizada na sua carteira, então você começa a ter prejuízo. Aqui na prática, o que aconteceria é você mantém
+
+[5:22] os R$ 700 no seu bolso, R$ 790, e assume ações ali por R$ 130. Beleza? É basicamente isso que aconteceria no dia
+
+[5:29] do vencimento. Mas perceba quão grande é esse intervalo, né? Do 130 até o 150.
+
+[5:35] Simplesmente isso tudo vira pó. Você bota R$ 790 no bolso, vai fazer um aporte, vai fazer qualquer coisa que você quiser aqui com esse dinheiro.
+
+[5:42] Imagina isso mensalmente, né? fazendo isso mês a mês. Olha só, para você ter uma noção, né, o quão raro é você ser
+
+[5:49] exercido num caso desse, né? Tem uma ferramenta aqui no ecosystem que é a variação mensal, a ferramenta nova que a gente soltou aqui recente. Então, vou botar a BOVA 11 aqui para vocês verem.
+
+[5:58] Vou botar o período máximo que a gente tem de 10 anos e ele vai me dar as variações mensais do BOVA nos últimos 10 anos aqui, né, nesse quadrinho pra ação
+
+[6:06] de 138 para 150 é aproximadamente 10%, né? Vou arredondar para 10% aqui. Então, se eu colocar 10% aqui, ele vai me dizer quantos meses BOVA variou acima de 10%.
+
+[6:16] Ó, nos 128 meses analisados, que é a quantidade de dados que a gente tem, só ve teve uma variação de mais de 10%.
+
+[6:23] Isso é 7% do nosso universo amostral aqui, tá bom? E olha só que interessante, né? Os períodos em que isso aconteceu. É, a última vez que
+
+[6:31] aconteceu foi aqui em novembro de 2023, que subiu 12%. com 12%, convenhamos, ainda ia ganhar uma rolagem bem gorda
+
+[6:38] aqui nessa call, pelo menos mais uns dois meses aqui, né? Novembro e dezembro ia dar uma rolagem bem gostosa aqui dessa call, né? Recebendo bastante
+
+[6:46] prêmio. E depois, né, a ação no início de 2024 passou alguns meses caindo.
+
+[6:50] Então, tem uma chance razoável de você ter passado aqui uns se meses rolando essa call, recebendo ali um prêmio bem gordo para rolar essa col, né, algo
+
+[6:57] próximo de 1%, e no final ela ainda ter virado pó, tá? Porque passou alguns meses caindo aqui, tá? Mas não dá para saber ao certo isso aqui, né? Mas é uma
+
+[7:05] probabilidade muito alta disso ter acontecido. As outras vezes em que teve uma alta tão grande foi aqui em 2020, na pandemia, ó, a gente teve 3 meses de
+
+[7:13] queda muito forte aqui, depois teve 2 meses que passou 10%, tá? A gente teve 4 meses muito forte aqui, né? Aqui provavelmente você não estaria vendendo
+
+[7:21] call, né? Porque foi aquela época em que a bolsa mergulhou e depois voltou em ver, né? Você não ia vender call lá no mergulhão, né? Você tava provavelmente pensando em vender Putin, em comprar
+
+[7:29] ação, sei lá, porque a bolsa tava caindo muito forte, né? E depois a outra vez foi em novembro de 2020. A bolsa também ainda estava bastante barata nesse
+
+[7:38] período aqui. Ela subiu 14, né? Então provavelmente você conseguiria rolar.
+
+[7:41] Depois subiu sete, aí eu já você devia conseguir rolar com alguma dificuldade, aí depois teve dois meses fortes de queda aqui. Então tem uma chance ainda
+
+[7:49] de você ter conseguido pozinhar essa essa opção ou então ter passado aqui alguns meses rolando e recebendo bastante prêmio também, né? Não sei o
+
+[7:57] que teria acontecido, mas provavelmente daria para ter feito isso aqui nesse período, né? Porque a Call tem uma rolagem muito mais fácil, né? Você
+
+[8:04] consegue geralmente rolar recebendo pelo menos CDI. As outras vezes foi aqui janeiro de 2019, mas perceba, foi
+
+[8:11] praticamente 10%, então você conseguiria ter rolado e no mês seguinte provavelmente teria virado pó essa call.
+
+[8:17] Então mais um mês aí é em que você teria se livrado, né, de ter que entregar a ação. Depois foi aqui em 2018, ó, foi
+
+[8:24] 10.8%, tá? Provavelmente daria uma boa rolagem aqui uns 3 meses também. E aí lá em maio você se livraria dessa posição,
+
+[8:32] né? Você posenharia essa call porque teve uma queda forte aqui. Depois a gente teve 2016 aqui, ó. 2016 foi um ano em que a bolsa tava num fundo muito
+
+[8:40] forte. Dificilmente você estaria vendendo call aqui, tá? Eu imagino, pelo menos, tá? Mas aí teve esse período, teve esse período aqui em 2016 também e
+
+[8:47] teve esse outro período em 2016 também, tá bom? Então essas foram as vezes em que subiu mais de 10%. É bem difícil disso acontecer. E se a gente for pensar
+
+[8:55] de do 138 pro 130, que é a outra, o outro cenário em que você desafiaria a sua naquele caso, vamos arredondar
+
+[9:03] que seria uma queda de 7%, né? É um pouquinho menos, eu acho. Vamos botar 6% para ser um pouquinho mais justo. Olha só, apenas em 12 ocasiões, nesses 10
+
+[9:11] anos, essa seria desafiada, tá? E também em períodos muito complicados, né? Covid, tá? Aqui eh depois 2021 foi
+
+[9:19] um ano bastante volátil também. Eh, tivemos aqui 2023, olha só, 2022 aqui duas vezes. Então, teve alguns períodos
+
+[9:27] que a seria desafiada, beleza? Mas são 9% dos casos, ou seja, você teria que assumir novas ações de Bolba 11
+
+[9:36] apenas 9% das vezes. Boa parte aqui você conseguiria rolar recebendo também e talvez até posinhar sua posição, né? Por exemplo, essas aqui de 2015, ó, você
+
+[9:44] conseguiria poshar essa aqui, provavelmente, tá? É, essa aqui não sei, talvez não, mas essa aqui você conseguiria pohar nos meses seguintes,
+
+[9:52] ó, se tivesse enrolado. Essa aqui talvez também, né? Porque depois de duas quedas veio uma alta muito forte aqui, então talvez você poinharia essa a de
+
+[10:00] 2020 sem chance, né? Essa aí ia acabar assumindo. É, mas o fato é que muitas vezes, olha só, essa aqui de 2001 você ia pohar no mês seguinte. Então, eh, às
+
+[10:09] vezes que isso aconteceu, algumas vezes você teria rolagem e algumas vezes você conseguiria apenhar, nas outras você realmente teria que assumir a ação. Isso acontece mesmo. Beleza? Só que você
+
+[10:17] assumiria depois de uma grande queda, depois de passar vários meses, olha só, 2019, você vai passar o ano inteiro recebendo prêmios sem ter que assumir
+
+[10:24] nem entregar a ação. Então, assim, 2020, né, provavelmente você venderia muita  daqui pra frente, né, porque a bolsa tinha caído bastante, então ia passar o
+
+[10:33] resto do ano ali recebendo prêmios gordos também. Olha só esses últimos 1 ano e meio, ó. Nenhuma das vezes essa  daria exercício. Você estaria lá um
+
+[10:40] ano e meio recebendo prêmio ali, todo mês ali, né, engordando ali a sua carteira. Então, todas essas coisas, né, diminuem bastante o risco dessa
+
+[10:49] operação. Então, faz sentido vender a call e a nesses cenários aqui fazem em que você assumir a ação depois de uma grande queda ou entregar as ações que
+
+[10:57] você tem depois de uma grande alta. Nem sempre é o caso. Tem ação que tá muito cara e mesmo que ela caia 10% você ainda não está disposto a assumir. Tem ação
+
+[11:05] que tá tão barata que mesmo que ela suba 10, 15% você ainda não está disposto a entregar. Então nesses casos você não vai fazer o short strangle. Mas nos
+
+[11:13] casos em que se a ação cair ali ou subir dentro de intervalo de mais ou menos 10% em cada lado, você consegue aplicar esse tipo de estratégia. O short strangle. O
+
+[11:22] short strangle é uma das estruturas que está lá no meu curso, a comunidade pinga pinga. É um curso focado em você fazer
+
+[11:31] renda com opções de uma forma rápida, serena, segura, objetiva, tá? Então é um curso que você vai ter acesso durante um ano lá às aulas gravadas e eu não te
+
+[11:39] enrolo, né? Eu não sou prolixo. Eu vou te dar exatamente o que você precisa para fazer renda com opções, utilizando a carteira que você já tem. Beleza? É
+
+[11:49] simples, rápido, didático. Eu tenho certeza que vocês vão gostar muito. E além das aulas gravadas, tem um grupo de alunos, né, em que a gente troca ideia, tira dúvidas, compartilha nossos
+
+[11:57] conhecimentos lá dentro do grupo e também outras parcerias bônus, né? Tem assessor lá dentro que tem as melhores taxas para você operar opções, tem um
+
+[12:05] monte de parcerias legal, planilha para você e acompanhar os seus investimentos.
+
+[12:10] Então, tudo isso tá lá dentro da comunidade pinga-pinga. Se eu fosse você, eu entraria. Ela custa hoje menos de R$ 60 por mês, tá? Então é muito,
+
+[12:19] muito barato. Provavelmente você retiraria isso do mercado aqui, simplesmente fazendo essas operações básicas e simples aqui com opções. E o conhecimento fica pra vida toda, né?
+
+[12:29] Então não é só e esse período que você tá lá, você vai levar esse conhecimento pra sua vida, beleza? Se você gostou dessa plataforma que eu mostrei aqui também, ela é o Eagle System, beleza?
+
+[12:38] Você pode assinar o Eagle System e usar ele aqui também. Tem diversas ferramentas para você acompanhar o seu histórico, fazer gráficos ali, eh, para
+
+[12:45] ver a sua performance, né? é montar estruturas, simular estruturas, é ter avisos no Telegram para quando as suas
+
+[12:52] estruturas se mexerem, né, ficarem ITM, ATM, para você desgrodar da tela e poder relaxar um pouco. Então, tem diversas ferramentas interessantes aqui no Eagle
+
+[13:01] System. Se eu fosse você, eu também usaria os links aqui embaixo para entrar e se cadastrar. É extremamente barato e eu tenho certeza que você vai gostar
+
+[13:08] bastante, assim como as centenas de usuários que nós temos lá hoje. Se você gostou dessa estrutura, eu tenho certeza que você vai gostar. Nesse outro vídeo aqui em que eu mostro é umas
+
+[13:17] potencializações, né? Algumas estruturas você pode fazer para potencializar as estruturas básicas de renda com opções.
+
+[13:24] Clica nesse vídeo aqui e você vai conferir lá essas outras estruturas. Foi um grande prazer gravar isso aqui para vocês. Eu te vejo dentro de uma das
+
+[13:31] minhas turmas, dentro do Eagle System ou eh no próximo vídeo. Grande abraço.

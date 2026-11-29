@@ -1,0 +1,143 @@
+Manejo strangle vendido — vídeo 004/018
+Título — 10k long put options sold! Short strangle BOVA11 options to reduce risk.
+YouTube — https://www.youtube.com/watch?v=V4fICEowxx8
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 69
+
+[0:00] Estou vendido além do que eu estou acostumado em de certa forma longa, né? Esse é um problema recorrente. Um aluno tirou uma dúvida,
+
+[0:08] passou uma dúvida para mim em relação a isso. Eu achei legal compartilhar e principalmente para destacar, né, alguns
+
+[0:14] pontos em relação a a vamos botar assim, a espera a não se movimentar e também a aproveitar a direcionalidade.
+
+[0:25] Então, como eu já havia falado há muito tempo atrás que eu tinha uma ideia de começar a ensinar as opções por design patterns, né, que é uma uma forma de eh
+
+[0:34] resolver problemas na parte de informática. Então, achei que é legal fazer esse esse esse vídeo com relação a
+
+[0:41] esse problema. E aqui, o aluno, tá, ele tá com problema que ele quer resolver, que ele tá vendido, tá? Ele tá vendido em 10 kg de X2. X2 é a bóva, tá no 180.
+
+[0:54] Bóva 180 para dezembro de 2026. Beleza? Então, basicamente esse problema. Esse é um problema recorrente.
+
+[1:04] Eh, anotem, prestem atenção nisso que eu vou falar agora, tá? Que é sempre importante. Normalmente, quando vocês passam para mim, né, eh, ah, gafa, o que
+
+[1:12] que eu faço aqui? Não, não é o que que eu faço aqui, simplesmente, tá? Eh, aqui é um, cara, a gente sabe que a gente trabalha de uma forma didática. preciso
+
+[1:19] entender a mane o que que tá pegando às vezes na na nossa mente, né, na mente de vocês. Então eu sempre falo, ele fez isso, por isso que eu acho interessante
+
+[1:28] até compartilhar com vocês. Poxa, passa o que que você está pensando em fazer, porque aqui é um educacional, então não é, eu vou chegar, faz isso, não, não vou
+
+[1:35] falar isso. Eu eu só tô tentando eh abrir a mente para que ele tome as melhores decisões, tá? Então, não é uma
+
+[1:42] coisa eh estanque que vai ser sempre a resposta vai ser igual, mas do ponto de vista que eu tô falando, né, que essa
+
+[1:50] essa questão do design pattern, né, não gosto muito desse nome não, mas acho acho interessante essa filosofia foi
+
+[1:58] feita durante um tempo na parte de informática, tá? Padrões de de design, ou seja, para problemas recorrentes, soluções,
+
+[2:07] soluções, arquiteturas de soluções recorrentes, tá? Basicamente o que aconteceu aqui foi o seguinte, ele tá
+
+[2:13] vendido, né, em 10 x2. Beleza? Vou colocar aqui [limpando a garganta] eh
+
+[2:19] básic a cotação desse vídeo, tá? Esse vídeo não quer dizer que ele ele é temporal, ele chega a ser atemporal,
+
+[2:27] desde que você compreenda que algumas coisas têm que ser ajustadas. Ele tá vendido em 10 x2, que o strike, o strike
+
+[2:35] é 180, tá? E o vencimento é dezembro de 2026.
+
+[2:42] Na data que a gente tá estudando esse vídeo, olha só como é que eu tô botando aqui, ó. Strike. Aqui é o vencimento,
+
+[2:49] beleza? E a data de hoje que eu tô gravando o vídeo 3 de maio, beleza? É um domingo, meia, tá? E a bóva fechou no dia 30 de abril a 18409.
+
+[3:03] Essa foi a cotação da bóva. Ou seja, há uma preocupação eh considerável, beleza, de estar nesta
+
+[3:11] posição e o mercado vi começar a dar batidas para baixo. Qual que é batida?
+
+[3:16] Você falar assim: "Ah, o mercado cair 5%, depois de subir bastante do jeito que subiu, se ele cair 5%, a gente tá falando o mercado vira assim a 174.
+
+[3:27] E nessa data, a cotação desta desta X2, a cotação da X2 no dia 30 de abril, tá?
+
+[3:34] Isso é importante. A gente ter essa referência. Tava R$ 8.
+
+[3:39] Vamos lá. Aí, eh, a situação que ele passou para mim foi o seguinte: "Olha, Go, eu tô querendo, tô achando que tô
+
+[3:46] uma posição consideravelmente pesada aqui, tá? Eu tô querendo baixar, eh, eliminar, eliminar essa quantidade para
+
+[3:54] ir para uma quantidade mais tranquila, né? E como padrão que a gente às vezes esquece, uma ferramenta que a gente
+
+[4:01] costuma utilizar para fazer limpezas de quantidade, tá? É o quê? É um strângle vendido. É um estrango vendido. E dito
+
+[4:10] isso, ele colocou: "Olha, se a gente tá em dezembro, né? Aí vai depender muito da da da habilidade das pessoas. A gente
+
+[4:18] tá operando opções de dezembro. Então assim, normalmente quando a pessoa assiste um vídeo desse, ela começa a levantar questões que, ah, não tem book, não sei o quê. Não, não. Se você tá
+
+[4:26] levantando essas questões, cara, assiste a Venda Coberta Dupla, assiste os vídeos, começa a operar, assina lá o canal Sala Gafetos Derivativa, a área da
+
+[4:35] Sala Gafantes derivativo, participa das aulas, que são duas aulas por mês, não fica perdendo tempo eh às vezes com
+
+[4:43] coisas que você deduz, coloca no comentário e acha que vai resolver. Não, não vai resolver, galera. É, é questão
+
+[4:50] de tempo, é questão de assistir a aula, é questão de estar interagindo comigo, né? Eu falo assim: "Ah, mas eu gosto de ter grupo de 1 milhão de alunos. Não é
+
+[4:58] bom, é bom, mas cara, não é tão que às vezes o povo não sabe o que tá falando e bom, enfim, eu vou ficar nesse método.
+
+[5:05] Estrango vendido é uma ferramenta que a gente costuma utilizar. E a sugestão que ele pensou foi o seguinte: "Olha, Gafa,
+
+[5:11] para fazer a recompra, né, a recompra dessas, ele para ele recomprar esses 10
+
+[5:18] kg de X2, eu poderia, ele poderia vender
+
+[5:23] poderia vender 2 kg, 2 kg de L 190,
+
+[5:30] X199, strike aqui é 200. OK, beleza? Tá.
+
+[5:37] Show para aqui e fala: "Olha, isso aqui é bom para a sua preocupação, né? Para a sua preocupação com os 10 kg de X2.
+
+[5:48] Excelente. Você reduz consideravelmente a sua exposição, tá? Isso é importante a gente observar. Por qual o no que a
+
+[5:56] gente tem aqui? O no que a gente tem aqui é um no 180 x 10.000, tá? É um no
+
+[6:04] considerável. 180 x 10. E aqui a gente teria um de quê? Para cima de duas vezes
+
+[6:12] eh 184, né? Que é, se você olhar para L 190 para cima você tem um no de du 184 e
+
+[6:20] para baixo você tem um no de duas vezes 200, né? Se você olhar X199 que é duas vezes 200
+
+[6:28] para baixo, ou seja, é absurdamente menos exposição na parte da tá?
+
+[6:35] Bom, dito isso, show de bola. Falei: "Olha, isso aqui tá legal de ser feito, de ser pensado, porque você reduz
+
+[6:42] consideravelmente a sua exposição, mesmo que eu não tenha posição nenhuma,
+
+[6:48] tá bom? Aqui, pessoal, eu eu falo o seguinte: "Olha, acabou, acabou, entendi, joguei assim". Ah, mas não, não
+
+[6:58] tem essa. Se o mercado subir se o mercado cair, cara, eu tô tirando o risco, tô tirando o risco, tá? E o objetivo é esse. Você não vai eh entrar
+
+[7:07] no mercado que você tá com dúvida de perguntar como é que eu resolvo isso. E você vai querer falar mais se o mercado
+
+[7:16] subir mais ou não. Acabou. Acabou a aula assim. Eh, voltando a gravar vídeos, basicamente eu poderia falar: "Cabou
+
+[7:24] aqui". Beleza? Bom, vou agora explicar um pouco mais. A gente vai desenvolver,
+
+[7:30] né, uma uma lógica, uma ideia. aqui que eu vou, como eu falei, eu eu tendo a
+
+[7:37] fazer o canal aos poucos, né? Não consegui, não tô dando conta das pessoas, da maneira que eu apoio as
+
+[7:44] pessoas. Então, à medida que isso vai acontecendo, vou tendo que mudar a dinâmica de assinatura do canal. Então, essa parte daqui paraa frente eu vou
+
+[7:52] explicar com maior eh maior eh maior detalhe, né? esse ponto.
+
+[7:59] Olha, resolvi o risco. Agora vamos dar um passo à frente. Fica para pessoal que é da sala gafa, tá? Vamos dar um passo à
+
+[8:06] frente para discutir eh o como eu posso aproveitar, né, para não fazer todo o
+
+[8:15] movimento de uma vez e por que isso é interessante essa questão da direcionalidade. Bom, então pronto à frente, beleza? Que que eu quero dizer?
+
+[8:24] Bom, isso aqui encerra. Assin se inscreva no canal, assinam. Obrigado por terem algumas mensagens aí de volta. No cabando, não tô conseguindo voltar a
+
+[8:32] gravar vídeo para aberto. Vamos agora para a próxima parte do vídeo, tá? Eh, a próxima parte do vídeo de repente um
+
+[8:40] pouquinho, eu queria falar o seguinte: "Olha, ok, entendi, Gafa, agora eu quero entender a
+
+[8:48] sua proposta que você falou de, olha, você pode não fazer tudo de uma vez e aproveitar direcionalidade. Para isso,
+
+[8:56] eu vou precisar de alguns eh conceitos que a gente vai sempre revendo nas nossas aulas, beleza? M.

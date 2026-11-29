@@ -1,0 +1,397 @@
+Manejo strangle vendido — vídeo 013/018
+Título — Operação da Semana com o Strangle Long Put em Bova11 que virou ronca! Rolagem na prática.
+YouTube — https://www.youtube.com/watch?v=C1c_Ujf4reY
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 196
+
+[0:00] Retorno de áudio. OK. Espero que esteja. Deixa eu ver aqui. Eu mesmo ver.
+
+[0:07] Deixa eu Ah, vai fazer o barulho aqui na hora que para começar o som.
+
+[0:11] Vamos trabalhar. Ã, tá? Deixar uma folha aqui de roteiro.
+
+[0:19] Beleza. É, o som tá passando. Vamos embora. Qualquer dúvida deixe nos comentários.
+
+[0:25] Tenho até mais ou menos uma hora nessa live. Depois eu vou fazer uma live logo em seguida, que é a mesma live, só que é
+
+[0:32] uma parte exclusiva para membros, então vai ser redirecionado automaticamente.
+
+[0:36] Aí na hora, na primeira apresentação, eu vou fazer com todo mundo, depois fecho para membros depois que acabar a apresentação, né, essa essas operações.
+
+[0:46] Bom, deixa só me derrubar café que tá perigoso aqui.
+
+[0:51] Seguinte, pessoal, eh o que que eu vou fazer hoje, tá? A primeira coisa, o vídeo, o último vídeo ser vocês entrarem na área do canal. É, a gente tá operando
+
+[0:59] aqui o que a gente planejou no dia anterior, ontem, naquele último vídeo, tá? Então, na área aberta tem lá o
+
+[1:06] último vídeo. Hoje é dia 22 de setembro, então o vídeo de ontem, dia 21 de setembro, que foi a noite que eu transmitir com vocês. Então, a gente vai
+
+[1:14] fazer, deixa eu botar aqui, fazer o roteirinho aqui com vocês, tá? Aqui. Ah, deixa eu botar a câmerazinha até a hora que ela parar aqui. Tá certo? Essa
+
+[1:23] câmera chega para cá, esse papel chega para cá. E vamos lá. Então, basicamente, eh, eu vou fazer aquela a operação, né?
+
+[1:32] A gente vai executar a operação da semana. Fala, Eric, certinho? A semana que é da jornada do milhão que esse ano
+
+[1:40] deu errado, tá? A semana que é jornada que virou ronca, né? Que virou ronca natural. Fala, Marcelo, tudo bem? Virou ronca.
+
+[1:50] Depois eu vou fazer a operação que é é ela está mensal, né? Que é a
+
+[1:58] operação em que já estávamos. Eu me joguei numa ronca, eu vou só fazer a rolagem dela. Então esse vídeo é bem prático, tá? E se me perguntarem, Gafa,
+
+[2:06] você começou também uma uma umas operações com Itaúza. Bom, fala, Vinícius, você começou umas operações
+
+[2:13] com Itaúza e agora, garfa? Bom, é essas operações de Itausa também elas não são ela, só para botar aqui, mas só para vocês saberem, a operação que o Itaú é
+
+[2:22] uma operação de holder, tá? Uma funcionalidade holder. Então eu criei, tô tentando usar a aba cursos do YouTube. Então, basicamente tem dois, um
+
+[2:31] vídeo um, vídeo dois, que foi uma explicação e a execução, e o vídeo três agora eu falando sobre o que é funcional, tá? Esses vídeos estão lá, se
+
+[2:39] não tiver na aba cursos, ela vai est espalhada lá na aba playlist, porque que o YouTube tá fazendo? Ele tá me jogando para jogando meus cursos para ab
+
+[2:46] playlist, mas ok, a gente vai negociar e depois eu converso com os caras do YouTube. Vale a pena fazer booster, sim, mas eu não estou fazendo operação eh que
+
+[2:55] a gente não tenha conversado antes, tá, Vinícius? Então, basicamente o que que acontece? É lógico que vale a busta horizontal, mas o mercado, eu tô
+
+[3:04] mostrando aqui para vocês uma coisa até que eu partilho lá na sala gafonota o quê? a própria operação, ela vai se conduzindo para queimar intrínseco. E
+
+[3:12] depois mais tarde a ideia é fechar um processo. Então, depois de seis meses a gente fez operações, conversamos ontem, dado um processo com o strungle, a gente
+
+[3:21] vai entrar, eu pretendo entrar com booster até mais ou menos o final do ano. Acho que dá pra gente se divertir com isso também. Booster horizontal de
+
+[3:28] puto, em que eu estou, não estou nem com estrango, estou com uma call. Mas dito isso, valeu pelas perguntas. Vamos para
+
+[3:35] as operações, tá? Basicamente, quais são as operações que vão ser executadas aqui, tá bom?
+
+[3:42] Essa discussão que a gente fez ontem, beleza? A gente fez a previsão eh da BOVA, toda semana a gente tá fazendo a previsão. A gente fez a apuração do
+
+[3:49] caixa, tá? No outro vídeo, tá? Tem ensinamentos lá. Lá eu ensinei para vocês, né, essa ideia de como é que a gente pode se manter tranquilo com as
+
+[3:57] operações, né? Então, é, poxa, você já tá aqui, onde que eu tô? Que que eu tô me arriscando a mais? Que que eu tô me arriscando a menos, né? Temos que tomar
+
+[4:05] cuidado, quem já veio aplicando a a quem já vem estudando a playlist, temos que tomar cuidado que às vezes uma operação coberta ela pode eh isso nem nem discuti
+
+[4:14] muito porque ela uma operação de trava, por exemplo, ela pode levar você a ter uma sangramento muito pesado, tá?
+
+[4:22] sangramento enrolagens semanais, mas não vou entrar nesse mérito. E aí hoje eu tinha planejado essa execução aqui, que é recompra da posição anterior.
+
+[4:31] Então essa posição que a gente tá aqui, né, essa posição que a gente tá aqui, eu só vou recomprar ela, só que dessa vez
+
+[4:38] eu vou abrir um pouco a asa do estrango, né? Não é o não é o que eu gostaria de fazer, mas a gente vai abrir e a gente
+
+[4:46] mostrou situações, possibilidades de abrir essa asa, tá? O plano eu coloquei que é para 142 W1, tá? Eh, mas com uma
+
+[4:54] redução de tamanho. Beleza? Pra gente observar. Eu falei antes de antes de aplicar o booster, Vinícius até para falar isso, a gente não sabe às vezes, a
+
+[5:03] gente não, a gente não sabe às vezes nem gerenciar os lotes, porque a própria gestão de lotes, o pessoal da sala gaf
+
+[5:11] sabe, própria gestão de lotes já resolve o nosso problema, né? Já é possível resolver o meu problema com o próprio strangle. Então a gente não sabe nada
+
+[5:19] ainda de strangle e já quer meter um booster que se der certo, beleza. E aí aprendeu, né? Então essa o problema e se der e se você aplica um booster, o
+
+[5:28] mercado despenca e você começa a ter rolagem negativa na na [ __ ] Aí você não sabe o que fazer com a call porque você ficou com medo porque caiu demais. Você
+
+[5:35] vai vender call, não vai subir. Começa uma série de expectativas, a aplicação do booster que deixa a gente na mão, tá?
+
+[5:42] Então bora é ver aqui agora a o profit, né? pra gente poder executar as operações. Tem uma bagunça aí que vocês
+
+[5:51] vão ver, mas é, aconteceu, né? Ficou, eu não encerrei a ordem sem querer ontem.
+
+[5:56] É, dá errado. Eu acabou que eu comprei hoje uma bodegada de bóba, que não tinha nada a ver com comprar e depois eu faço operação para bater isso aí. Bom, então
+
+[6:04] vou botar aqui, né? Vou compartilhar já já a tela. Só preparando aqui pra gente.
+
+[6:09] Vou deixar aqui. Deixa eu compartilhar agora. Beleza. Hum.
+
+[6:22] Pera aí. Tela inteira. Não, essa aqui. Beleza.
+
+[6:26] Deixa eu fechar essas bodegas aqui e vamos trabalhar, né? Vou fazer primeiro a ponta da venda e depois eu faço a
+
+[6:34] ponta da conta da compra. Vou deixar só duas. Fala, Eric. Valeu pelo pelo like.
+
+[6:39] Vou deixar só as duas aqui, tá? Só primeiro só a venda. Então, eu falei que ia vender eh J126 W1 e 142, ou seja,
+
+[6:49] estou abrindo o meu estrango, né, 126W1, estou abrindo o meu estrango ainda mais.
+
+[6:57] Isso necessariamente não é um problema.
+
+[7:00] Eh, a gente já tem coletas de situação de rolagem, que são aquelas ferramentas que eu falo também. Eu acabei ainda não falando nos últimos
+
+[7:09] dois vídeos, mas na playlist completa tem. Então, basicamente, e como forma a gente pode ver, a bóva deve ter, deve est caindo. Não olhei a cotação da bóva.
+
+[7:17] Deixa eu olhar agora então cotação da bova.
+
+[7:21] Bova 11. Bova deve ter caído, que deve ter melhorado, né? Vai melhorar o resultado que a gente vai ter aqui.
+
+[7:27] Realmente caiu, já tá no 141. O que me leva até assim, eh, aí vamos lá. Tem o planejador, tem o pessoa que executa, o estrategista e tem o operador.
+
+[7:38] Aqui eu poderia até trocar, né? É isso. A gente tem que conversar de novo.
+
+[7:41] Superfí. Eu poderia até trocar, deixar de fazer a 142 e fazer a 140, porque as coisas melhoraram pro meu lado, dado que
+
+[7:48] a bóva caiu. Só que se o estrategista não planejou isso, se ele não deixou orientado, cara, era para você, se se
+
+[7:56] acontecer isso, você pode bater de baixo. Por quê? Porque nem todo estrategista sabe o quanto que vai mudar o valor da para quanto vai a V140 W1.
+
+[8:05] Então ele fala: "Pô, às vezes não, se a bó bater em sair desse patamar e for para tal, a V140 W1, ela vai para em torno de, sei lá, eh, tá aqui 065, tá?
+
+[8:15] Então, se o estrategista já sabe, ele pode, olha, se acontecer isso, você pode ir para baixo. Agora, se o estrategista não fala nada, então vamos seguir o que o estrategista falou: "Sou um operador
+
+[8:23] do dia seguinte, a gente fez o plano ontem, sou operador do dia seguinte".
+
+[8:26] Tá? Então, esse tipo de coisa, a gente vai circularizando. Já falei sobre isso, pessoal, que já tá mais tempo no canal, mas eh até pessoas perguntam: "Como é
+
+[8:34] que eu fico? Como é que eu estudo o canal, cara? Começa, pega um ponto, a partir de hoje vou assistir todos os vídeos que vou lançando, né? E vai assistindo. Toda semana tem vídeo, você
+
+[8:42] pega ali e vai assistindo que os temas vão voltando. Então você assiste o daqui pra frente, você se mantém em dia e você escolhe alguma playlist para ir
+
+[8:50] retomando assuntos, que é muito bom porque na hora que eu retomo um assunto como esse que eu tô falando agora, né, do perfil do estrategista, perfil do
+
+[8:57] operador, você já puto no outro vídeo, pô, legal que ele falando isso de novo, tá? né? Então é uma é uma forma de aprendizado que eu tento trazer aqui
+
+[9:06] para o YouTube, né? Não é do jeito que eu o melhor dos mundos. Beleza? Então vamos pra operação. OK? Então aqui eu vou bater 250. O estrategista não falou
+
+[9:14] nada sobre a bova cair. A gente vai e mete bronca, tá? Boto aqui e boto 250 aqui, tá? Na 142 W1, que foi a previsão
+
+[9:23] de ontem, do vídeo de ontem. Então aqui, beleza, tá? As duas. Vou baixando os preços aqui, né? Baixão, pegou lá, pegou
+
+[9:30] aqui. Pronto. Então tá executado. Tendo executado as duas operações, agora eu vou fazer as recompras, tá? Vou projetar
+
+[9:38] aqui as recompras. Bova e 126 W4. E aqui BOVA o 136W4.
+
+[9:47] Beleza. Essa aqui dá até dor no coração de de limpar, né? Mas ok, a gente não tem jeito. Tem que tem que limpar essa essa bodega, né? Não faz sentido ficar
+
+[9:56] exposto numa situação que é não vai chegar lá, mas não vai chegar, mas também não vale não vale a pena ficar exposto, né? Vamos botar aqui boba esse
+
+[10:04] preço. E aqui é 250, 15,84, tá? E vamos só mexer na de cima,
+
+[10:12] porque a de baixo ela naturalmente se bobear até o final do dia pega. Ó, alguém deu uma puxada para cima. Beleza, aqui pegou, acabou, tá? Então, coloco
+
+[10:21] aqui os dados já para deixar pra próxima semana. Aqui foi uma compra de 15,91.
+
+[10:29] Putz, eu esqueci de de ajustar aqui o planejado, né? Era para vender só 240, não 250. Bom, eu vejo que eu faço com
+
+[10:37] essa grana, tá? Aí já fica aqui para vocês. Quando o operador erra e que você puxa a orelha dele, ele vai puxar o telefone aqui, vai falar com o
+
+[10:44] estrategista, falar: "Cara, e agora? Fiz caca." Fiz caca, né? Beleza? Vou resolver isso aqui com você agora, tá?
+
+[10:51] Então aqui ficou 16, 11 e aqui 1,37.
+
+[10:57] 1,37. Beleza? Quanto que foi o faturamento? Então, se são as mesmas quantidades, eu fiz besteira aqui, ó.
+
+[11:02] Pá, se eu botei aqui 250, vai rolar um faturamento considerável, tá? Então, a gente faz as contas aqui, ó. Beleza? Pr vocês. É, eu posso fazer por aqui, tá?
+
+[11:12] Ou eu posso fazer pelo valor daqui, ou aqui, ou aqui. Preço executado, né?
+
+[11:16] preço médio executado por aqui. Eu gosto de fazer pelo preço médio executando são as mesmas quantidades. Fica mais rápido você chegar e falar: "Poxa, peguei 161,
+
+[11:26] né? Mais 1.37 1748 - 15.91 - 0.06. Tá
+
+[11:33] lembrando que eu fiz caca, não era para ter vendido a 250. Eu vou resolver isso.
+
+[11:37] Então, ó, 1,51, beleza? 1,51 x 250, que foi o caixa que foi embolsado aqui, 377,5.
+
+[11:47] Mas gafa, era para você, era para eu ter vendido eh era para ter vendido 40, 240
+
+[11:53] e não e não 250. Que que eu faço? Bom, várias possibilidades, tá? É,
+
+[12:01] basicamente a possibilidade aqui era qual era o objetivo de eu ter feito a a primeira possibilidade número um. Vai lá e recompra, tá? Então vai lá e recompra,
+
+[12:09] bota aqui a bova J, não sei o que e recompra 10 que tava que você fez a mais. Eh, mas se o estrategista tá do lado, você fala: "Cara, fiz
+
+[12:17] besteira,entei minha exposição, que que eu faço agora?" Aí eu falo: "Olha, meu amigo, não era para você ter feito isso, né? Mas já que você fez, vamos fazer o
+
+[12:25] seguinte, vamos investir esse dinheiro aí e bom, vou comprar aqui uma bova até para mostrar no futuro para vocês. Uma bova V30.
+
+[12:35] Pô, por que você vai comprar bola V30, gafanhoto? V30 ela tá ela tá a 742, tá?
+
+[12:42] Mas o objetivo não era reduzir, eh, reduzir a exposição em 10. Era, então tô comprando a bola V30 que eu tô. Se eu
+
+[12:50] comprar 10 dela, caixa tem. Se eu comprar 10 dela, eu tenho caixa. Aí, até me perguntaram do aerocondor, né? Isso aqui é como se fosse um aerocondor
+
+[12:57] temporal. Eu tenho caixa aí para eh recomar isso aí. Então, beleza. Vou recuperar 10 aqui, ó. Tá? Comprei 10. E a gente vai ver o que vai acontecer com
+
+[13:05] essa figurinha aí no mercado. Comprei 10. Então, ou seja, se eu fiz a recompra de 10 aqui,
+
+[13:12] 10 V30, que que eu tô fazendo? Eu tô tirando o risco da [ __ ] Então, se era para fazer 250, agora eu tô em 240 porque eu tenho
+
+[13:20] a [ __ ] mais em cima. Beleza? Então, paguei aí 726 nessa bodega. 726. Beleza.
+
+[13:28] E da qual gafa? Dá para você comprar da call também? Isso aqui é uma curiosidade dos meus alunos. Dá.
+
+[13:34] Então eu vou fazer uma brincadeira, né?
+
+[13:38] E vou comprar algo que dê essa essa grana. Então aqui eu tenho 76 eula, desculpa, 72,6.
+
+[13:48] Foram 10 disso aqui negativo. Então ainda me sobrou 300 pratas. Pô, se me sobrou 300 pratas, eu vou ver que que dá para comprar aí na J e vou manter esse
+
+[13:58] cara como se fosse uma um estrango comprado. Bom, então você precisa de alguma coisa de R$ 30. A J100 vale R$
+
+[14:06] 30? Deixa eu ver. Ah, J100 vale 42, cara. Então, deixa eu ver aqui a J110, que acho que é J4.
+
+[14:14] É, a J4 vale R2,55. Olha, então se eu comprar 10 dessa aí eu já dou cobertura pras minhas posições. É,
+
+[14:23] mas eu prefiro essa ou prefiro uma longa? Talvez eu posso pensar na L11, tá? Que aí, putz, aí eu já tô transformando numa ideia de booster e
+
+[14:30] tem o 115, ou seja, eu tenho uma posição no 136, no 126 e tô comprando a
+
+[14:37] cobertura dela lá no 115. Cara, gostei disso. Não quer dizer que eu vá vá eh trabalhar isso com vocês aqui na área
+
+[14:46] aberta, mas eu só tô corrigindo uma situação, tá mostrando para vocês uma correção de situação. Era só ter recomprado isso aqui. Como a gente tá
+
+[14:54] encerrando, depois eu vou para a live dos membros, como a gente tá encerrando a a operação lá que eu falei dos membros, eu vou conduzir isso aqui na na
+
+[15:03] parte de lá dos membros, tá? A gente vai conduzir essa operação lá na parte dos membros, mas achei legal. comentar aqui com todo mundo. E lembrando, eu faço o
+
+[15:11] vídeo da aberto, vai sair daqui, a gente já vai pro próximo e aí a gente faz isso, tá? Então, vou comprar essa bola vale 11. Deixa eu só dar uma olhada aqui, né? Eh, se eu tô exposto nela ou não.
+
+[15:23] Isso aqui não. Beleza. Beleza.
+
+[15:28] Às vezes eu tô vendido nela, eu acho que não, né? Mas é sempre bom dar uma conferida. Posição.
+
+[15:35] Ã, custódia. Posição, tá?
+
+[15:39] Dá uma conferida, senão vai bagunçar meu coreto todo aqui. Ã, L11, tô comprado, então já tô comprado. Eu já imaginava que tava comprado, então vou comprar
+
+[15:47] mais 10 aqui, tá? Pra gente olhar. Eu acho que não pega nesse preço, então, mas tudo bem. Vou botar aqui 2920 compra, né?
+
+[15:59] Eita, que aconteceu ali?
+
+[16:04] Ah, só foi uma reclamação do profit.
+
+[16:10] É, Leon não tá querendo sair não. Mas também não faz nem sentido pegar tão barato, né?
+
+[16:17] Beleza, vamos. 31 450. Pronto, já estoura esse negócio. Tanto faz o preço, tá beleza. 30,50.
+
+[16:25] Como é que você faz? Tanto faz o preço assim, gafante, porque eu sei que eu vou pegar muito mais do que isso, né? Então, para mim, esses 10 centavos para lá, 10 centavos para cá não fazem tanta
+
+[16:32] diferença, tá? 350. E sendo que eu fiz a cobertura que eu queria. Beleza? Então tem agora duas coberturas, não deixa de
+
+[16:40] ser um um ironor, né? Porque eu tenho um strângle e as pontas compradas, mas de toda forma tá feita a operação. Bom, aí
+
+[16:49] tem a operação de membros, a gente fala mais um pouquinho dela lá. E agora eu vou para eh essa operação já vai ser membros e nível dois, tá, pessoal? Só tô
+
+[16:58] deixando lá que é o nível um, tô deixando só basicamente o curso e para apoiadores do canal mesmo.
+
+[17:05] E agora eu vou executar aqui a operação da ronca, que a gente planejou também, né? Aquela da ronca que eu ia subir R$ 1 o strike. Então é a segunda parte aqui,
+
+[17:14] deixa eu mostar mostrar para vocês. Essa da ronca eu fico cheio de tela aqui, pessoal. Eu fico doido, tá?
+
+[17:23] É, então essa aqui eu opero a ronca.
+
+[17:25] Basicamente tinha mostrado que lá a gente começou lá atrás, né, lá em 13 de maio, no vídeo de ontem.
+
+[17:32] Aí comentei sobre a operação de hoje. E hoje eu só vou fazer a rolagem porque a situação, o mercado puxou, eh,
+
+[17:40] atrapalhou bastante. Só que agora que que eu vou fazer? Eu vou subir, como falei, venceu setembro, eu faço a rolagem de outubro para novembro. Como
+
+[17:48] agora o mercado subiu, eu vou vender a W14, tá? Código de W14. e vou vender eh
+
+[17:56] a K119, K19, né? K122. Vou subir R$ 1 strike das duas. Então é só essa operação aqui que eu vou fazer rapidinho para poder encerrar esse vídeo ir pro
+
+[18:04] próximo. Ã 14, tá? W14 aparece
+
+[18:10] foi W14 e vou botar aqui a bóva. Isso é, isso é estudo de ontem, tá? Então isso aqui é a parte como se fosse um simulado
+
+[18:18] para ver se ia dar certo. Ou seja, dar certo. Eu conseguiria subir essa aqui, né? ainda embolsar a 14, ainda daria
+
+[18:25] para reduzir, tá? Lembrando que no vídeo eu mostrei, eu falei, expliquei ontem, olha, eh, essa posição,
+
+[18:33] assistam o vídeo, tá, pessoal? Bem que já assisti uma vez, bota para tocar sozinho pro vídeo, ter mais visualização. YouTube gosta. Então,
+
+[18:40] assim, eh, voltando, então subi strike aqui, tá? Subi o strike, desculpa, subi o strike da call, subi o strike da [ __ ] só que subi R$ 2 de strike da [ __ ]
+
+[18:48] Lembrando que eu já estive na posição quando eu comecei a operação com strângulo de 14, então tô meio que voltando, só que agora vai ter um bom embolso aqui, beleza? Então vou fazer a
+
+[18:57] venda dessa e vou fazer a venda da BOVA K19. K19 122. Então faço a venda das duas.
+
+[19:06] Não, 730 é muito, né? Vou fazer só 70.
+
+[19:10] Ah, esse esse erro do operador. Bom que o profit tira. Profit não, a corretora já não deixa, né? Então vou vender aqui 22,33,
+
+[19:18] tá? E vou vender aqui a 3,40 e pouco, 3.4, desculpa. Vou ver aqui, ó. Pá, desci, desci, desci, desci, desci,
+
+[19:26] desci, desci, desci. Pegou. Pronto, pegou aqui. Agora vou fazer a recompra da BOVA J19,
+
+[19:33] tá? Isso com certeza vai bagunçar minhas operações lá, mas eu já sei qual é. E aqui eu vou fazer a recompra da
+
+[19:41] da Bova, da Teristeza no coração V33 que não já não vale mais nada, mas a gente faz a recompra assim mesmo, tá? Então
+
+[19:49] aqui 70 014 014 B3 já tá aqui gastar clique de mouse com isso. E aqui compra 70, tá? E vou subindo aqui o strike das duas. Beleza?
+
+[20:00] Essa aqui já vai pegar, então só vou subir dessa aqui. Tá. Vai pega, pega.
+
+[20:10] Até perguntaram ontem, né, se ah, eu deixei para sexta-feira fazer a rolagem de uma call, achei que fosse ter mais estrinco. Não, não é verdade isso, tá galera? Cuidado com essas irrealidades.
+
+[20:22] Beleza?
+
+[20:24] Certa antecedência, quando tá muito TM, a gente tem que fazer, é bom executar com antecedência. Isso é uma coisa que pessoal não se atina, tá? Então aqui eu
+
+[20:33] consegui. Vamos agora pra execução. Isso ali foi a simulação. Então a gente não pegou essa. A gente não pegou essa. A gente não pegou. Ah, a gente pegou essa aqui. Essa com essa. Então vamos fazer
+
+[20:41] aqui a operação. Isso aqui então não conta. Foi quanto que eu peguei? Então aqui eu peguei 3 02.
+
+[20:51] Aqui foi 22 e 28, tá? E aqui em cima 21,94.
+
+[20:58] E aqui 0 eh 016 com mutador. Beleza?
+
+[21:04] Então fazendo as continhas rápido aqui, tá? Eh, como são as mesmas quantidades, eu faço daquela maneira que eu falei.
+
+[21:10] Poxa, o que que você faz? Eu vejo só essa coluna aqui e multiplico por 70.
+
+[21:14] Então, entrou 22.28 + 3.02, entrou 25, saiu 21.94
+
+[21:23] e saiu pon 16. Tá aqui, tá errado. Ponto 16 016.
+
+[21:31] Então, no total aqui, o caixa dessa operação, tá? Foi o quê? 3,2 x 70.
+
+[21:38] Então, entrou R$ 224 de caixa. Tá bom?
+
+[21:42] Isso. Os próximos vídeos, né? Na próximo vídeo eu já falo, eu faço apuração disso aí, o resultado dessa dessa nova
+
+[21:50] situação. Então vai ter a parte da normal, a parte da ronca e depois eu falo da questão do
+
+[21:57] eh do próximo manejo disso aqui. Mas o manejo simplesmente tá ocorrendo. Agora eu voltei pro range com a agora não, a bóva voltou pro meu range. Eu faço, eu reajo ao que o mercado tá fazendo.
+
+[22:09] Câmera travou.
+
+[22:11] Então, a BOV voltou pro meu range. Se a BOV voltou pro meu range, bom, a questão é qual o meu range agora? 122 com 144 é
+
+[22:19] um range de 22. Eu vinha suportando, né, a primeira vez que a gente fez a operação, a gente botou um range de 14,
+
+[22:27] eu acho. 14 ou 15. Agora eu aumentei para caramba o meu range. Por que que você tá fazendo isso, Gafa? Porque eu quero mostrar para vocês que às vezes o
+
+[22:35] aumento de range não interfere tanto no na coleta. No entanto, não podemos deixar de de entender, como eu mostrei no vídeo, que houve um aumento da
+
+[22:43] dívida. Agora, será que eu consuo coletando? Isso é uma discussão pros próximos capítulos.
+
+[22:49] A outra questão, beleza, eu já aumentei o range, onde eu reduzo o range? É melhor reduzir na qual ou na [ __ ] se ela voltar pro miolo? Uma outra discussão que a gente pode fazer, mas essa
+
+[22:58] discussão, como eu falei, a próxima eu faço apuração. Essa discussão ela vai se desenvolvendo à medida que eu tô resolvendo a ronca. Não está nem um
+
+[23:05] pouco eh preocupante a ronca, né? pensar que tudo começou com uma dívida que eu me joguei numa ranca de 1300. Eh, com o
+
+[23:13] passar do tempo eu consegui baixar essa essa ronca de 1300 para 700, né?
+
+[23:18] Basicamente do dia 13 de maio até o dia 20 de agosto, que foi quando eu eu mostrei aqui para você, ó, 13 de maio até 20 de agosto, tá? No vídeo anterior,
+
+[23:26] baixei 700 e agora o mercado puxou o quê? Puxou R$ 10 em um mês, do dia 20 de agosto pro 21. Isso impactou. impactou
+
+[23:35] que jogou a minha posição, olha que legal, por uma situação de 1270 de negativo, né? Eu ainda estou ainda
+
+[23:43] encerraria ela salvando um pouco do prejuízo, mesmo a bola tendo subido R$ 10.
+
+[23:49] E como eu vou resolver a situação? Tô mostrando, olha, vou jogar, me jogar, eu já estive no estrango de 15, 14 nessa resolução e agora vou me jogar no
+
+[23:57] estrângulo mensal de 20. Será que ele continua na direção de resolver o problema? São discussões que a gente vai vendo. E o objetivo é o quê, cara? Vou
+
+[24:05] resolvendo. Tem como acelerar essa resolução? Tem. Mas se você não sabe resolver com estrango, vai jogando coisa aqui, vai resolvendo. Calma, tá? Calma.
+
+[24:14] Dá pra gente resolver. A o meu, o meu sonho é que isso aqui volte pro miolo, tá? Se voltar pro miolo, a gente vê uma ferramentinha nova aqui com vocês.
+
+[24:21] Beleza? Vou encerrar essa live. Vai entrar aqui. Salve, Alexandre. Quanto tempo, cara? Não pego você aqui numa live, numa estreia, né? responsabilidade
+
+[24:30] minha, não tô conseguindo produzir tanto, né, certinho, como eu fazia, organizado, mas legal que tá aí. E aí eu vou eh a gente vai encerrar aqui e vai
+
+[24:38] direcionar pra próxima live que é dos membros, tá? E aí eu depois eu vou fechar a live dos membros. Valeu, pessoal, deixa pergunta lá. Obrigado
+
+[24:46] pelas perguntas aí, o Vinícius, boa, excelente a pergunta e vamos encerrar.

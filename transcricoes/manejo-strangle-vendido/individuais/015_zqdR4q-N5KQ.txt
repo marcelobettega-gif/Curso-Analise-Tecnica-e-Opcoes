@@ -1,0 +1,79 @@
+Manejo strangle vendido — vídeo 015/018
+Título — The Short Strangle Strategy Explained
+YouTube — https://www.youtube.com/watch?v=zqdR4q-N5KQ
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 37
+
+[0:02] [Music]
+
+[0:08] if you're an experienced trader that thinks a stock index or ETF is going to trade around a specific price or a very
+
+[0:15] narrow trading range and you are willing to accept a high level of risk and have enough capital to cover margin requirements then you can potentially
+
+[0:23] profit from the short strangle the short strangle is created by simultaneously selling an out of the money call and an
+
+[0:31] out of the money put both with the same expiration date you collect two premiums from the short strangle when you execute
+
+[0:38] the trade assuming the combined value of both options drops over time you can buy the call and put back to close the trade
+
+[0:47] at a cheaper price to lock in a profit instead of buy low sell high with a short strangle you're hoping to sell
+
+[0:54] high and buy back lower because you've sold options you did not previously own meaning you're short both the call and
+
+[1:02] the put your risk is unlimited on the upside and substantial on the downside should the stock make a big move either
+
+[1:09] way before you exit the trade you will incur a loss keep in mind this is an advanced option strategy that requires
+
+[1:17] margin and has high risk assume that XYZ is trading at $70 and
+
+[1:26] you don't believe it's going to stray from that price for the next few weeks so you short the 30 days 65 put 75 call
+
+[1:34] strangle for a combined net credit of $3 which is really a total premium of $300 per short strangle the best case
+
+[1:42] scenario would be to have the stock sit between 65 and 75 dollars at expiration this is the only time when both the call
+
+[1:51] and put options would be worthless and you would get to keep the full credit from selling the strangle many traders
+
+[1:58] choose to buy to close both options prior to expiration to exit the trade this will eliminate any assignment risk
+
+[2:06] as long as you can close the trade for less than the credit you received you'll have a profit if you have to pay more than the credit received you will have a
+
+[2:14] loss three weeks later with XYZ sticking
+
+[2:21] close to $70 the strangle has decayed significantly and is now valued at $1 at
+
+[2:27] this point you've got a $2.00 unrealized profit you could then buy both options to close the trade and walk away with
+
+[2:36] your $200 profit per short strangle but if you felt that the stock was going to continue hanging around the $70 mark
+
+[2:44] then you could keep the trade open in an effort to draw out more profit as the strangle continues to decay in value at
+
+[2:51] any point before expiration if the stock starts to move you can buy to close the trade to avoid giving back any more
+
+[2:59] profits or even incurring a loss however if XYZ moves in either direction through the break-even point then the value of
+
+[3:07] the short put or the short call can get quite expensive if the stock happens to move significantly your broker may
+
+[3:14] require additional margin or more money in your account to cover this risk remember your risk is unlimited on the
+
+[3:22] upside and substantial on the downside the closer the stock is to $70 at expiration the better as the out of the
+
+[3:30] money options will expire worthless if at expiration XYZ closes lower at $58
+
+[3:38] then you can buy the put back to close the position for about $7 while the call expires worthless and you're left with a
+
+[3:46] loss of about $4 if the stock closes at $85 then it would cost you about $10 to
+
+[3:53] close the short call leaving you a $7 loss or $700 per short strangle at expiration any in the money option is
+
+[4:02] going to be worth its intrinsic value if the stock is above $78 or below $62 you
+
+[4:09] are facing a loss the plan with trading a short strangle is to generate income from time decay it is possible that one
+
+[4:18] of these options sold will finish in the money and be subject to assignment unless the position is closed therefore if assignment is not desirable
+
+[4:27] buy back your short positions prior to expiration keep mind that implied volatility plays a big
+
+[4:34] part with the short strangle you wanted to decrease so you can profit from both the call and the put to learn more about
+
+[4:41] the short strangle volatility and other strategies visit the OIC website at options education org

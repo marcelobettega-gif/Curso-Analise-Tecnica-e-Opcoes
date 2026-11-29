@@ -1,0 +1,249 @@
+Manejo strangle vendido — vídeo 006/018
+Título — Managing a short strangle, ITM call, in practice✅
+YouTube — https://www.youtube.com/watch?v=YaD9GYxjUFI
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 122
+
+[0:00] fala meus amigos maon aqui alguns meses atrás eu fiz um short strangle com bova 11 de lá para cá venho fazendo as
+
+[0:06] rolagens as rolagens vem sendo sempre positiva a bova tava sempre ali na na mesma faixa de preço entre 118 125 mais
+
+[0:15] ou menos por aí quando eu comecei Eu comecei no Delta 30 aí toda vez que eu ia fazer a rolagem eu tentava ajustar
+
+[0:23] também para neutralizar o delta inclusive já mostrei uma rolagem em um outro vídeo aqui que eu vou deixar na descrição então caso você tenha
+
+[0:30] curiosidade dá uma olhada lá e do mês passado para cá bova começou a andar a andar e acabou passando do Strike da
+
+[0:38] call a rolagem do mês passado já tinha passado a minha Call eu já tinha ajustado o Strike não foi uma rolagem
+
+[0:46] tão positiva mas ainda recebi um pouco Strike da minha Call tinha ficado em 129 e o Strike da em 128 só que bova
+
+[0:54] continua andando passou dos 129 também hoje tá na casa dos 132 eu fazer esse ajuste e vou mostrar aqui para vocês
+
+[1:01] mostrar umas possibilidades de manejo e falar um pouco sobre venda de call venda de e são as operações principais aqui do canal então Já vamos direto ao
+
+[1:10] ponto eu vou mostrar para vocês aqui como tá esse shorts trangle lembrando que em bova eu fiz esse shorts trango descoberto eu não tenho bova na minha
+
+[1:18] carteira com bova eu tô fazendo dessa maneira com ações eu não faço descoberto eu faço shorts trengo mas sempre tendo a
+
+[1:27] ação para cobrir na parte da call esse short partes trangle hoje tá dessa maneira e Lógico eu faço com uma quantidade pequena também da minha
+
+[1:35] margem por questão de segurança eu faço com apenas 100 bova por enquanto tenho 100 Call vendida no 129 Strike aqui 129
+
+[1:44] e 100 Call vendida no 128 o preço que eu vendi tá aqui 1,42 a 2,73 a callol e
+
+[1:53] o valor atual aqui é esse aqui 4,58 a call então subiu bastante tá 2 50 nesse
+
+[2:00] momento dentro do dinheiro e a Tá 90 centavos Então eu tenho que pagar aqui para sair desse shorts trengo
+
+[2:09] 4,58 mais 90 da calculadora
+
+[2:18] 4,58 + 0.90 tenho que pagar 5,48 para sair
+
+[2:28] vezes a 100 né igual a 548 Então eu tenho que pagar 548
+
+[2:37] para fechar esse e tenho que abrir o próximo de uma maneira que a venda do próximo eu cubro esses 548 eu tenho que
+
+[2:45] receber mais que 548 para continuar recebendo na rolagem e consiga melhorar esses strikes jogar o Strike da call
+
+[2:54] mais para cima para isso que serve a rolagem aqui no caso eu ganho mais tempo melhor os strikes e recebo um Pou pouco mais de prêmium agora deixa eu montar
+
+[3:01] aqui o shorts trengo pro próximo mês então já tô com bova aberto aqui aquelas opções vencem no mês no eu vou vender
+
+[3:08] agora pro mês 10 eu tô fazendo essa rolagem antecipado normalmente eu faço a rolagem faltando de 15 a 20 dias pro
+
+[3:16] vencimento agora tá faltando um pouco mais que isso certo era fazer na semana que vem ou na próxima ainda mas como tá
+
+[3:23] subindo demais eu prefiro já me adiantar e já correr atrás desse Strike da col rar um pouco para baixo aqui para cheg próximo da linha do dinheiro que são
+
+[3:31] essas opções do 131 e 132 desse lado aqui a gente tem as calls e desse lado aqui a gente tem as puts uma forma de
+
+[3:40] manejo quando fica muito dentro do dinheiro é você transformar de um short trangle para um short tradle Então você
+
+[3:48] vende as duas opções na linha do dinheiro eu poderia vender aqui ó no 131
+
+[3:54] vender a call no 131 e vender a no 131 formando aqui um short tradle
+
+[4:04] fazendo esse short tradle eu estaria melhorando meu Strike aqui da call estaria na linha do dinheiro e eu
+
+[4:10] estaria recebendo 6,73 vezes a 100 673 então recebendo 673 aqui e pagando
+
+[4:20] 548 eu teria aqui um bom crédito nessa rolagem poderia receber mais r$ 15 para
+
+[4:28] fazer a rolagem dessa maneira só que ao invés de pensar em receber tudo esse crédito dessa vez eu vou pensar em melhorar mais esses strikes então eu vou
+
+[4:36] abrir um pouco aqui continuar com shorts trengo mesmo eu posso vender por exemplo a col no
+
+[4:44] 132 já estaria um pouco fora do dinheiro andou bastante aqui nos últimos dias a gente espera que ele dê uma corrigida
+
+[4:51] então eu não vou jogar a call muito fora do dinheiro lá eu vou deixar essa col no 132 mesmo e a eu vou jogar um pouco
+
+[5:00] mais fora do dinheiro vou ver se eu consigo vender essa aqui no 129 aí eu já crio um Range maior aqui no valor
+
+[5:07] Aí dessa maneira bva já pode andar dos 129 aos 132 que eu vou ganhando com a passagem do tempo eu vendendo dessa
+
+[5:15] maneira eu recebo R 557 é mais ou menos o valor que eu tenho que pagar para gerar o meu outro short
+
+[5:23] trengo montei meu shorts trengo aqui pro próximo mês só vou dar uma olhada no book de ofertas aqui então clicando aqui
+
+[5:31] no livro de ofertas eu já consigo ver tá entre 386 e 388
+
+[5:38] 389 então não tem uma diferença muito grande no book dessa opção essa opção
+
+[5:45] aqui não tem spread nenhum tá entre 1,69 e 1,70 e vamos ver as opções que eu tenho
+
+[5:54] que comprar agora vou voltar aqui em acompanhamento e vou adicionar essas opções aqui bova a
+
+[6:09] 129 e vou adicionar para comprar bova u
+
+[6:16] 128 bova o
+
+[6:19] [Música]
+
+[6:21] 128 que ainda tá dando um crédito de r$ 1 então eu tô melhorando o Strike não tô precisando pagar para fazer essa rolagem
+
+[6:29] deixa eu ver ver como que tá o book de oferta dessas opções aqui livro de ofertas 4,49 r50 não tem esse préo
+
+[6:37] nenhum nessa opção livro de ofertas R 89,91 1 centavo
+
+[6:46] também não vou conseguir um preço muito melhor do que o que está aqui agora pois não tem spread no book aqui na parte da
+
+[6:53] boleta tem essa boleta simples e também tem uma boleta avançada essa boleta avançada você pode apregoar a opção que
+
+[7:01] tem o spread maior no caso aqui nenhuma delas e pode colocar uma quantidade mínima para para exercer também aqui em
+
+[7:08] bova no caso daria para colocar de 10 em 10 ou de uma em uma então a cada 10 que bater naquele preço que você selecionar
+
+[7:16] ele vai executar mais 10 vai executar mais 10 vai executar isso no caso de bova que dá para fazer de uma em uma e de 10 em 10 ações é só de 100 em 100 mas
+
+[7:26] por exemplo você vai fazer com três ações da Petrobras então você pode vir nessa boleta avançada e colocar para ele
+
+[7:34] executar no melhor preço de 100 em 100 que tem uma coisa que você tem que se atentar para usar essa boleta aqui para executar ordem dessa maneira normalmente
+
+[7:43] você vai conseguir um preço bem melhor fazendo assim hoje existe várias formas de ser cobrada a corretagem para cada um é cobrado de uma maneira diferente
+
+[7:50] dependendo do escritório que a pessoa é atendida para mim aqui no Profit hoje é taxa zero então eu poderia exercer a
+
+[7:58] minha ordem por aqui Sem problema nenhum mas tem gente que paga um valor fixo por ordem por exemplo já mencionaram aqui
+
+[8:05] que pagam 1,49 por ordem então se você for fazer com 3.000 opções colocar para executar de 100 em 100 a cada 100 que
+
+[8:14] executar você vai pagar 14,49 no final das contas você vai pagar uma fortuna de corretagem então se você tiver uma
+
+[8:21] corretagem fixa não vai valer a pena você Executar a ordem dessa maneira aqui você vai ter que Executar tudo de uma vez para pagar só a corretagem fixa que
+
+[8:30] você tem agora se você tiver corretagem desconto sobre tabela Bovespa é uma corretagem pelo valor financeiro
+
+[8:39] independente da quantidade de ordens que você envie aí vale muito a pena você mandar a ordem aqui pela boleta avançada
+
+[8:47] para executar de pouquinho em pouquinho a corretagem vai ser a mesma não vai mudar nada e com certeza você vai conseguir
+
+[8:55] pegar um preço melhor aqui na execução das suas ordens eu vou deixar para fazer essa operação a boleta normal aqui mesmo
+
+[9:03] não tem muito spread no book outra coisa que eu gosto de fazer que eu já mencionei em outros vídeos é fazer primeiro a rolagem da call e depois a
+
+[9:12] rolagem da Na verdade eu gosto de fazer separado a rolagem da call e a rolagem da independente da ordem posso fazer primeiro a da depois a
+
+[9:19] da call mas eu gosto de fazer separado pois aí eu coloco um preço melhor e se precisar editar uma das ordens se bov
+
+[9:27] anda um pouco mais para um lado do que por outro na aquele meio tempo eu posso editar só a ordem da call e editar só a ordem da então normalmente eu faço
+
+[9:36] separado mas nesse caso aqui eu não vou separar agora para não confundir tudo o vídeo eu vou mandar a ordem do jeito que tá aqui mesmo só vou melhorar aqui um
+
+[9:44] pouco o preço na verdade não vou melhorar um centavo também não vai mudar nada vou deixar com 11 para ver se executa na
+
+[9:52] mesma hora e vou enviar a ordem Então nesse valor a ordem já foi
+
+[10:00] totalmente executada aqui na parte de acompanhamento você já consegue acompanhar a operação executada as
+
+[10:08] minhas opções que estavam aqui saíram que era a de 128 e a de 120 e a call de 129 agora tá a minha de 129
+
+[10:18] e a call de 132 já tá aqui meu preço médio também dessas duas opções que eu possa acompanhar a evolução da Estratégia com
+
+[10:26] a passagem do tempo então aqui todo dia vai alterar o preço atual aqui e eu consigo ver se eu tô no lucro ou tô no
+
+[10:33] prejuízo hoje apesar de eu fazer algumas estruturas com mais pernas também o foco principal aqui é a venda de opções eu
+
+[10:41] tenho outras vendas aqui que eu vou mostrar para vocês só lembrando que isso aqui não é de maneira alguma uma recomendação de compra ou venda de
+
+[10:49] investimentos eu gosto de mostrar aqui tudo na prática para que fique mais fácil de você entender mas você deve analisar os ativos que você vai operar
+
+[10:57] com as suas decisões aqui tem também aquela venda de de Copel que eu mostrei no último
+
+[11:05] vídeo Eu vendi a 19 600 puts com strike em 9,95 essa
+
+[11:13] já tá virando pó Copel tá a 10,56 aqui hoje tá 3 centavos o preço dessa opção Eu tenho um resultado em aberto aqui de
+
+[11:21] r$ 2 se eu finalizar hoje comprando a 3 centavos eu ganho esses r$ 2
+
+[11:29] o ganho máximo que eu poderia ter é 114 Lógico que eu não vou ficar esperando para ter esse ganho máximo eu
+
+[11:37] já vou finalizar essa operação tenho aqui também venda de de
+
+[11:44] Vale Vale TR vendi 100 puts com strike em R 56 A 1,60 preço atual R 96 centavos
+
+[11:54] então eu consigo ver o meu resultado aqui resultado em resultado em aberto tá dando R 64 de lucro para zerar nessa
+
+[12:02] nesse momento lucro máximo que eu posso ter nessa operação é os R 160 que eu ganhei lá no começo aqui é pro mês 10 eu não vou encerrar ainda eu vou aguardar
+
+[12:10] tô pensando em fazer uma estrutura aqui com Vale Talvez seja pro próximo vídeo Todo mês eu vendo tanto como Call
+
+[12:18] para não ficar exposto só para um dos lados se o mercado cair demais eu tô ganhando com as calls se subir demais eu tô ganhando com as puts então uma tá
+
+[12:27] sempre defendendo a outra é uma maneira de fazer head na carteira você calculando o delta da carteira inteira Apesar de eu sempre estar mais Delta
+
+[12:36] Positivo na minha carteira inteira Eu sempre tenho que ter alguma coisa Também vendido para ficar com Delta negativo
+
+[12:43] para me defender um pouco quando vem as quedas eu tenho mais alguma coisa aqui deixa eu ver o que mais tenho venda
+
+[12:50] coberta em HP vida tem 800 ações vendi 500 por enquanto tem mais 300 livr aqui
+
+[12:57] para vender tem uma vendida com strike em 4,60 pro mês 9 e uma vendida com strike em 4,80 pro mês 9 também vida
+
+[13:07] nesse momento tá 4:37 elas continuarem fora do dinheiro eu vou ganhar dinheiro com essas opções aqui
+
+[13:14] também mas o valor máximo que eu posso ganhar aqui com essa venda coberta é esses R 66 caso as duas virem em pó HP
+
+[13:21] vida Eu já falei em outros vídeos é um ativo de risco tem uma pequena parte da minha carteira mas ele paga bons prêmios
+
+[13:28] e também aqui um pouco de venda coberta de Bradesco Bradesco eu tenho 600 ações vendi 300 cols lá no Strike
+
+[13:38] 16,94 só um dividendo sintético mesmo bem fora do dinheiro vendia 12 centavos
+
+[13:43] essas 300 recebi só R 36 é pouquinho mas se você for juntando esse pouquinho todo
+
+[13:51] mês com os dividendos final dá um bom resultado Bradesco tá pagando muito pouco prêmio ultimamente e as rolagens também não estão muito legal Mas eu
+
+[13:59] continuo remunerando minhas ações deu uma subida legal agora nos últimos tempos estou ganhando com a valorização da ação e ainda tô remunerando ali com
+
+[14:07] um pouquinho de venda coberta Mas é isso esse vídeo era mais para ajudar nessa questão da rolagem do ajuste dos strikes e tudo mais queria aproveitar esse vídeo
+
+[14:15] aqui também para agradecer o pessoal que tem acompanhado o canal pedir desculpa pelas últimas semanas aí foi uma correria Passei duas semanas sem gravar
+
+[14:24] vídeo normalmente eu gravo toda sexta-feira essa correria não consegui gravar Normalmente quando eu não gravo na sexta é por causa de correria do dia
+
+[14:32] a dia do trabalho mesmo às vezes não dá tempo Essas duas últimas sexta-feiras Foi por um bom motivo foi para passear
+
+[14:39] com a minha família levar minha pequena para passear eu tenho uma filha de 7 anos quero aproveitar o máximo enquanto ela é criança eu dou o máximo de atenção
+
+[14:48] possível enquanto eu posso para ela procuro fazer o que tá no meu alcance para ela criar boas memórias porque quando ela cresceu que realmente ela vai lembrar é disso ela não vai se importar
+
+[14:57] se o pai tinha dinheiro se o pai tinha um monte de dinheiro investido se o pai tinha Carrão se o pai tinha casa ela vai lembrar desses momentos e é isso que eu
+
+[15:05] tento fazer ao máximo lógico a gente tem que pensar no futuro tem que pensar em investimento tem que pensar em prosperar e tudo mais
+
+[15:14] trabalhar mas não dá para esquecer essas coisas que são as coisas mais importantes não dá para esquecer aqui do presente no caso tem que viver da melhor
+
+[15:22] maneira possível com certeza bastante gente que tá me assistindo aqui também tem filho também tem filho pequeno e vai entender perfeitamente o que eu tô
+
+[15:29] falando inclusive quero pedir desculpas também pra galera da mentoria individual eu tô com uma turma fechada não tô com
+
+[15:37] horários disponíveis no momento tem gente na fila de espera já eu não tô conseguindo atender todo mundo eu já trabalho fora as aulas são ali como uma
+
+[15:45] renda extra eu não tô conseguindo pegar todo mundo mas eu tô planejando outras coisas aqui para conseguir atender mais gente de uma vez só obrigado para quem
+
+[15:55] assistiu esse vídeo até agora também eu espero que tenha ajudado de alguma maneira se o ajudou compartilha com os amigos se você for novo por aqui se
+
+[16:02] interessa por opções se inscreve no canal ativa o Sininho para não perder os próximos vídeos eu vou ficando por aqui
+
+[16:09] Valeu até a próxima

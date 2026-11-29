@@ -1,0 +1,167 @@
+Manejo strangle vendido — vídeo 003/018
+Título — STRANGLE: MANAGING BY NEUTRALIZING DELTA (SHORT STRANGLE MANAGEMENT)
+YouTube — https://www.youtube.com/watch?v=K9YSWlO33eQ
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 81
+
+[0:00] Olá pessoal aqui é Davi Almeida sou gestor de carteiras autorizado pela cvm
+
+[0:06] manejo do short string Vamos mostrar mais uma forma de manejar essa estratégia hoje você quer ver fique
+
+[0:14] ligado
+
+[0:16] [Música]
+
+[0:25] lembrando para você não esquecer de seguir a gente lá no Insta tá investe opções e também para você entrar no canal no telegram tá o canal do telegram
+
+[0:34] lá tava meio parado mas agora a gente começou a postar atualizações direto lá vídeos exclusivos trechos de entrevistas
+
+[0:41] aí que não foram É nos vídeos aí é para o YouTube então então sempre divulgando as novidades lá uma das novidades é a
+
+[0:50] segunda turma do tep que vai sair agora no mês de maio tá Fantástico essa nova
+
+[0:57] versão do curso bom né é todo mundo é fã né aliás depois que é a investe TV
+
+[1:05] começou a divulgar essa estratégia a gente começou a postar os vídeos de manejo né muita gente começou a montar
+
+[1:13] né muita gente que nem sonhava em fazer isso daqui vender opções assim começou a fazer né para que ter um exemplo de um
+
+[1:20] short stream ação negociada que há 30 reais está montando aqui vendendo uma aqui nesse exemplo acho que é uma venda
+
+[1:28] de de strike 25 e vender uma cor aqui fora do dinheiro de strike 35 tá então as duas fora do dinheiro vamos
+
+[1:36] supor que o delta dessa ponte aqui é 16 tá 0,16 e o delta da Qual é 16 também tá
+
+[1:44] aqui para efeitos de exemplo né então qual que é o seu Delta aqui o delta dessa estrutura interna é de zero né ó
+
+[1:53] tá zero porque porque Delta zero o delta da ponte ele é negativo mas como
+
+[1:59] você vendeu a então o delta fica Positivo né menos vezes menos dá mais e aqui o delta da Qual é positivo como
+
+[2:08] você vendeu menos vezes mais dá menos então assar aqui uma estratégia Você tá somando aqui 16 deltas negativos e aqui
+
+[2:16] você tá somando 16 deltas dispositivos aqui menos 16 mais 160
+
+[2:23] então Delta dessa estrutura aqui é de 0 bom E aí passou um tempo qual Quanto tempo né Você vai definir Tá em quanto
+
+[2:33] tempo você quer fazer esse manejo se você abrir o trade lá com 45 dias e vai encerrar com 21 você pode escolher eu posso falar não eu vou manejar a cada
+
+[2:41] três dias a cada quatro dias eu vou manejar cada sete dias a cada um dia todo dia dá para fazer quanto mais é
+
+[2:49] menor for esse tempo entre os manejos menor fica ao seu risco direcionar você vai reduzindo o seu risco direcional né
+
+[2:57] então esse manejo aqui ó vamos supor que passou um tempo não interessa Quanto tempo você definiu dois dias três dias para ir manejar mas sempre vai mantendo
+
+[3:06] esse mesmo período Então se falar eu vou manejar a cada dois dias então semana daqui a dois dias depois passou mais dois dias sem mania de novo passou mais
+
+[3:15] duas semanas de novo tá então durante o tempo do trade é importante manter essa quantidade de dias constante entre o
+
+[3:23] manejo e outro tá então vamos supor que passou aqui x quantidade x de dias né E aqui o papel subiu ó se foi para 33 tá
+
+[3:31] nesse exemplo aqui que que vai acontecer o delta ela só call ele vai aumentar né Então nesse caso aqui é 16 ele foi para
+
+[3:40] 30 está falando um Delta de 30 aqui e o delta da sua ponte o delta da sua ela vai ficando mais fora do dinheiro e
+
+[3:48] diminui né Então nesse exemplo nosso aqui ela ficou com Delta 6 ó então Qual ficou o seu Delta aqui da estrutura toda
+
+[3:56] ele ficou quanto né ele ficou aqui menos 30 mais seis né que dá menos 24 Então
+
+[4:05] você tá com 24 deltas negativos aqui tá Qual que é o nosso objetivo aqui nesse
+
+[4:12] manejo zerar esse ideal sempre zerando esse Delta então o que que eu fiz quando isso aconteceu eu fui lá e botei aqui ó
+
+[4:21] Delta 30 que tava vendida aqui né no Delta 6 e vendi uma com Delta
+
+[4:29] então a gente ficou nessa situação aqui menos 30 mais 30 Delta 0 de novo eu zerei meu Delta aqui nessa situação
+
+[4:38] então eu tô Delta neutro novamente agora vamos supor que o tempo passou e o papel não se mexeu muito ficou por ali vou lá
+
+[4:46] tirar isso com a mesma que que vai acontecer esses deltas vão reduzindo ó aqui no exemplo que que aconteceu ó
+
+[4:52] deltacar para 22 dessa ideia então se o delta continua de zero né menos 22 mais
+
+[5:00] 22 é zero então a simples passagem do tempo caso o papel não se movimente né
+
+[5:07] vai reduzindo o delta aqui beleza passou de novo a quantidade de 15 dias que ele definiu por exemplo três dias quatro
+
+[5:14] dias tá aqui que aconteceu agora o papel caiu volto aqui para 30 agora como tá a situação a está
+
+[5:23] dentro do dinheiro Delta dela tá de 60 e a qual a cola tá bem fora do dinheiro de altinha de três só né que que acontece
+
+[5:31] aqui com seu Delta fica de mais 57 né mais 57 porque ele é de 60 positivos
+
+[5:37] aqui né menos três né então se o delta aqui ele fica de 57 que você vai fazer você precisa zerar esse Delta eu vou
+
+[5:46] fazer o quê vou vender a cola aqui no Delta 60 dentro do dinheiro a gente já tá no estômago invertido aqui tá vendo
+
+[5:53] sendo invertido Delta 60 Delta 60 Delta zerando o delta aqui da estrutura o que
+
+[6:01] que acontece frequentemente quando a gente faz esse manejo né como a gente vai fazendo isso com frequência né Cada três dias a cada
+
+[6:10] quatro dias você vai fazendo isso durante o tempo do trade você faz bastante manejo todos esses manejos você tá recebendo para fazer
+
+[6:19] porque se você tá recomprando uma opção de Delta menor e tá vendendo uma de Delta maior a Delta maior é mais caro então você tá sempre recebendo vai
+
+[6:28] chegar uma hora que o crédito que você recebeu vai ser tão grande que não tem como mais como você ter prejuízo na operação então o crédito com essa
+
+[6:37] quantidade de manejo que você vai fazendo ele vai ficando bem grande na operação porque você tá sempre recebendo sempre recebendo sempre recebendo sempre
+
+[6:45] recebendo o que acontece o seu Break o Break venceu fica bem longe ele fica aqui longão aqui lá longão né então
+
+[6:53] Breaking fica distante aqui por causa do crédito que você recebeu não tem um papel tem que se movimentar muito muito para você ter prejuízo tá bom Quais são
+
+[7:02] as vantagens desse manejo né ele reduz muito o seu risco direcional né muito né
+
+[7:09] Quanto é menos tempo você fizer né você fizer todo dia todo dia fazer esse manejo reduzir bastante seu risco convencional problema precisa fazer todo
+
+[7:17] dia que às vezes tem todas as taxas muitas vezes é o papel sobe num dia depois cai no outro né E você fica sempre manejando manejando você acaba
+
+[7:25] operando um pouco demais então às vezes colocar ali uma meta de dias que você consiga operar
+
+[7:34] se sinta confortável tem gente que faz toda semana tá é normal fazer toda segunda-feira institucional faz isso aí
+
+[7:41] né Pega um dia da semana e vai lá neutraliza dela para não ficar neutralizando
+
+[7:48] Delta direto no robô tá em muitos casos assim porque às vezes não vale a pena tá
+
+[7:55] se automatizar isso daí porque tem muito do feeling de mercado né Por exemplo Ah vou ficar neutralizando meu Delta aqui com vale a vale caiu mas tá querendo
+
+[8:03] subir então você às vezes tem esse filhinho aí e Outra vantagem em muitos casos a probabilidade de lucro chega
+
+[8:11] 100% tá se recebeu tanto crédito que o movimento da
+
+[8:17] ação ele ser tão grande para te dar prejudica ele isso nunca aconteceu ela fica ali com ela tem que chegar né um
+
+[8:26] Strike ali de opção que seria Quitéria com Delta de zero hoje né o delta dá opção tá zero uma probabilidade de lucro
+
+[8:33] chega a 100% de tanto crédito que você recebe bom as dicas né Quais são as dicas aí para você fazer escolha um
+
+[8:40] período né já falou isso daí escolha uma quantidade de dias pode ser feito até bem próximo do exercício inclusive com
+
+[8:48] bons resultados tá você pode fazer nesse manejo aí na semana de exercício ali Ah no dia do um dia antes até dois três
+
+[8:57] dias antes sem fazer nesse manejo né bem próximo do exercício que que acontece Aqui quanto mais próximo do exercício né
+
+[9:05] mas o valor extrínseco das opções ela vai se concentrando nas opções que estão ATM né Então
+
+[9:15] você vai lá e tem que comprar uma opção que tá fora do dinheiro com dois dias para o exercício uma pessoa que tá um
+
+[9:21] real r$ 2 fora do dinheiro ela já não tá valendo mais nada nada vale muito pouco então você compra uma muito baratinho e vende que tá com mais valor extrínseco
+
+[9:30] né então isso daí você pode fazer até bem próximo do exercício e faça em ativos que possuem bastante liquidez né
+
+[9:38] pois eles são mais eficientes é você precisa de um ativo eficiente você ficar
+
+[9:44] perdendo spread ali né entre a opção que você comprou deve ser 14 ah vou recomprar 14 vender aquela lá
+
+[9:54] no Delta 20 que é uma diferença relativamente pequena Às vezes você tá negociando com o formador do mercado só os prédios do formador de mercado isso
+
+[10:02] acaba recebendo muito pouco para fazer isso em dois centavos às vezes tá E aí nesse caso não vale a pena legal pessoal
+
+[10:10] gostaram desse manejo aí você aplica você faz ele deixe os seus comentários aqui Fale o que que você achou que você
+
+[10:18] gostou investe TV a continuar postando deixe seu like não custa nada vai ajudar bastante a gente a continuar trazendo
+
+[10:26] outros vídeos de manejo de outros conteúdos aqui sobre opções tá legal pessoal meu nome é Davi Almeida TV um
+
+[10:34] abraço a todos e até o próximo vídeo

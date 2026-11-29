@@ -1,0 +1,155 @@
+Manejo strangle vendido — vídeo 014/018
+Título — Short Strangles: Options Management Strategy
+YouTube — https://www.youtube.com/watch?v=bRnh1phWaDk
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 75
+
+[0:02] [Music]
+
+[0:08] So, welcome back to the options crash course strategy series. My name is Jim Schultz. I'm glad that you are here with me today. This is a very exciting moment
+
+[0:16] because we are going to dive into the undefined risk category and we're going to do so head first with the short
+
+[0:24] strangle. We're going to follow the same protocols as what we've done with all the other videos up to this point. We're going to talk about managing winners.
+
+[0:31] We're talk about managing losers. And we're going to talk about everything in between. So, let's do it. And let's begin with the structure of a short strangle.
+
+[0:43] So, the short strangle is one of the simplest undefined risk strategies that you could select. It consists of two legs. an out- of-the- money short call
+
+[0:53] above the current stock price and an out- of-the- money short put below the current stock price. That's it. Now, on
+
+[1:00] entry, there are a few things that you want to look out for. Number one, since this is a short premium strategy, it is best suited for a high IVR environment.
+
+[1:10] Now, ideally, this would mean an IVR that's greater than 50, but at times an IVR that's maybe 25 or 30 might be high
+
+[1:19] enough. There is definitely some flexibility here. Number two, and specifically two strangles, we want to make sure that we collect enough on
+
+[1:27] entry. We typically set our minimum bound around $1 across both the put and the call. And the reason why is very
+
+[1:35] simple. This is an undefined risk strategy. So, we want to make sure that we are fairly compensated for taking all of that risk. Number three, also
+
+[1:44] specific to a strangle, a great starting point for your strike selection would be somewhere around the 16 delta mark. A 16 delta short call, a 16 delta short put.
+
+[1:55] This is a classic one standard deviation strangle. Use this as a reference point to determine where you want to select
+
+[2:02] your strikes. You may want to collect more premium. You may want to increase or decrease your probabilities. That's
+
+[2:10] perfectly fine. But starting with a one standard deviation strangle is a really great foundation.
+
+[2:17] All right, so now we know how these guys set up. Let's get to the fun stuff.
+
+[2:21] Managing those winners. This is going to be pretty simple. This is going to be the same procedure that we have followed with our other short premium strategy,
+
+[2:29] short verticals and iron condors. We take these guys off at 50% of max profit. So, for example, if you sell a
+
+[2:37] strangle for $2, you're looking to buy it back for $1. You sell a strangle for $150, you're looking to buy it back for
+
+[2:44] 75 cents. It really is that simple. The one thing that you want to make sure that you do here, though, is don't take
+
+[2:51] the legs off separately. Don't lag out of the trade. Our research has shown there's no long-term benefit to doing
+
+[2:59] this. So, keep it very simple. On as a package, off as a package. All right.
+
+[3:05] What about these not so fun guys? What about these losers? Well, I hope you have your Powerade Zero handy because you're going to need those electrolytes.
+
+[3:13] This is going to be a lot. First up, if the stock is between your short strikes, don't do anything. If the stock is
+
+[3:22] between your short strikes, even if it's moving around a lot, the strategy is working. Let it work. It isn't until one of the short strikes gets hit that the
+
+[3:30] adjustment protocol to follow is triggered. All right. So, what happens when the stock rallies and your short call gets hit? The stock falls and your
+
+[3:40] short put gets hit. It's basically a three-step process with a fourth bonus step that you can execute at your
+
+[3:48] discretion. So, let's get into it. All right. Step one, you roll the untested side into a tighter strangle where your
+
+[3:56] objective is to reduce the magnitude of your deltas by 30 to 50%. So, for
+
+[4:02] example, let's say you put on that one standard deviation strangle to begin with. So, you're pretty delta neutral on trade entry. Let's say the stock rallies
+
+[4:11] up to your short strike or maybe through your short strike. Now, your position deltas might be around minus 50 deltas.
+
+[4:19] What you would want to do is roll that short put up until you have trimmed the magnitude of those bearish deltas by 30
+
+[4:27] to 50%. So if you're at minus 50, maybe you're looking to reduce your deltas to minus 255 or minus 35, somewhere around that 30 to 50% magnitudinal reduction.
+
+[4:41] The same would be true if the stock fell. You would roll your call strike down to again reduce the magnitude of your bullish deltas in this case by 30
+
+[4:50] to 50%. All right, so what if the stock still continues to move against you?
+
+[4:56] This is where you go to step two. you roll that untested side into a straddle.
+
+[5:01] Now, so if the stock is continuing to rally, you're going to roll that short put strike all the way up until it shares the same strike as your short
+
+[5:10] call strike. If the stock is falling, then you would roll the short call strike down all the way to share the same strike as the short put strike. All
+
+[5:19] right, but what if that's still not enough? What if the stock continues to get away from you? the stock continues
+
+[5:26] to move against you, you go to step three. You're going to want to go inverted with your strangle. This means
+
+[5:33] you roll your put strike up above your call strike if the stock is rallying or you roll your call strike down below your put strike if the stock is falling.
+
+[5:43] Doing this will really help to control and mitigate your directional exposure on the position. Now, naturally, if I
+
+[5:52] was in your position right now, the number one question that I would have is, "All right, Jim, how do I know where to set my inverted strike?" Well, to be
+
+[6:00] honest, there is a lot of discretion that you're going to need to apply.
+
+[6:03] There's plenty of pros and cons, plenty of gimmies and gotchas that you need to consider, but here is a great reference
+
+[6:10] point. Consider moving your inverted strike to the new at the money strike.
+
+[6:16] The reason why this is a great reference point, a great anchor in the sea, if you will, is the at the money strike always has the greatest amount of exttrinsic
+
+[6:25] value. So if you move to that strike, you can be assured that you are maximizing the exttrinsic value that you
+
+[6:32] are collecting on the trade. What you really want to be aware of here is the width of the inversion relative to the
+
+[6:40] credits that you have collected. Because your best case scenario now is the stock stays between your two short strikes and
+
+[6:47] the two options are in the money. So you can buy back that strangle for the width of the inversion. So for example, if you
+
+[6:56] have a $5 wide inverted strangle and you've collected $7, if the stock were to expire inside of those two short
+
+[7:04] strikes, both options would be in the money. The total intrinsic value would be the width of the inversion for $5.
+
+[7:11] you collected $7. So, you would end up netting a positive $2 profit on the trade. So, you always want to be aware
+
+[7:19] of this relationship because things are a little bit different now from what they were with a regular strangle. All right. Now, that fourth step that I
+
+[7:28] promised you, the bonus step, you can always roll out in time. You can always add duration to the trade. And you can
+
+[7:35] do this whenever you see fit. You can combine it with step one. You can combine it with step two. You can combine it with step three. So, how do
+
+[7:42] you know when is the best time to pull the trigger on this bonus step? Well, remember, we typically like to keep our
+
+[7:49] short premium trades around 45 days to go. So, if there's still around 45 days to go in the current cycle, like 47 or
+
+[7:58] 43 or 40 or 39, then I would consider sitting tight. But if you've gotten to a
+
+[8:05] point where there aren't close to 45 days to go, maybe you're at 21, maybe you're at 25, maybe you're at 30, this might be a really good time to roll this
+
+[8:14] position out, add that duration, and use this bonus step. Now, a quick disclaimer, that entire protocol is a
+
+[8:23] great guide to follow. And the reasons why are these. All along the way, at every step in the process, you are collecting credits. You are reducing
+
+[8:32] risk. You are widening your break even points. But is this the only way that you could adjust a short strangle?
+
+[8:40] Absolutely not. Are there other viable successful ways to adjust a short strangle? Absolutely. But if you are
+
+[8:49] brand new, if you are just gaining experience and you are just getting your feet wet, then start here. As you get
+
+[8:57] some more exposure to the markets, as you gain that experience, by all means, man, tweak it, tinker it, and make it your own.
+
+[9:07] All right, lastly, what about that dance floor? What about those trades that aren't really winners? They're not really losers. They're just kind of hanging out somewhere in the middle.
+
+[9:15] Well, this is pretty simple and it's going to be very similar to what we've done with our other short premium trades, the short vertical, the iron
+
+[9:23] condor. Look at IVR. If IVR is still high, if it's still elevated, then consider keeping it on. But if IVR has
+
+[9:31] come down, if IVR has collapsed, then consider taking it off. All right, guys.
+
+[9:37] Man, you made it. That was a lot. By all means, save this video for future reference. You might need to watch it a
+
+[9:45] time or two or 10 before it finally sinks in. And share it with a friend, man. Share with one of your trader friends that is learning about undefined risk strategies, that is interested in
+
+[9:53] short strangles. That would be really, really terrific. And when you are ready, I will see you in the next video, the short put. We'll see you there.

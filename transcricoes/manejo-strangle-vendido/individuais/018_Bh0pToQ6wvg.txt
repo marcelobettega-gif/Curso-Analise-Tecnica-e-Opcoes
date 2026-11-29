@@ -1,0 +1,1157 @@
+Manejo strangle vendido — vídeo 018/018
+Título — The Complete Guide to Selling Strangles
+YouTube — https://www.youtube.com/watch?v=Bh0pToQ6wvg
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 576
+
+[0:00] What's up, man?
+
+[0:00] Hey, Tom and Tony. Thanks. Thanks for having me on the line. Uh, just got the update for Lost Dog and being able to use this software and peruse around. I
+
+[0:07] got all my stuff uploaded. It's been great to use that. So, thank you for pushing that software out there and excited to see the future for that. Two quick questions, trading related. Uh,
+
+[0:15] Tom, if I tend to agree with you that nobody knows a damn thing as far as uh where the market's going and what direction it's going to be. I like to
+
+[0:22] trade the indices mostly, you know, S&P and that in that area doing strangles or iron condors. And so if I uh if I agree
+
+[0:30] with that mentality and that the the markets generally have just slow upward drift, why do people go major directional in the indices specifically and understanding that there's positive
+
+[0:38] drift and that there are big moves up and down. But what isn't the the strangler 16 delta trade just typically a better easier way to just trade that market?
+
+[0:47] Not for everybody. I mean, there's a lot of people that really don't understand why you would ever do that, you know, like like listen, conventional wisdom con just
+
+[0:55] industry convention just in general is just, you know, buy stocks, close your eyes, that kind of thing. And, you know, when that works, it's hard to argue against it. But, I mean, for an active
+
+[1:04] trader, it's very hard to see why you would just close your eyes and buy stocks because there's so much strategy. There's so many things you want to do.
+
+[1:10] But for the rest of the world, you know, we talked about the numbers yesterday.
+
+[1:13] there's, you know, 80 million people involved in the markets and only a couple million of those are considered kind of active. So, I think for the
+
+[1:21] majority, you know, whether it's 90 or 95%, it just doesn't make any sense.
+
+[1:25] And we talked about this a little uh a couple of days ago when we were talking about like kind of that Warren Buffett kind of style of trading, longer term horizons. Most people's horizons a lot
+
+[1:34] shorter now. You know, there there's interesting because we Ryan yesterday um Jeff, who's our chief strategist here, we posted a new video last night and
+
+[1:44] it's it's the I think the title is the big lie about passive index investing. It was pretty good.
+
+[1:49] Yeah, it's really good and um uh it should be on the Lost Dog site and and Jeff posted it. It's just it's it's about 10 minutes long. It's completely
+
+[1:57] on this topic of you know, kind of what is the story with just blindly going into, you know, passive funds. And I think Jeff really covers it, does a
+
+[2:05] great job with it. If you want to see it, it's it's solid, man. Beautiful.
+
+[2:09] No, definitely check it out. And then one question on that. So, inevitably to go against my own mentality there, when when the market does rip up in your face or rip down in your face when you're doing your delta neutralization, I tend
+
+[2:18] to like I've tried a few different strategies with either using at the money spreads for kind of a risk one to make one uh for that neutralization.
+
+[2:23] I've also tried some, you know, some 30 delta trades. So, it's not a bad riskreward to have that, you know, 25% offset. Just curious, you know, for your trading, do you have one or the other?
+
+[2:32] or do you like just buying stock or what's your typical hedging strategy?
+
+[2:35] I mean I tend to use futures more. So I mean I will buy stocks. Um you know people think I don't trade stocks at all but I actually do trade a lot of stocks.
+
+[2:45] Um but I think I I would use futures before anything else. I mean if it was stock specific like if I for example today if I had to hedge a position like
+
+[2:53] in MU just as an example you know I I would have to use that stock rather than use any of the other NASDAQ indexes cuz it's not they're not tracking together.
+
+[3:01] But normally if I'm hedging Delta, I'm using ES or NQ. That's all there is to it. I think it is the top 10 in the NASDAQ. MU.
+
+[3:09] I think MU is actually worth more than Tesla, right?
+
+[3:11] No, no, I understand that, but I'm just saying today it's not like you wouldn't hedge.
+
+[3:14] Yeah. Yeah. No, I agree with you. I agree with you, but it's but it is part of Yeah. Yeah. No, it is part right. But Brian, yeah, normally both of us we will
+
+[3:22] use we will use um micros or mini futures. It's just so much cleaner. It's easier to get in and out. more inclined now that there are micros. When there
+
+[3:30] were minis, it was it was a harder trade.
+
+[3:33] First question, uh it may get a little longwinded. The second question, but first question is I used to listen to a Tom soft on the tasting network. That
+
+[3:41] guy, he told me to sell like a 15 delta, 20 delta. Yeah.
+
+[3:45] And uh this week you were like, "Hey man, sell the 10 delta in gold." So the 10 delta in Microsoft, excuse me.
+
+[3:52] So I was just curious. Uh no, no, no. I was doing I was doing I was doing everything between that was my twin just so you know that was my other
+
+[3:59] that was the other Tom Saw stuff. Um that was the one who liked risk. This is the one this is the more conservative. This is the new Tom.
+
+[4:07] This is the 10 delta.
+
+[4:08] But Vince yesterday I did some 10 deltas and I did some I did 10 delta in gold in
+
+[4:17] the morning. That's what I was talking about selling the 10 delta puts in gold.
+
+[4:20] And I also sold the 20 delta or 21 delta um puts in crude oil. So I'm somewhere
+
+[4:27] between if you remember what we did back on the tasty research our archives and all the research that our team did over
+
+[4:34] the years the optimal delta is between 16 and 22 because that's where you collect enough premium. You collect enough premium and it to make it kind of
+
+[4:43] worth your while but sometimes you get like either high volatility or you get just a bug up your butt whatever it is.
+
+[4:49] Um, I usually am somewhere around that 16 to 22 number. I kind of stick with all our research. Um, but okay. You
+
+[4:57] know, yeah, you're right. I did a little bit lower than I usually do.
+
+[4:59] Occasionally, like for earnings and stuff like that, you might see me do like a like a six or a 10 delta or 12 delta, but uh yesterday in gold, you know, because you know why I did it?
+
+[5:09] Because I was collecting I think $24 or $25 for the 10 delta. I'm like, hell, that's a lot of money.
+
+[5:17] Okay. Okay. All right. So, just relative to Yeah. Yeah. Yeah. Sometimes sometimes. Yeah. Yeah. That's all.
+
+[5:23] Okay. The second question I had, it's a more of a mechanical idea. I just kind of wanted to shoot to you and I didn't know if just tell me your opinion on this. So, on a hypothetical $100,000 account.
+
+[5:33] Yep.
+
+[5:34] If you take a position, Yeah. We're listening. We're listening.
+
+[5:38] Can't believe NASDAQ's down today. I would have bet a shitload of money if you had come to me before the opening and said, "Give me a number." Yes. Right. Will you book this? Yes.
+
+[5:46] Will I book that bet? I would have said I booked that bet. Yes, sir. All right. Go ahead, brother. What do you got?
+
+[5:50] Okay. So, $100,000 account and a hypothetical, [clears throat] let's just say soybeans. I'm going to fill a a strangle. It's going to use $5,000 in buying power. Yep.
+
+[5:59] I'm going to try to collect about u what? Two $2,000 in credit. Sure. U 20% of that. Okay. So, if you sell it 50%,
+
+[6:07] that guy's going to make a,000 bucks on that trade, right?
+
+[6:10] Uh if you lose if you lose uh if you sell at 100%, that guy's going to lose 2,000. Um Yeah. If you if you you know take a loss at 100% loss, right?
+
+[6:19] Okay. So, if you if you're around the roughly the 20 delta Yeah. that guy still made money that month. Does does that compute? Yeah. Yeah.
+
+[6:27] If he had two losers and eight winners, that guy made money. So, I've always struggled. I can always get it's easy when you get to 50% and close out and you you make money. That's the the hard
+
+[6:35] part for me is the losers and I rolled down the untested side and I have done like for example I was in corn and I got my head knocked off and I'm still in it
+
+[6:43] and I just rolled out in time and I and I'll eventually break even or make a little money there. But is it is would it be wrong or would you laugh at that guy hypothetically if he just got to
+
+[6:51] 100% and closed that trade out and maybe even stayed in the same product if all if all No, I wouldn't I wouldn't laugh at him, but I would I would say that it's it's it's hard you put more risk on yourself.
+
+[7:00] If the the earlier if your default is to take the profits a little earlier, yeah, you're going to get a smaller percentage, but you are going to put yourself in a position where I think
+
+[7:09] over time you're going to have you're [clears throat] you're you're going to put yourself in less in many less in a lot less stressful positions. So, my
+
+[7:17] preference is always to, you know, to take the earlier default for profit taking rather than try to stretch it to the max.
+
+[7:25] Oh, no, no, I'm saying take profits at 50%. I'm not arguing that. I'm saying the loss. Okay. Yeah.
+
+[7:31] I always struggle with when do I close this trade out as a loss. Do I just keep rolling? Just I'm married to it and just stay and never get out until I at least
+
+[7:38] I'm sorry. I I misunderstood what you're saying. So So the answer to that is that the difference between taking your loss
+
+[7:45] at at um 1x 2x or 5x or just continuing to roll is minuscule. It's a very
+
+[7:53] marginal difference. meaning over time as long as you can avoid you know the three and four standard deviation moves against you um over time whichever
+
+[8:02] number you pick the most important thing is that you stay consistent it doesn't matter which which which multiple so if you use 1x 2x 5x it doesn't really
+
+[8:12] matter or you never do anything but continue to roll you just have to avoid those three and four standard deviation moves and and again it's not that easy
+
+[8:20] to avoid those but you know they only happen once or twice a year and So the the simple answer is the [clears throat] key for me with this one, you just need to be consistent.
+
+[8:28] Yeah. Just be consistent because doing consistency is the most important thing.
+
+[8:32] After consistency that you'll pick your approach. Hey man, we got to we got to run. Yeah. Okay. Okay. All right.
+
+[8:38] But no, thanks man. Thank you. Thanks so much. Great calls.
+
+[8:43] 99 lost dog. Brandon in Oregon. Brandon, what's up, man?
+
+[8:48] Hey, I Tom. Hey, I've emailed you and Tony back and forth for quite a while going back a couple years here. So, I
+
+[8:57] wanted to hit on a couple walk dog topics. Uh, one of them is about investing, the others about the job. Uh,
+
+[9:03] so firstly, um, I don't know if this is the truth or not, but it seems to me like most stocks either get bought out or sold. So with that assumption in
+
+[9:13] mind, I have a basket of ruffle stocks that I'm short plus some small futures and that's in my air quotes forever
+
+[9:20] stocks. Uh on the job side, um one of the truths that I'm thinking about is the only way to get a raise or promotion
+
+[9:27] is to switch jobs. So when I got laid off on May the 4th, which was not with me, see Star Wars Joe and collecting more premium. How does
+
+[9:36] selling a 30 delta put change the riskreward profile compared with selling a 16 delta put and is the lower probability of profit worth it?
+
+[9:49] I'll leave that one to you because I'm sure you've done research on this. The big one is it's about d you know you're you're collecting significantly more premium.
+
+[9:55] Yeah. I mean from a theoretical standpoint from a theoretical standpoint they're going to be exactly the same.
+
+[10:01] Meaning if you sell the 30 delta put x number of times and if you sell the 16 delta put x number of times, you know,
+
+[10:09] it they're going to work out very similar in the there's not going to be a big difference between your your results somewhere down the line, whether that's,
+
+[10:17] you know, in 50 occurrences, 100 occurrences, 200 occurrences, whatever it is. But for me personally, uh depends on the price of the stock. So if I'm
+
+[10:25] selling more expensive stock, I like the further out of the money, the 16 delta.
+
+[10:29] But if it's a cheap stock, sometimes you can't go to a 16 delta because there's nothing there. What I will say about this is ideally you'd rather be in the
+
+[10:38] 16 to 22 delta range than the 30 delta range based on all the research we've done because the optimal point in the
+
+[10:45] decay curve is wrapped right around that one standard deviation move or somewhere around let's call it that 20 delta
+
+[10:52] number. That tends to be the you tend to make the most money with the least amount of risk. Do you remember if you
+
+[10:59] did any re research that showed that if there was a violation, so if the 30, you know, if that 30 delta really got
+
+[11:07] tested, did it push past the 16 or was that a or or was that a safer zone?
+
+[11:13] Obviously, I know there's more protection because you have more room, but if there's an event, did they tend to just blow through both?
+
+[11:18] I don't know. I don't know. But what you'll [clears throat] find most a lot of times when trading is when you're when you're wrong, you're kind of really
+
+[11:26] wrong. You know, like when you're wrong to like almost to two, like when you sell a 16 delta put, don't wait for that
+
+[11:32] put to be breached. Like don't ever wait for anything to be breached. Like that's the challenge in this business. Like
+
+[11:40] people go, "Well, I don't adjust or I don't do anything until it's breached." Meaning the strike's breached. Don't do that. That's crazy. You pick pick up
+
+[11:48] pick a spot where it's consistent and then and then deal with it when you get to that level of consistency. So maybe it's when the 16 delta goes to 30 delta.
+
+[11:57] I have a rule that I write to everybody when they email me. I say whenever you get uncomfortable, adjust. Like you don't need to wait for some. If you sell
+
+[12:06] something at 16 delta and that thing's going against you and now it's 25 delta and you're uncomfortable, adjust. Yeah. It's a good answer.
+
+[12:13] Yeah. Just adjust whenever you're uncomfortable. Don't don't wait for some crazy rule. If you're bearish in a high volatility market, in a high ball
+
+[12:22] market, does selling puts on an inverse ETF ever offer a better riskreward trade than selling calls on the underlying?
+
+[12:31] Ah, it's interesting. We were talking about levered ETFs and inverse. I don't particip I don't trade them. So, I mean,
+
+[12:40] I have, but it's not a go-to for me. I'm going to say that there's no difference, but I do not know the answer to this.
+
+[12:47] It's an interesting question because if there was a difference, I would think that there would be the opportunity for some sort of an ARP. So, I'm going to say there's no difference.
+
+[12:54] When you sell puts on an inverse ETF, you are going to be collecting a little bit more money than you think you should
+
+[13:02] be. And the reason for that is because inverse ETFs are designed to essentially
+
+[13:09] um to degrade towards zero because that's the embedded leverage inside of them. It's the market [clears throat] structure of inverse ETFs is that they
+
+[13:18] are designed to go down to zero. So, um, so what I would say is that you're going to get
+
+[13:26] don't fall in love with the additional premium you're getting from selling puts. Now, statistically from a theoretical side, they're going to be priced right. So, do they offer a better
+
+[13:34] riskreward than selling calls? I I I I don't think I can I don't think I can say that that's the case. But I will say
+
+[13:41] is sometimes people just fall in love with selling puts on inverse ETFs because a we're in a bull market and b because the the additional premium gets
+
+[13:50] them all excited and it's it's a little bit of a falsehood in some cases. Um I've had some problem children with customers with those products.
+
+[13:58] Yeah. Yeah. There's, you know, not really understanding how the products work, not me, but the customer. I have some problem children out of my own account right now with
+
+[14:05] some inverse ETFs that I that I you know and and I know better and I've I've done some stuff like it that way. Let's go to
+
+[14:12] the next question. And [clears throat] this person writes, "I've been selling
+
+[14:20] further farther out of the money options for a higher probability of profit, but the credit sometime feels they feel too
+
+[14:27] small. Where do you draw the line?"
+
+[14:31] [sighs]
+
+[14:31] It's a good question. I mean, there's times where I'll Tom probably you probably have a much more technical answer. Mine's just feel
+
+[14:39] I look at it and I just say, you know what, it's not at some point if the price isn't high enough, I'm going to say it's not worth the riskreward. It's
+
+[14:47] not worth the capital usage to make whatever that number is. But you're going to have to decide what you know what that number is. So for me, when
+
+[14:55] [clears throat] I'm making a trade, I like to think that it's relative to the buying power requirement. the opportunity to make money, you know, it's relative to that. And if my if it's
+
+[15:04] using enough money and I'm like, it's just not there, I won't make the trade.
+
+[15:08] My rule of thumb is if volatility is low, you go further. You go as far out in time as you can go and you go further away because you get too many outlier
+
+[15:17] moves when volatility is low. When volatility is high, I move my I move my strikes in a little bit because then you're collecting more money and you're
+
+[15:24] getting paid for the risk that you're taking. So, so my general rule is like right now I'm going a little wider and I'm taking less money because there's
+
+[15:33] too many outlier moves. When volatility is higher, I like to go a little wider.
+
+[15:38] So maybe you're at the 20 25 delta. When volatility is high and when volatility is low, maybe you're at the 16 delta.
+
+[15:46] Okay, that that's that's generally my rule. You have to be you have to kind of um be roll a little bit with what's what
+
+[15:54] you're seeing out there. There's too many stocks moving outside the expected move almost on a daily basis. And I'm just rather be wider. You know, I if you
+
+[16:02] feel like you're not collecting enough premium, that's okay. Winners are way more important than collecting premium.
+
+[16:08] Yeah. And uh this will be the last question before we get to Norgas. I'm trying to use smaller position sizes, but when the profits feel almost
+
+[16:17] meaningless, how do I balance account growth with proper position sizing? That's a good one.
+
+[16:26] That is a good one. So, I I'd have to know more about what the positions are, you know, and if you have the ability to
+
+[16:35] maybe do, for example, a [clears throat] strangle rather than iron condor, [cough] excuse me, that will increase, you know, [clears throat] your profit
+
+[16:42] potential if the account size can handle it. But I' I'd need to know more about what the positions are. you know, when volatility is low, you you tend to make less money because you take more risk
+
+[16:51] and you you have to be a little bit more directional. So, what I will say is there are times when you are trading to
+
+[16:58] stay engaged and you're also trading to you're going to make a little bit less money. Um, so you balance account growth and proper position sizing based on
+
+[17:07] where the opportunities are. You know, remember we are opportunists and there's not, you know, this is not like we pick
+
+[17:15] our spots once or twice a year or once or twice a month. We pick our spots all the time, but sometimes opportunity is
+
+[17:22] just it's it's it's a little more challenging than other times. A 30 delta option has roughly a 30% chance of expiring in the money, but it has a 60%
+
+[17:32] chance of touching that strike at some point before expiration called probability of a touch.
+
+[17:38] Which number should actually change and which number should actually change how how you manage the trade?
+
+[17:47] Can I?
+
+[17:47] Yeah, sure. [laughter] Okay. So, your probability the the floor recognizes Liz. Go ahead.
+
+[17:52] Thank you. Thank you. The probability of touch is interesting, but that's only at for me it's only at order entry. I'll look at that and it's something it's good to know and that's true of all
+
+[18:01] options, but the 30 delta is order entry. Everything is managed on order entry. So, I'm looking more at that, especially when selling premium. If it's
+
+[18:08] a 30 delta, you're managing at order entry. Can't buy the insurance when the house is on fire. So, as it gets closer to the at the monies, your probability of touch is going to get higher and
+
+[18:16] higher. But that's okay. That number is going to change. I look at the ding ding ding ding ding. Correct answer. correct answer.
+
+[18:22] I would say just just so just to follow up on that, we can't have the correct answer until Tom puts the icing on the cake of everything that you
+
+[18:30] I would say that we use probability of a touch to get an idea of what are the chances that at some point in a life
+
+[18:38] cycle of the trade you're going to be challenged. Yeah.
+
+[18:40] Like I use it as a challenge number more than anything else.
+
+[18:43] Do you double that number because you get challenged so often on the trades that you make? George. George is back in Nashville. George, thanks for calling back, George. Well, I'm challenged to start with.
+
+[18:51] Okay, [clears throat] I am back. What's up, George? All right, George. What's up?
+
+[18:55] Uh, just a quick Well, one, I wanted to say hi to Liz because um I used to call her and Jenny. I'm I'm the old
+
+[19:02] ballheaded copper that used to work at the options exchange when it is George from Nashville. I knew we met you. Okay, good.
+
+[19:10] Yeah, I Well, I used to be in Orland Park. I used to be in South Carolina. I was in Denver and now I'm landed in Nashville for the rest of my years.
+
+[19:18] I remember because I was right by Orland Park. I grew up in Palis Park.
+
+[19:22] Right. Exactly. But anyway, good to see you. I hope you uh all get joined up again. Uh I'm going to ask you all, I
+
+[19:30] guess, if I'm a little crazy, but I've been putting on this um strangle in
+
+[19:36] SanDisk and I I go out 300 about a year, okay?
+
+[19:41] And I do a 15 delta, okay?
+
+[19:43] I mean, the the premium out there is unbelievable.
+
+[19:47] And usually within about a week or two, I'll pick up $2 $3,000 and and close it out.
+
+[19:54] Okay. Uh you you want to know if you want to donate some of the money to us to [laughter] Is that what you're asking?
+
+[20:02] No, listen. It's a I just it takes a lot I'm sorry.
+
+[20:06] No, it's okay. Takes a lot of buying power. Remember, Sandis, a $1,500 stock.
+
+[20:10] And just to give you an idea on the expected move about 300 days out is anywhere between 800 and a,000 points
+
+[20:17] depending on where you are. So you your 15 delta strangle probably and I'm not looking has a little over a 30% probably
+
+[20:25] close to a a 40 to 45% chance of a touch. Now that touch is probably going to be to the upside uh because of the
+
+[20:33] volatility and the skew that San Disc has. But it's a definite trade that I would put on if I had the buying power and it's definitely a trade that I would
+
+[20:41] want to manage quickly. Ivy rank is only 10 in there.
+
+[20:44] Hey George, also one thing to know the last two months that trade's probably killed. But before that, by killed he means done very well.
+
+[20:52] By by killed I mean that trade's done really well the last two months, but for the first six months of this year because it went straight up. That trade was a death trade.
+
+[20:59] Stock was $600 and it made its way to $2,200. So, so you luckily missed that crazy move from 600 to 2200 and you've
+
+[21:07] been in this range now where where you're right. SanDisk has been paying everybody who's been short premium the last two months. So, just just I'm just giving it some context. Okay. It's
+
+[21:16] worked for the last two months. It didn't work for the first six months of the year.
+
+[21:19] But I do like that George is taking it off quickly after a couple hundred. So, it's jumping into I I also like a Jade Lizard in in a
+
+[21:26] SanDisk uh just capping the upside on the call side because it's the greatest trade ever invented. That's correct. [laughter]
+
+[21:35] I'll take a look at that one, too. Tony, thank you. Good to see you guys back together again. Hope you uh do some more. Thank you, man. Thanks.
+
+[21:44] Thank you.
+
+[21:44] From the dog pound, you ready? We're looking at IV rank. What level do you see when deciding on a short option position? What level do you want to see?
+
+[21:54] Uh, you being a woman, your levels are going to be higher than ours.
+
+[21:58] Please tell us a lot higher. Um I it depends like sometimes when implied volatility rank it when implied volatility is like low across the boards
+
+[22:05] my bar gets a lot lower right but but now because there is so much implied volatility all over I mean I want to see I like I like anything above a 35
+
+[22:15] I think that's a fair it's a fair number in this market I'd say it's a fair number but I like I've been putting them on lower I like over 50.
+
+[22:21] I love over I love over 50 but I mean it's if I'm looking at it I know Marll was at 25 and that's not going to stop me.
+
+[22:27] How about that? Well, in this market, nothing should stop you, but it's going to get we're gonna we're we're gonna at some point like this is a game of musical chairs. Yeah.
+
+[22:36] And at some point, the music's going to stop.
+
+[22:39] But you could have said that all year long.
+
+[22:40] I I'm I'm saying you still have to keep doing it. She's right. You have to keep and a lot of these individual stocks when they go lower, the volatility
+
+[22:47] contracts in there, too. So, it makes the IV rank even lower as they go lower where the ETFs are going to go higher. Yeah. Yeah. So, you rotate.
+
+[22:56] VIX is 1526 right now.
+
+[22:58] VIX is 1686 down 76. The the You're looking at the VIX futures, right? I'm looking at the VIX futures. VIX is 1526. VIX is 1526. Yes.
+
+[23:07] Yeah. So, getting back to just before we wrap up on this like this last segment, we we wrote a whole segment up for you.
+
+[23:14] Would Oh, you would you like me to exit stage left or stage right so you guys can finish your segment? When it comes to defending your position, let's say a
+
+[23:22] strangle, Tom always says that we want to roll the untested side of the trade.
+
+[23:26] This makes sense. Tom also says to not close out the tested side. Do we roll the tested side further out to balance out the original deltas?
+
+[23:40] Yes. When when you roll from one month to the next, you it opens up your your your
+
+[23:47] ideas. You could keep the same strike if you want to, especially if it's still out of the money, but maybe it's too close to out the money. You want to move
+
+[23:55] down a little bit. Let's just say you're getting tested to the downside. Your puts are a little bit closer. You can move your put down a little bit. Get a little bit less delta to it, a little
+
+[24:03] less credit. Also, when you roll monthtomonth, you can open it up. You could do whatever you want. You could change the whole overall position, but intrammon, we roll the untested side
+
+[24:11] down. We don't want to get kind of use more buying power and also ourselves up.
+
+[24:16] You can always reenter a trade. Just remember, you can always recenter a trade.
+
+[24:20] Yeah, you could do it in a month, too, if you really want to.
+
+[24:22] I mean, but talk about staying in the same month. I'm not talking about rolling out in time yet. Talking about staying in the same month, you can always recenter a trade. We call that buying the guts and selling the wings.
+
+[24:30] But the first move that we always make when a trade starts to go against us is we just roll, we just adjust the untested side. That means the side that's being tested, we don't touch it.
+
+[24:40] So, this person is right. We don't touch the tested side. We just roll up the untested side. Now, if you want to touch both sides and you want to recenter the trade, that's fine.
+
+[24:49] You got to get permission. But we don't touch the tested side. We just roll the untested side. Okay? Because there's a
+
+[24:56] reason for that. And the reason for that is by rolling up the untested side, you're not using any more capital.
+
+[25:01] You're not you're not you're not chasing a trade by using more capital. Okay?
+
+[25:05] We get to that point where we're getting to a straddle or maybe we'd go, you probably then look to widen strikes.
+
+[25:10] The first move is always to roll the untested side, not touch the testic side. This person writes, "I currently have two naked puts on in the micro um
+
+[25:20] S&Ps, that's the forward/MEES, each with about 45 days to expiration and 12 delta. One currently has 30 days
+
+[25:27] left and the other has 40 days left. Is it better to ladder these trades or to combine them into two contracts with the same days to expiration? As I build, I
+
+[25:36] would like to enter another future. What would be the next future to enter to diversify?" By future, they mean another put. Yeah, they they mean another. Okay.
+
+[25:45] I I the answer to all of this is yeah, like you can you can combine them if you want to. You can keep them separate if you want to. I would probably keep them
+
+[25:52] separate myself. Uh that's the way I would that's the way I would do it. And if I was adding another one, I would probably do that in another time frame
+
+[25:59] also. It looks like you're trading some uh weeklies here, which is which is great, too. Um so I would have no problem with that. I'd probably keep them in different time frames.
+
+[26:06] I I have the same answer as Pat. I would keep the different time frames. You l you initially laded them for some reason. And I don't know what the reason
+
+[26:13] was, but when you ladder things out, now I'm going to give you a little back of the envelope trick here. If volatility is really high, you might want to move
+
+[26:21] them both to the same month because it's easier to adjust and stuff. But when volatility is low, like it is now, you're probably better off with the ladders because if you ladder something
+
+[26:30] out, you get like this synthetically higher volatility. So, I think you're probably better off with the way you did it.
+
+[26:35] Yeah, I think so. It smooths out the P&L curve a little bit, too.
+
+[26:39] Yeah, I think I think it is. I mean, if you want to add another another futures options, you certainly can. Just make sure just watch your account size, right?
+
+[26:46] Yeah. Just keep your position small.
+
+[26:48] Watch your account size. I sell I sell a lot of strangles. So, the question we're answering today, the trading part of the question is if a short strangle moves
+
+[26:56] against you, do you adjust only one side or do you recenter the entire position?
+
+[27:01] I mean, if you're close to 21 days, you can recenter the whole position. But nine times out of 10, I'm not near that 21day period when this is going against
+
+[27:10] me and I'm just rolling the untested side. It's been pretty consistent since the dawn of time for us.
+
+[27:16] I used to do exactly what Tony just said. I used to always adjust the untested side. I would even go inverted
+
+[27:23] if necessary. I have changed over the last couple of years and I reenter constantly because you're a simpleton as you said a moment ago.
+
+[27:30] Exactly. Because I like I like things in their perfect place. I didn't realize that I had this gene in me. I think I gave it to my daughter. You know, my
+
+[27:39] daughter, if you put a fork out of place in like a drawer, Oh, she would drive me nuts. She would drive you nuts. She would drive me nuts. She's like a nut.
+
+[27:47] And I like everything in this place, every place in this thing where I put it.
+
+[27:53] [gasps]
+
+[27:54] Like if there's a cup that's missing from like, you know, she's like, "Where's the cup?" I'm like, "You have that, too. Unless it's your desk." And then if it's your desk, it's just it just could go anywhere.
+
+[28:04] I used to adjust all I used to adjust the untested side. Roll them up and roll them down all day long. I now reenter
+
+[28:12] more than I adjust. So I've gone a little over the 5050.
+
+[28:16] There's no wrong answer. As long as there's no wrong way to do it.
+
+[28:18] Just remember one thing, like people think when you when you recenter, you have to do it for um like they don't like to do it for a debit because they
+
+[28:26] think they're paying. The reality is it's the same thing. Nine times out of 10, I love selling strangles if you don't sell the call.
+
+[28:34] Okay, that's not your line. You [laughter] can't steal other people's lines. I that line that line may have worked for the last 20 years. I don't think it's going to work for the next 20
+
+[28:42] years. But the standard adjustment rule is to roll the untested side closer to the stock and till you get to a level where the deltas make you uncomfortable.
+
+[28:51] The the real I think the new rule is whenever you have a strangle that moves against you, whenever you're uncomfortable, just adjust.
+
+[28:58] Yeah, I agree with you. And if you want to recenter, recenter. And if you want to now, when you recenter, you recenter to basic, let's just say zero delta. Let's say you were picking up 20 deltas one way or the other. Who cares what it is?
+
+[29:08] Do you go back to zero delta or do you roll?
+
+[29:10] I go back to close. I go back to I adjust by skew. So if I'm adjusting an index product, I sell a little bit bigger delta on the put side. If I'm
+
+[29:19] adjusting an equity product, I sell a little bit um I more delta on the call side.
+
+[29:25] More delta on the call side because they usually have call.
+
+[29:27] Yeah. Yeah. It just depends on which way the skew is leaning. Um I usually try to sell the richer option a little bit
+
+[29:34] more, but but that's it's minor. Like, you know, if I'm selling a 16 delta this morning, for example, I I adjusted a
+
+[29:42] position I had on in um uh crude oil and I crude oil has call skew. So,
+
+[29:49] sure does, especially up almost $3, $104 and change on the uh old V contract.
+
+[29:55] Yeah. So, I sold like let's just as an example, I sold a 17 delta call and a 14 delta put. I just sold a little bit bigger call because I like to sell into
+
+[30:02] strength. Now, obviously with with it up $3, it didn't work. But that's my approach is always to sell into strength. So, you always kind of lean into the side that has the more skew.
+
+[30:13] Yeah.
+
+[30:13] Which is I mean, maybe that's a mechanical thing. I think it's just more of a thing that works for me.
+
+[30:19] Volatility up 20 cents 1870. E- mini S&Ps on their lows or making new lows.
+
+[30:24] uh down 47, NASDAQ doing the same, down 220. Um, do you remember when do you remember when down 47 in the S&Ps volatility would be up 10%.
+
+[30:33] Yes, it'd be up the the VIX would be up a$180. Yes.
+
+[30:37] Now it's up 20 cents. It's one freaking percent.
+
+[30:40] Yeah, it's actually a dollar off of its highs. It trade up to about 1960 about 48 hours ago overnight. Uh, when the EM
+
+[30:47] S&Ps weren't too far from this level right here.
+
+[30:50] True story. 2007 when the market was uh just like it is now. It was up but it hadn't we hadn't peaked. It's a year
+
+[30:57] before they peaked. Like it was the end of the summer of 2007 kind of going into like September October 2007. Um I got a
+
+[31:05] call from a reporter who I was really friendly with a columnist really friendly with at the Wall Street Wall Street Journal and he was writing a
+
+[31:12] story for Barren. I think they're owned they're both owned by Dal. And he was writing a column that week for for Barren. and he he was like the option
+
+[31:21] guy and he goes are we ever going to see another uptick in volatility like he goes whatever happens to this market
+
+[31:29] because same thing you just said he's like whatever happens now at the time V was trading like 10 11 12 in that range
+
+[31:38] and he said do you think we and it had been there for a year a year almost a full year and he's like do you ever think that this we he
+
+[31:48] entered a new paradigm where volatile is never going to have another update.
+
+[31:52] And he goes, "Is 12 the new whatever is 12 the new 17 or whatever it is." And I go, "You know, you just saying that he's
+
+[32:00] I'm like you." Because we would joke around time like, "You just saying that makes me want to get short, but timing is everything." It was a year early. Yeah. Right.
+
+[32:08] It was off by a year and then volatility went to 80 the next year. So, you can never put a fork in volatility. Remember, volatility is mean
+
+[32:17] reverting both ways. So, if the mean is 18, and well, right now it's 18, so we're at we're at the long-term average,
+
+[32:26] but and we haven't seen 12 in like forever. No. So, it's just back to kind of average.
+
+[32:31] Mhm. Um uh the one thing just to wrap up this uh the rolling piece
+
+[32:39] if you we roll we roll we roll and we adjust we adjust we adjust all in the same month never moving out to the next
+
+[32:46] month until we get closer that inside of 28 days close to 21 days then there's no reason to stay in the same month reduce
+
+[32:53] your risk by 25 or 30% move out to the next month. asks, "How often do you skew your strangles?
+
+[33:01] When index ball spikes on a down day, would you skew deltas expecting a short-term bounce?"
+
+[33:10] I mean, I I would say I skew frequently um to the point where I'll a lot of times I won't even do if I'm bearish, which I am now, I might just sell calls.
+
+[33:21] I might not even do, you know, do the puts, but if I'm going to do the puts, I'm definitely going to go, you know, further out. The answer is would if on a
+
+[33:29] down day or I guess you could say on an up day if you think it's going the other way. Sure, there's nothing wrong with adjusting. If you think that you've got
+
+[33:37] a little bit of a profit and you think that there's going to be a snapback either back up or back down, absolutely nothing wrong with adjusting. I would say that's more on a, you know, shorter
+
+[33:46] term because the options if you're out 40 days, they're not going to move that much unless there's a significant intraday move. [snorts]
+
+[33:53] Yeah. So, um, uh, I would say I skew my strangles at least 50% of the time. And I would
+
+[34:02] say that strangles are probably my number one, you know, strategy that I use. I I did post a video last week. If you haven't seen I think in the video you said that.
+
+[34:11] Yeah. And if you haven't seen it yet, it's it's called 11 11 boring strategies that I use every day. And um and I
+
+[34:20] absolutely trade strangles every single day. And I would say that um at least 50% of them are skewed. Um and when ball
+
+[34:28] spikes on a down day, I don't necessarily do it on that day, but maybe the next day. But like, you know, stocks that are beaten up, I'm a contrarian, so stocks that are beaten up, of course I'm
+
+[34:36] going to skew the strangle. and stocks that are too expensive. Of course, I'm going to skew the strangle or in my opinion too expensive. I'm going to skew the strangle the other way. So, this is
+
+[34:44] it's pretty normal practice for us. Um, and also last question from the dog pound before we get into today's trades.
+
+[34:53] The expected move on a covered call position um is the expected move on greater than the call strike. So,
+
+[35:01] they're short a call with inside the expected move.
+
+[35:04] Um, are there techniques to get more dollars to mimic the stock alone?
+
+[35:10] Yeah, in the context of MU they're talking about. Here, listen, here's my answer to this question, and this goes to Jeff from the Dog Pound. If you have
+
+[35:17] a covered call position on and and [clears throat] you know, you're inside of the expected move or whatever it is,
+
+[35:24] um, I wouldn't be worrying about techniques to get more dollars to mimic the stock alone. I would be worrying about I would be thinking, "Oh my god, I
+
+[35:33] can't believe that this thing works so well." Like this is this is a question that nobody would ask except if you've
+
+[35:40] had a stock that's gone from 500 to 1,200. You know, I I mean, this is a question that we'll get when stocks basically never have a downtick. I mean,
+
+[35:48] two days ago, MU was trading at 805 premarket and yesterday it almost traded at a,000. So, you know, I get it. So, you're wondering, well, it blew through.
+
+[35:55] I didn't get to, you know, get the max value.
+
+[35:57] I didn't get the max. They cut they they cap my profits. Yeah.
+
+[36:00] Okay. Great trade. Let's move on. You know, don't don't overthink this thing.
+
+[36:05] You if you're selling a 30, 35, or 40 delta call against the stock you buy or 25 delta call, whatever it is. I'm
+
+[36:13] sorry, not 25. If you're selling, yeah, 25. Yeah, maybe it's 25. Say you're selling 25, 30, 35, maybe even 40 delta call against the stock that you're
+
+[36:22] buying. All you should be thinking about is I can't I just really hope this stock goes up. And in the future, if you want to change the strikes and you want to
+
+[36:30] give yourself more room, then you'll do that in the future. When you make the decision to do the covered call, you pick where you're capping yourself at that point and you hope you're right, whatever it is.
+
+[36:38] When should I take this off or should I just hold it through earnings? No, I wouldn't hold it through earnings.
+
+[36:45] I mean unless you you your your expect 25% already on the chart.
+
+[36:50] So so so I think that the volatility in Microsoft will start expected will start to what what's your earnings
+
+[36:58] what is it expiration in August? You said August expiration August 21st earnings uh July 29.
+
+[37:04] Yeah. So I would probably be out um my goal in that position. The way I think about things like that is they start to pump a little V into that. Um, I think it's going to be very difficult.
+
+[37:15] It's a $40 expect to move by August.
+
+[37:16] But I think it's be very difficult to make money between July 15th and July 29th because I don't think that you're
+
+[37:24] going to see Valve come in a lot cuz I think that's when they're going to start pumping in the earnings premium to Microsoft between July 15th, which is
+
+[37:32] next Wednesday, and the 29th. I mean, obviously it may come in a little bit, but I don't like that trade for those 14 days. So, if it's me, I'm out of that
+
+[37:42] trade next Monday or next Tuesday. I'm not out of it today because I think if you got like a couple of, you know, if the stock bounces or or even sells off
+
+[37:50] here, it doesn't really matter. But if the stock moves a little bit in the next couple of days over and you take the weekend premium out, I'm out of that trade Monday or Tuesday.
+
+[37:58] Sam, I would also say if you have more than one contract, you could always consider taking off part of the trade.
+
+[38:02] But I I I like I like closing that trade out before, you know, up sometime next Wednesday or before. I think they take the weekend out. I think you're going to
+
+[38:10] be up about 30% on that trade. Maybe 32% by the middle of next week. I take the trade off and move on to the next trade.
+
+[38:18] Okay. So, generally you suggest that for all situations like that, like I have a
+
+[38:25] hood trade that expires on July 29th as well. I mean, not sorry. Earnings are in July 29th.
+
+[38:33] So, I should take that one off by next Tuesday, Wednesday.
+
+[38:37] Well, Hood has been interesting because that stock's been on an absolute tear, you know. So, Hood, my situation might be a little different. Um, I would still
+
+[38:45] take that off or I would I would have I would be more comfortable rolling Hood to August. The reason I say that compared to Microsoft is Microsoft's
+
+[38:53] hasn't had any kind of move at all. So, I think Microsoft might move. Hood's already had, you know, a 20 handle move um recently to the upside. So, I would
+
+[39:01] like re I like the idea of reentering Hood far outside the expected move, but recentering in August. So, I roll Hood to August because the voler is decent.
+
+[39:11] It stocks already had a huge move. I kind of like Hood Hood usually has has it's missed on its last like five
+
+[39:18] earnings. Um so, I kind of like Hood around earnings. Um, but I would move move that to August and recenter.
+
+[39:25] Great. Thank you so much. Thanks, Sam. Enjoy the show.
+
+[39:28] Le let's define what skew is first because I think what this person is referring to is SKEW, which you can type
+
+[39:35] in on your platform SKW because it's an indicator that's supported by the CBOE and it's currently, if I remember
+
+[39:44] correctly, around 150. I haven't looked at in probably since last week since last Friday like
+
+[39:52] 150 151 152 where is it? SKW.
+
+[39:59] Um SKW is not coming up.
+
+[40:02] Okay. Well, here it comes. I'm sorry. 15158. Okay. 15158. Yeah. So, let's explain what skew really is.
+
+[40:10] SKEW measures outlier risk. So when we talk about skew for options, there's two
+
+[40:18] things we talk about. Number one, we talk about either are calls more expensive than puts or puts more expensive than calls. That's option
+
+[40:26] pricing skew. But when you talk about SKEW skew, that 151 that you pull up
+
+[40:33] measures how the market is pricing outlier risk. So when it goes over 150,
+
+[40:40] what it's saying is that out-of-the-oney options are expensive.
+
+[40:45] Like over two standard deviations away, it's saying the options are expensive because the the market's nervous. It's volatility is low. So the market's nervous about something big happen.
+
+[40:54] What's the range?
+
+[40:55] The range could be anywhere from 120 to from 115 to 165.
+
+[41:02] Okay. So it's the high end. It's the high end which means there's a lot of nervousness about an outlier move. Now if the skew drops down
+
+[41:11] okay but then as as we're saying this we're saying trading is tough right now because you got such low ball.
+
+[41:17] So that's the whole reason why skew's high right so skew's high. So if it so the question being what catches your eye so
+
+[41:24] it catches your eye 150 is something I don't look at but if it's 165 you'd say would be that high end of the range.
+
+[41:30] We're really close. Does this catch your eye to say 160 one one Anything over 150 is a red flag.
+
+[41:38] Anything over for a move. Typically research shows one direction.
+
+[41:43] Anything over 150 is like you got to be a little bit nervous. Anything over 160 or 165 you're at the top end of the range which means the marketplace is
+
+[41:52] telling you hey something bad's going to happen. We just don't know when.
+
+[41:57] But and when it gets down to 115, that's when complacency is like gets ridiculously it's just like right now you'd say, "Oh,
+
+[42:05] the market's really complacent." Well, it is, except people are buying junky out of the money options. That's why those aren't coming in as much.
+
+[42:13] From the dog pound 99 lost dog from the dog pound. You guys are successful in both trading and business, but it's still but still nice to dumb questions
+
+[42:22] and humble. How do you guys keep it real like that?
+
+[42:27] I this is what you see is what you get with the three of us. That is a fact and it's always going to stay that way. So,
+
+[42:35] I appreciate the comment. Uh but this this is what we are. It's not this is not it's not an effort to act like this.
+
+[42:42] This is just this is what we do. Yeah, we love all your stupid questions.
+
+[42:46] [laughter] No, I'm just kidding. Come on, man. We've been answering crazy questions now. So, what a great I heard somebody 25 years I've been answering insane questions about everything, but they're not so crazy.
+
+[42:55] I you will you'll appreciate this. I heard somebody in a presentation.
+
+[42:58] Somebody said, "Can I ask a stupid question?" And the person said, "I think you're more than capable." [laughter] There you go.
+
+[43:07] From the dog pound, would you recommend buying synthetic bull options instead of 100 shares of stock and selling the
+
+[43:15] calls against it? We've we've talked about this and yeah, again, nothing wrong with it. If it's from a capital efficiency standpoint, if it works for
+
+[43:22] you and it gives you more opportunity, go do it.
+
+[43:25] It's a lot of work to get loan 100 shares of stock or thousand shares of stock to do it, you know, use doing it synthetically, but if you want to, go for it. Go for it.
+
+[43:32] It's very It's less efficient from [snorts] a execution standpoint. It's more efficient from capital use. Yep.
+
+[43:38] All right. The next question is interesting because [laughter] I had to do something with respect to this question because this has been a debate
+
+[43:47] we've had for a long time. The first one is what's the difference between implied volatility percentile and implied
+
+[43:55] volatility rank. We get this question a lot because we pretty much only use implied volatility rank. Yeah.
+
+[44:00] Based on all the research we've done over the years, we prefer rank. It's just easier. It's more consistent. But the difference is and I wrote them down
+
+[44:08] in the slide so everybody can see um rank is implied volatility rank is rangebased. So it's high and low
+
+[44:17] it's relative to itself for the year for the last 52 weeks. Yeah. For the year.
+
+[44:21] So So when it's on its low it the IV rank would be zero. When it's on its high it would be 100. It can go outside of that range and go below zero and
+
+[44:27] above 100 but only intraday. Overnight it goes back to zero or 100. And then implied volatility percentile is
+
+[44:36] frequency based. It's the percentage of days. Neither one is right or wrong.
+
+[44:42] Okay? It's just we it go you can have IVP let's say of 20 and an IVR of 80 and that'll be really confusing. So we do is
+
+[44:51] we just stick to one and um you know I use IVR. Most firms have copied us and use IVR as the primary but it's up to
+
+[45:00] you. So the IVP is the I actually I had to look at this to say make sure the definition it's the number of days the
+
+[45:08] percent of days yeah that that you are above or below what the you know what it so it's the percentage of days versus just the higher low extreme
+
+[45:16] correct I I I'm an IVR yeah we're all IVRs we we've done some really good research on this over the
+
+[45:23] years and um um you can probably find it on YouTube or in you know if you Google it um but we've done bunch of we've
+
+[45:31] commissioned a bunch of studies and we did it when we owned a think tank. So you can read all the reasoning behind it, but it's mostly about consistency.
+
+[45:38] It's just about not flipping back and forth to whatever's convenient for you.
+
+[45:42] That's really what it's about from the dog pound. Um, did you trade CLV6?
+
+[45:51] Do the mechanics of not opening a trade with less than 21 days or with with less than 21 days not applied to futures? I
+
+[46:00] mean, the reality of futures, whatever the front month is, that's what I trade. Yeah. Did we roll out? I don't know. I I don't I don't think they rolled yet.
+
+[46:07] But whatever the front month is, that's what I trade. As soon as the front month changes, then I go to the next one. I don't even think about it. Whatever we have V on the board, so that must be
+
+[46:15] front. that must still be the active month.
+
+[46:18] The way we build technology is we only show the it's too hard to remember what's the front month for everything.
+
+[46:23] So on our [snorts] on the watch list of all the software we built both on Thinker Swim and on Tasty the they display the front month.
+
+[46:32] Yep.
+
+[46:32] As the default rolls so long as you have it set in your watch list, they just roll. They'll do it automatically so you don't you don't have to worry about it which is awesome.
+
+[46:42] Yeah. So we're going to go to the next question. You talk about skew for options. What would what would be
+
+[46:50] considered a skew or a ratio or a skew that would catch your attention?
+
+[46:54] What are your thoughts on the idea of IV being bigger than realized volatility?
+
+[47:01] But fat tail events happen more often than they should statistically. Do you guys ever hedge?
+
+[47:07] Yeah. So, you know, like um implied volatility. So, Nick, this is a this is a fun question because think about this
+
+[47:15] for a second. You're asking what are your thoughts on uh implied volatility being greater than realized volatility?
+
+[47:23] And if you think about it, implied volatility, which is what's going to happen in the future or what may happen in the future has to be because implied
+
+[47:31] volatility means look looking out into the future and realized volatility is looking backwards what actually happened. There's no way that the future
+
+[47:41] can un be underpriced for well could be more certain than the past. That's right. You can't have more certainty.
+
+[47:49] Realized volatility is is is always going to be less than implied volatility. Now now again 15% of the time realized will be higher but that's
+
+[47:57] irrelevant. The the the way volatility [clears throat] is priced is implied volatility is priced higher than realized volatility. That's the whole reason that people like me sell premium.
+
+[48:07] But fat tail events do happen statistically way more than in the markets way more than they should
+
+[48:14] statistically. That's what we call, you know, there's some famous books written about this fooled by randomness and things like that where essentially they're saying, you know, even though
+
+[48:24] this is this is an it requires an outlier move and has like less than a 1% chance, that 1% chance happens way more than a 1% chance is supposed to happen.
+
+[48:33] And that's the beauty of markets and that's why you should always be long the crap. I [snorts] would argue that that's a you know that's kind of a nim to lead
+
+[48:42] way to look at markets and trading and it's a very academic approach but I believe it's I believe it's a failed approach um for individual investors and
+
+[48:51] for traders and I would strongly recommend that if you're playing for a one-hit wonder it's an absolutely stupid way to trade. Um do we hedge? Of course
+
+[49:00] we hedge. um it's not a big part of what we do. In fact, I don't love to hedge.
+
+[49:04] But do we hedge? Certainly. But the reason that implied volatility or future
+
+[49:10] moves um relative to what actually happens um they have to be priced on top of that. And that's the reason again that people sell options.
+
+[49:23] I mean, you're not you're not going to sell them at fair value. You're not going to sell them under fair value.
+
+[49:27] You're going to sell them at a premium to fair value. and you're going to hope that you stay inside of that range. And then when you do get those fat tail events, that's when you get hurt.
+
+[49:37] Okay, there you go. Um, Nick, it's a great topic though because there's so many fun articles and books
+
+[49:45] written on this and and classes taught about this. I mean, from MIT to NYU, um, this is a topic that that gets debated
+
+[49:53] all the time. We feel very strongly about selling implied because realized is lower.
+
+[50:01] Okay, there you go.
+
+[50:03] Is theta decay actually constant or is collect theta every day one of the most oversimplified ideas in option trading?
+
+[50:13] It's a great question. Um, theta decay is not consistent and it doesn't have to happen every day.
+
+[50:21] Remember, volatility goes higher, your theta decay is going to be muted or maybe even expand, go against you. With
+
+[50:29] the stock not moving, your your options actually go up. This is why we look to sell volatility when it's already gone up, thinking that even if it does get
+
+[50:37] bid, it doesn't go up as much. So, um it is it can be a little oversimplified, especially by the charlatans on the on
+
+[50:45] the internet who you know, here I am with this income trade. I'm, you know, you and I have backed traders where I sold it for $4. Um, I'm going to make
+
+[50:53] $4,000 on this on this 10 lot. Well, it's trading $10. You're down $6,000.
+
+[50:58] But at expiration, I'm going to make $4,000. Yeah, but it's here and now.
+
+[51:02] Everything is marked to market. So, it maybe is a little bit oversimplified.
+
+[51:07] It is conceptually or theor it's conceptually constant. It's theoretically not or it's opposite.
+
+[51:17] it conceptually theta is a you know it's a daily number and it you're saying the same thing twice and giving two answers to it.
+
+[51:24] You're g you're saying it's it's black and it's white just rephrasing the same thing.
+
+[51:31] It does not start over again. It's okay. Listen listen listen. I know you have to up your game when I'm here. Like I you can get away with this when Scott's in here. I keep you on your toes cuz I actually listen to what you say.
+
+[51:41] Oh my god. Um go ahead.
+
+[51:45] time decay is is is not constant in the sense that you can you can um what you're looking to say is at
+
+[51:53] expiration everything goes to it goes to par intramon it's on a day-to-day basis lots of different things can happen that's that's the risk
+
+[52:02] that we take and that's what makes trading so exciting um but that said over time there's a decay curve which is
+
+[52:11] undeniable yes So um we frame it as you make you can make premium every day because or
+
+[52:20] there's some predictability to it because because how how probably 85% of the time that comes to fruition.
+
+[52:27] Yeah. Yeah. I mean like we said volatility stays in a lull state 70% of the time because of that that's essentially how you have to frame
+
+[52:35] that's how you have to frame theta. Um, so it's it's it's not a it's not constant on a on a daily basis that you
+
+[52:43] can that you can count on. Like you can't look at your P&L go, "Oh, every day I'm going to make x amount of dollars." If that was the case, then the whole world would do nothing but sell premium.
+
+[52:51] So doesn't quite work like that. But um but over time there are certain we believe there are certain advantages in
+
+[52:59] that decay curve when there are certain times when you can count on it more than other times. Like if you go out a little bit longer in time, if you sell it when
+
+[53:06] it's a little bit higher, if you stay kind of in a certain part of that decay curve, you know, there's a little less volatility to that part of the curve.
+
+[53:15] And so it's it's a little more predictable. At different times, it's a little more predictable. Um, but you can't count on everything. How about um
+
+[53:25] like weekend data is really misunderstood completely. It actually could come out on Friday. It actually could get bid on Friday. I mean, there's
+
+[53:33] no telling what's going on. In fact, if there's some chatter of news coming out over the weekend, it's probably going to stay bid. You do not get paid for the weekend risk that you're taking. Well, you haven't been very often lately.
+
+[53:44] That's for sure.
+
+[53:45] Fair enough. Yeah. Um we have a bunch of different rules like in optimizing theta decay like this
+
+[53:53] decay curve you know it's it's um it gets much m it gets much steeper as you
+
+[54:01] get towards expiration and so inside of the last 21 days we call it 21d inside
+
+[54:08] of that there the risk continues to accelerate but you make more money like the trade-off is the risk accelerates and you make more money But
+
+[54:17] if you want to be in that part of the curve where there's a little bit less risk. So it's anything outside of 21 days.
+
+[54:22] Perfect. It's when the it's when the decay is a little bit slower and uh your your your risk of premium expansion um
+
+[54:31] is just you know it's just less you make less money you take less risk. It's pretty straightforward this game.
+
+[54:38] Um do you worry about position glitching out there for a minute? You all right?
+
+[54:45] Yeah. No, no, no. I'm just thinking about this for a second. Um because we like to talk about like people get all freaked out about gamma risk and things
+
+[54:52] like that. Is is there a time when managing is easier? The further you go away it's obviously it's obviously remember easier to manage.
+
+[55:02] Say again.
+
+[55:02] Is it easier to manage further away from expiration?
+
+[55:06] Well, it's going to move a lot slower for and against you. So So just by its nature, I would I would say but then it would also be theoretically a little bit less liquid maybe. I don't know.
+
+[55:17] I'm just coming up with I'm opposing opinions. [laughter] I like your opposing opinion.
+
+[55:24] Rolling in 21 days. I'll say this. I've said it before on a previous network that will remain nameless by the way, which has fallen apart. But I'm not
+
+[55:31] going to say that cuz I don't badmouth anybody. But I will say, we've said this before, rolling around 21 days, 18 days,
+
+[55:40] 23 days, whatever, has flattened out my volatility curve of the P&L of my portfolio on my option portfolio more than anything else that I've done.
+
+[55:48] Do you know that I don't have one open position on that's that's August left?
+
+[55:52] Yeah, you you probably unless you planned on doing that. You were trading shorter day options for an early.
+
+[55:57] No, I I rolled last Friday, which was 21dt. I rolled every single one of my positions. All right, Beth. Does weekly, daily, or monthly expirations,
+
+[56:06] quarterly, whatever it is, now that we have daily expirations, matter any longer?
+
+[56:13] I mean, obviously, it matters if you have a This is expiration week for August, just so you know.
+
+[56:17] Yes, it is. An expiration week hasn't mattered to us in about 10 years, almost
+
+[56:25] 10 years, because we roll all of our longerdated, which is typically put on at 45 days to the next month when there's around 21 days to expiration.
+
+[56:34] And I think that has been a solid and remains a solid part of my trading. So, I'm going to have to say that it doesn't
+
+[56:43] matter anymore. I wouldn't go on vacation. I would set my vacations or plans or go out or do anything around
+
+[56:52] expiration week. I don't even remember sometimes that it's expiration when it happens. When I first started trading on
+
+[57:00] the SIBO floor and and a kid would get married say she can't get married on that day. It's expiration. So you got to
+
+[57:08] change it. So when I first started trading my wife was old school and she had this count she had these calendars, right? Yeah. Yeah, the old school
+
+[57:16] calendars. I was in a rolodex. Not in that calendar, but I remember.
+
+[57:20] And on the calendar, the third week of every month blocked off. Actually, back then it was once quarter. Yeah.
+
+[57:28] It was quarterly. And the third week of every quarter was blocked off. We couldn't don't bother me. Don't talk to me. No vacation. Don't ask me to go anywhere.
+
+[57:36] No going away. Nothing. And then and then it went to and then it went to monthly. And the third week was always blocked out on the calendar. And I
+
+[57:42] remember when she got pregnant, my daughter was born on on like the Thursday night before Friday expiration.
+
+[57:51] I'm like, "How dare her?" I'm like, "Guys, that kid's been a problem since day one." I blocked this out on the calendar.
+
+[57:57] She's like, she's like, "If I don't kill you, I'll have somebody else kill you." And I did block this out. You [snorts]
+
+[58:06] weren't supposed to do this. Um anyway, due to the explosive growth of zero DT options, which means there's an
+
+[58:12] expiration every day. The traditional expiration roles have structurally changed. Agree. No question about that.
+
+[58:20] Okay. So, the one thing I will say that is important about expiration is there's a lot more nuanced knowhow required
+
+[58:28] today. Like you have to know is am I trading something that has expiration today? Is it tomorrow? Is it Monday, Wednesday? I mean there's all
+
+[58:36] this crazy stuff about it's it's a little confusing. It even confusing to us. A matter of fact, on the Tasty platform um that I'm using
+
+[58:43] on on the mobile, which is the iPad, the September 18 options have a weekly sign next to them, and they're the monthly
+
+[58:50] options. I mean, if I didn't know it, it would be confusing. So, rule number one for us is we always kind of we we always
+
+[58:59] close, roll, adjust, whatever prior to expiration. There's almost no position I take in expiration. Almost nothing. I don't want to deal with it. But there is
+
+[59:08] a lot more nuanced knowhow that's required today. Yes, agreed.
+
+[59:12] There are so many new products and there's so many overlapping expiration cycles like on a Friday S&P you'll get
+
+[59:18] the dailies, you know, the weeklies, the there's a morning expiration, there's an afternoon expiration.
+
+[59:24] They're thinking about doing hourlies, aren't they?
+
+[59:26] Well, there's hourlies now in some of the prediction markets, okay?
+
+[59:29] You know, so it's like hourly S&P things. So, there's, you know, there's a lot of stuff. Mhm.
+
+[59:33] Um, so it's just you close a little early, it it's it's it's just a little easier.
+
+[59:41] Okay. There are fewer, this is a big thing for me, there are fewer big buy programs and sell programs. There used
+
+[59:48] to be, we used to get these markups and markdowns at the end of a Friday expiration that could move like the market's like like a few percentage
+
+[59:56] points. Now you're lucky to get a 50cent move because nobody has to wait until the final day of expiration for big buy programs or sell programs.
+
+[1:00:04] That's correct.
+
+[1:00:05] Those are those are kind of those are you no longer have to wait till the end of a cycle to get all these huge moves. Yep.
+
+[1:00:12] Um here's another thing.
+
+[1:00:15] You got to know if it's cash settled or stock settled.
+
+[1:00:18] Yeah. I mean everything back in the day was stock settled. I mean I know that the OE act was was what we traded but everything else was stock settled. It
+
+[1:00:26] was pretty easy to figure out. SPX, OEEX, those are the only two that are cash settled and everything else was stock settled. Today, you don't know if
+
+[1:00:35] it's future settled, if it's cash settled, if it's uh stock settled, if it's if the futures are settled to cash or future settle stock because they just
+
+[1:00:43] started going future settle to cash, too.
+
+[1:00:45] So, it's there's a lot of stuff. That's why we don't hold to the end of the day because I don't even want to know. I don't even want to deal with it sometimes. There's just so many different choices.
+
+[1:00:53] Yep.
+
+[1:00:54] And then make sure that if you're holding something to the end that you have the available capital and you know what kind of account you're trading in.
+
+[1:01:03] Like sometimes you might be trading in an IRA account, you don't realize, oh my god, I have to come up with 100% of the money on the next day. Wouldn't you say, "Oh my god,
+
+[1:01:11] [laughter]
+
+[1:01:14] or like you could be trading, you know, just know if you're going to end up with a future, you or or you don't know if the brokerage firm might close you down
+
+[1:01:22] because you don't have the available capital." Yeah. And they will shut you down.
+
+[1:01:26] Yeah. And by shut you down, just get out get out of your position to do that.
+
+[1:01:30] Okay. So, those are a lot of different reasons why expirations are structurally different and things have changed, but those are things you kind of have to know. All right.
+
+[1:01:39] Um, would you agree with the dog pound if you had to pick one? Wendy's, McDonald's, or or Burger King? 100%. 100%.
+
+[1:01:47] Well, I don't really care much for McDonald's. Um, I haven't had Burger King in a long time, so Wendy's I think I would choose as the of those three choices, Wendy's, McDonald's, or Burger
+
+[1:01:55] King. Those would I put them in the same order. I'd put them in the same order. Yeah, I agree.
+
+[1:01:59] But if I had to choose fast food burgers, have you guys done any research on one DTE? I've been using them uh if the
+
+[1:02:07] expected move for zero days don't have enough of an expected move or credit. I like to be about $50 $50 expected move on each side.
+
+[1:02:16] Yeah. So if you go out an extra day, you're going to have be it from you going to go from 30 something to 50 something.
+
+[1:02:21] Sure. Does would is that how you would do it or would you just trade the zero day with the 30-day expected mode? $30 expected move.
+
+[1:02:29] I I don't like that overnight. Like if I if I had to choose between the zero day and the one day, I'd prefer the zero day. And it's not because of the bigger
+
+[1:02:37] expected move. It's because I don't like that overnight risk. I feel like the overnight risk is bigger.
+
+[1:02:43] And just to give you uh in SP they'd have to actually go two days outside. So I'd love for a $60 expected move. One day 33 and zero day presently 15.
+
+[1:02:52] Like this morning, you know, they opened up 35 handles. Well, they were up 35 handles pre-market. Like that's that's the full expected move
+
+[1:03:00] and on the opening on the opening I so I don't like that because you have to make an adjustment.
+
+[1:03:04] Now they're only up 12. I kind of feel like intraday is a little I I like the zero day better. I agree with you.
+
+[1:03:10] Yeah, I agree with you.
+
+[1:03:10] Yeah, we've done a lot of one days in the past. I I didn't love them.
+
+[1:03:14] I just leave it there. I just didn't love the one day. I much prefer kind of It is something you have to watch. Yeah, too. I I like this zero day because I just want to eliminate the overnight
+
+[1:03:22] risk from the dog pound. When trading ES futures options, why sell a 45day strangle instead of synthetically
+
+[1:03:30] replacing it using micro ES contracts to dynamically ES contracts?
+
+[1:03:35] Yeah, micro ES contracts to dynamically hedge the delta. Well, you certainly can. Yeah, you sure could. You sure could.
+
+[1:03:40] You know, I mean, if you want to if you want to do an ES future and you want to you want like doing a partial stock when you're when you're I'm going to tell [clears throat] you right now, if you think you can
+
+[1:03:48] dynamically chase a um if you think you can dynamically chase a ES strangle
+
+[1:03:56] using ME be our first friend who could you'll be using MEES futures, you're going to chop yourself into little tiny pieces. And when you're all said and
+
+[1:04:03] done at the very end, you're going to end up, no matter how good a trader you are, you're going to end up with a lot less than you would have had if you did
+
+[1:04:10] nothing. That's my own experience. Don't quote me. Sure. Sure. But that's my own experience.
+
+[1:04:15] Uh, funny, the Dow is up 50, Russell's up six. Uh, even the S&Ps are up nine.
+
+[1:04:20] NASDAQ only up 100. NASDAQ was the leader in the clubhouse by a two to one margin. It still is, but significantly up its highs. Even the S&Ps just went
+
+[1:04:27] down red. Down goes Frasier. Down three to five. Yeah, they're they're they're jumping around a lot. They were just something just I don't know. Whatever.
+
+[1:04:35] 930 number.
+
+[1:04:36] Down goes Frasier is right. Yeah, it was a it was a little bit of a it's a scare.
+
+[1:04:41] The market's scared. It's trading scared.
+
+[1:04:43] I don't know if it's scared. Uh but it's certainly Yeah. I mean, I was going to say skddish. I mean, there really seems to be ruddless. And if you're ruless
+
+[1:04:51] right now at highs, we've been drifting lower.
+
+[1:04:54] Yeah. So, just to finish up this topic on gold because it's it's 9:30ish. You know, I don't look at we talked about
+
+[1:05:01] geopolitical stuff. We we talked about kind of just, you know, everything that's out there. I I forgot to mention, you know, persistent global inflation is
+
+[1:05:09] also another thing that people will throw if you know, if you're watching Bloomberg or CNBC, they'll talk about that. You know, I think I think as a
+
+[1:05:16] trader just look at price and you can make some you can make some very reasonable judgments based on price.
+
+[1:05:24] Opportunity is a derivative of price.
+
+[1:05:28] Opportunity is just just always remember this. Opportunity is a derivative of price. Opportunity is not a derivative of some macro story.
+
+[1:05:38] It's all based on price. I agree.
+
+[1:05:40] All right. Good. Let's just get that out there. Um, but if that story helps you push the trigger, pull, you know, the button, go right ahead and do it.
+
+[1:05:48] Yeah.
+
+[1:05:49] Right. I mean, yeah, there's no wrong answer.
+
+[1:05:52] S&P is up $8 now. I think the little your little sell-off panic over there was 8:30 numbers um is it. If you like
+
+[1:05:59] this video, please take a look in the description at what I'm building now.
+
+[1:06:03] You can join along for free, get access to my new portfolio, career optimization tools, financial forecasting, and our
+
+[1:06:10] new prediction engine. Stay tuned for even

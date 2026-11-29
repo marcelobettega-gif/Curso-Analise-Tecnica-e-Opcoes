@@ -1,0 +1,263 @@
+Manejo strangle vendido — vídeo 016/018
+Título — The Beginner's Guide to Trading Strangles (Safely & Profitably)
+YouTube — https://www.youtube.com/watch?v=uXWpE55C6n8
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 129
+
+[0:00] all right all righty so in today's video we're going to be talking about how I trade the short strangle so I'm going to
+
+[0:06] get into the entry the exit as well as how I manage those trades now before I get into them the first thing that I
+
+[0:14] want to share with you is the performance of the last 100 trades that I did for the strangle right so whenever you're putting on any strategy it's
+
+[0:23] important to at least get a sample size of a 100 trades or more then this way you'll be able to get a much better
+
+[0:30] picture of how the strategy is doing right so many people you know make the mistake of just putting on five trades or maybe even just 10 trades and then
+
+[0:39] think that you know that's going to decide how the strategy is going to play out in the future the most important thing is that you do need a large sample
+
+[0:46] size right the more sample size that you have the more the true probability of the strategy is going to play out over the long term okay so let's take a look
+
+[0:55] at some statistics down here so it's the last 100 trades that I did so so as you can see over here the win rate is
+
+[1:02] 79% which is somewhat in line with the strangle strategy uh based on certain mechanics which I'm going to share with you later on and then the loss rate
+
+[1:11] basically is 21% and then the average win as you can see is about $27 and the average loss is
+
+[1:19] $221 which is slightly bigger than the average win which is normal right generally your average loss for the strangle would always be bigger than
+
+[1:26] your average win and if you're someone that is interested in expectancy then the expectancy is about
+
+[1:34] $17.12 right so basically the expectancy is you know when you calculate it it kind of tells you whether the strategy
+
+[1:41] is you know profitable or not profitable uh based on the 100 trades right and this is what we kind of expect as it move forward so again it's very
+
+[1:50] important to put on at least a 100 trades so for any strategy that you want to put on the law of large numbers apply
+
+[1:58] right the more traits that you have the the more the probability will pretty much show in the long term so for example if you were to just flip a coin
+
+[2:06] and unbiased coin has a 50% chance of getting hits of tail right but if you were only to flip it five times and if
+
+[2:13] you're very lucky then it's very possible that you know you could flip hits five times right then you might be inclined to think that hey this coin is
+
+[2:22] unbiased right but is that really true now that's not true because if you were to flip that coin for about 100 times a
+
+[2:29] thousand times 10,000 times then you will see that the uh probability of getting hits slowly start to go to the
+
+[2:36] actual mean of the probability which is about 50% so the same thing applies for this strategy down here so one thing very interesting for you to note down
+
+[2:44] here is that if you were just to take a look that the last oneir of the trades that I've done this last onethird is
+
+[2:52] actually a negative right that means you are actually in a loss after you place about 34 trades and many people right
+
+[2:59] especially if you come in during this time and you put on the strangle and you have 34 trades or so and imagine that this 34 trades have spent across maybe a
+
+[3:09] couple of months right maybe two three months or so and then at this point you might be you know very demoralized thinking that this strategy doesn't work
+
+[3:17] and you might just want to discard it but if you have discarded it then you would have missed you know the other trades that would in the end play out
+
+[3:24] the probability right so as you can see down here the first 2/3 of the trades will were actually pretty good right
+
+[3:31] they were all profitable in fact the probability was a little bit way too high for the strategy right you notice
+
+[3:38] that among about 66 trades there's only like 1 2 3 4 5 6 7 eight losses so eight losses out of 66 that is a very very
+
+[3:46] high win rate but the strategy by itself does not actually have a very very high win rate right the mean should be around 70 odd perc so if you start to trade it
+
+[3:56] more slowly the probability will start to show by itself so again uh this whole uh sample size down here is to show you the importance of at
+
+[4:04] least putting on 100 trades or more in order for you to know the True Performance of this strategy all right
+
+[4:13] so this is the performance of the last 100 Trade so how did I actually enter exit as well as manage my strangles to get this kind of performance so I'm
+
+[4:21] going to get into it right now so first off if you're new to trading the strangle the strangle is basically an undefined risk strategy that cons
+
+[4:29] consist of two naked positions right you have your short put as well as your short call so both of them are out of the money now when I'm trading the
+
+[4:38] strangle there are basically three different strangle types that I trade right when I enter into the market it depends on you know the underlying
+
+[4:46] Market condition and my view of the underlying market right so this three strangle types the first one is the neutral strangle so the neutral strangle
+
+[4:56] for both the uh short put as well the short call is around 16 to 20 Deltas so basically when you're trading this
+
+[5:03] you're trading What's called the expected move so uh as you can see down here this is a study done by the tasty trade team whereby they tested all the
+
+[5:11] different Delta for the strangle so as you can see down here the one that I usually trade is somewhere around 16 to 20 Delta and as you can see right this
+
+[5:20] strategy by itself even though if you go somewhere around 40 Deltas which is a pretty high Delta that means your short put and short call is much closer to
+
+[5:28] where the current market price is so let's say for example this is a current market price around 179 then your 40 Deltas might be somewhere around here
+
+[5:37] right so this will be your short put this will be your short call so you actually have a pretty narrow profit Zone but if you notice in the long term
+
+[5:47] it's actually still profitable right so this sample size or rather this uh test which the tasty trade team have done is over quite a number of years so in terms
+
+[5:56] of statistics is rather significant so as you can see down here the net p&l per trade is all a positive right so that's
+
+[6:04] why again it's very important to put it over the long term rather than just put over two three trades or so because if I were to just go back to the table down
+
+[6:11] here you can see that I've actually suffered you know about four to five losses in a row right let's just imagine that I didn't take this trade for some
+
+[6:19] reason right and then I just went on with this five trades you will see that these are five losses in a row and the losses are pretty big right you have a
+
+[6:27] loss of total maybe up to 2,000 over dollars so at this point in time you might be very demoralized thinking that this strategy is not working but again
+
+[6:35] you know it's very important to just keep on putting the trades over and over again until the probability plays out so
+
+[6:44] uh the one that I put for the neutral strangle is generally around 16 to 20 Delta so you can see that for them they
+
+[6:51] exit at 21 DTE so for them is very mechanical how they exit so they just put on the strangle and whenever it's 21 DTE they close that that and then they
+
+[7:00] put it on again and based on the 16 to 20 Delta the strangle they have a win rate about 74 to 75% which is not too
+
+[7:08] far off from the win rate which I got right so my win rate is about 79% is slightly higher and one of the main reasons is because uh on my trades I
+
+[7:16] also tend to take profit slightly earlier than the 21 DTE depending on the situation which I'm going to share with you again right but basically you can
+
+[7:24] see the probability is somewhere around there so this is for the neutral strangle now the other strangle that I put on is what I call the bullish
+
+[7:32] strangle that means that if I think that the market might be going up then I might choose to go for a more bullish strangle whereby I'm pretty much just
+
+[7:40] shifting the whole strangle structure upwards right so as you can see down here this is the neutral so let me just remove the drawing so what I'm going to
+
+[7:48] do with the bullish triangle is that I pretty much just shift this to upwards right so as you can see down here this is the bullish triangle now the bullish
+
+[7:55] triangle for the short putut I'll be slightly more aggressive with the delta Del so it's more than 20 Delta so
+
+[8:02] sometimes I go for 20 to 25 to 30 35 depending on you know how bullish I am in the market and then for the short call I tend to put it slightly further
+
+[8:10] away right so it's about 5 to 15 Delta now the last triangle that I put on would be the bearish triangle so if I think that the market is going to go
+
+[8:18] down based on you know the Market's movement if I think like for example if it's over exhausted to the upside the market has gone up quite a lot then I
+
+[8:27] might just choose to put on a bearish strangle so in which case now the short call will be more than 20 deltas and the
+
+[8:34] short put will be somewhere 5 to 15 Delta so basically I'm now Shifting the structure downwards so these are the
+
+[8:41] three different types of strangle that you can also put on now next let's get into the exit Rules by the way if you like this video so far Please Subscribe
+
+[8:49] and also click the thumbs up button and also do get your free copy of the options income blueprint where I share the top three options strategies that
+
+[8:57] help you generate a consistent in income each month trading just one to two hours a day right so if you want to go ahead to get this copy just head on over to
+
+[9:05] options with davis.com blueprint all right back to the video so I have a few rules when I trade the short strangle
+
+[9:12] and these rules are going to be pretty strict mainly also because this is an undefined risk strategy so with an undefined risk strategy if you don't
+
+[9:21] manage it properly then it's very easy for you to get you know huge losses that you may not even recover from so as much
+
+[9:29] as possible I always want to manage my risk very well so the very first rule is that my latest exit will be around 21
+
+[9:36] DTE in terms of time right so as you can see down here this study over here is done by the tasty trade team as well
+
+[9:44] where they compare two management style right the first is you exit at 21 DTE which they call it managing earlier and the other one is if you exit at
+
+[9:52] exporation so in both cases they're both profitable it's just that when you exit at 21 DTE your per performance is better
+
+[10:00] right because you also tend to limit your losses so there are times whereby the market can go all the way in One Direction and if you hold all the way to
+
+[10:09] expiration then that's a time where you could suffer a pretty big loss especially as you can see down here during Market crashes this was during
+
+[10:17] 2008 2009 during the subprime crisis so this is time where the market really crashed and as you can see if you held
+
+[10:25] all the way to expiration your draw down would be bigger than if you were to exit 21 DTE so for myself this is a rule that
+
+[10:32] I always hold on to now the next rule is that I also choose to take profit at 50% right so for my rule will be either 50%
+
+[10:41] or 21 DTE for some of my trades right some of my trades I will do this and some of my trades I will just leave it to 21 DTE so whenever I'm trading the
+
+[10:50] strangle I tend to have a few positions on at the same time and as you can see down here this is the study done by the tasty trade team on the different
+
+[10:58] management styles as well so previous table I showed you just only the 21 DTE as well as the expiration now for this they have two other management style so
+
+[11:07] the first one is the combo so the combo is basically 50% takeprofit or 21 DTE whichever comes first now the winner is
+
+[11:15] basically 50% take profit or expiration and then the one that is earlier is basically managing at 21 DTE that means
+
+[11:22] you exit at 21 DTE and finally the last one is to exit at expiration so as you can see as long as you do exit your
+
+[11:30] trade at expiration right you you tend to have a better results if you choose one of the other ones now the third exit rule is that if there are multiple
+
+[11:38] positions with the same DTE then I'll generally stagger my exits right so here's what I mean so let's say for example I have three strangles on and
+
+[11:47] all of them have the same DTE which is currently at around 23 DTE so at this point what I'll choose to do is that I
+
+[11:54] might just close out one of them first right I'll close out one of them first at 23 DTE left and then just leave the remaining two then the next day comes
+
+[12:03] and then both of them becomes 22 DTE at this point I'll close out one more and then finally on the last uh strangle
+
+[12:10] position which I have which is at 21 DTE this is when I'll close out the final trade so when I do it this way I pretty
+
+[12:17] much am smoothing my p&l as well as I'm diversifying my trade as well because you know I might not know what's going to happen the next day right for example
+
+[12:25] what if the market suddenly crashes the next day if the market crashes next day then I have all three positions all of a sudden taking a very big hit so if I had
+
+[12:35] actually exited some of the positions first then I'm going to take hit on you know only a couple or just one position
+
+[12:42] which is not that bad right so all I'm doing down here is as much as possible I'm trying to diversify my exits as well
+
+[12:48] as smoothen my p&l now the very last exit rule that I have is if the loss exceeds the initial buying power
+
+[12:56] requirement for putting on the trade then I I close the trade so again this is because this is an undefined risk strategy so if you were to take a look
+
+[13:04] down here it says your max loss is negative Infinity basically what it means is that if the underline goes to zero you could lose a lot more than you
+
+[13:13] know what you have in your trading account so that is why it's very important to manage your max risk for any undefined risk trade so for the
+
+[13:21] strangle as long as it hits the buying power effect that I put on for the trade so for example as you can see down here
+
+[13:28] this buying power effect or buying power requirement both are pretty much the same term so as long as it hits this amount that I used to put on for the
+
+[13:37] trade in the first place that means I use this Capital to open up this trade I'm going to exit it right so this is a non-negotiable rule this is as much as
+
+[13:45] possible not to let any single trade wipe out my account okay so especially when the market crashes this is the time where you really need to be on your toes
+
+[13:53] to see hey has your loss already reached the uh initial buying power requirement if it has then it's time to just close the trade so these are the four exit
+
+[14:02] rules that I have now finally let's get into trade management so trade management basically just involves rolling right so I only decide whether
+
+[14:11] to roll if either of my short strikes are tested right I do not roll if my short strikes are not tested as much as
+
+[14:18] possible I don't really want to roll and just keep this Max profit Zone down here the same width it's only when I get
+
+[14:26] tested on either side then I choose to roll or not now if I do roll I only roll the untested side so this is very
+
+[14:35] important to understand so for example if I'm tested on the put side then I will generally want to roll down my call
+
+[14:42] option okay and if I'm tested on the call side then I'll be rolling up my put option so I do not roll the tested side
+
+[14:51] so some people have asked before you know saying hey Davis you know if I've got tested on the call side can I just
+
+[14:57] roll this further away so this way what happens is that your profit zone now becomes wider because you had your
+
+[15:04] original uh short putut let's say your original shot putut was here then you have a much wider profit Zone compared to uh the previous one when you first
+
+[15:13] put it on and the answer is that I don't really do this is because when you roll this short call up what happens is that you're actually going to pay a debit
+
+[15:22] right if you pay a debit that means you're increasing the risk and reducing your credit on your uh trade so then is why I do not roll the tested side I only
+
+[15:31] roll the untested side next if I have multiple positions I will only roll some and leave the rest to diversify and
+
+[15:39] smoothen my p&l as well so let's say for example if I have say um two positions two strangles that has been tested on
+
+[15:46] the call side then what I could do is that one of them I will actually roll the put and on the other one I'm not going to roll it I'm just going to leave
+
+[15:54] it and the reason is because I I want to prepare for the the uh possibility that in case the market comes back down I
+
+[16:03] don't want it to come down and test both my strangles right because if I had not actually wrote them then I would have
+
+[16:10] been in a very good profit zone right so let's say for example the original one is this right so right now I can have two strangles one I wrote and one I left
+
+[16:18] it so if the market actually comes down then this one that I wrote down here is most likely going to be now back into a
+
+[16:26] loss right because it came down too far and it tested the put strike that I rolled to but I have another one which I
+
+[16:34] didn't roll so this one will now nicely be in a profit so in this case I'm diversifying my p&l as well all right so
+
+[16:42] this is how I trade the short strangle and if you found this video helpful I greatly appreciate it if you give me a thumbs up on this video by the way if
+
+[16:51] you like this video then you absolutely going to love this next video which I have for you so go ahead and watch that video right now also if you have already
+
+[16:58] gotten your free copy of the options income blueprint you can do so just by clicking this link down here on your screen and you'll be able to get it for
+
+[17:06] free all right I will see you in the next video

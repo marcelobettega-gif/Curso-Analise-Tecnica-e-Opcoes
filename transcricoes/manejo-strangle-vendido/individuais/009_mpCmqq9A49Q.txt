@@ -1,0 +1,693 @@
+Manejo strangle vendido — vídeo 009/018
+Título — 🛬Turbulência no Mercado? Strangle! Avance na Renda Extra unindo-o ao Straddle nas Opções Semanais"
+YouTube — https://www.youtube.com/watch?v=mpCmqq9A49Q
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 344
+
+[0:00] atenção passageiro das opções semanais preparem-se para turbulências no mercado financeiro é pessoal eu sei o quanto é
+
+[0:09] difícil quando o mercado vai contra operação e ele foi contra a gente mas acredite a gente precisa praticamente de
+
+[0:17] duas operações e o melhor de tudo simples para corrigir as coisas então esse vídeo aqui é mais um vídeo das opções semanais Espero que gostem tá
+
+[0:25] vamos trabalhar pessoal seguinte é vou deixar aqui tá o nosso breve roteiro a gente vai fazer uma revisão bem rápida
+
+[0:33] só falar o processo tá o link pra Playlist ele fica na descrição para playlist completa e aqui a gente tá indo por mais um vídeo acho que agora é o
+
+[0:41] vídeo cinco ou seis né playlist tá completa aí pra gente buscar crescer a nossa a nossa renda extra usando opções
+
+[0:51] Então vamos trabalhar fazendo breve revisão depois vou entrar com a nova operação e o racional a gente vai pousar
+
+[0:58] suavemente nessa solavanco que o mercado deu e depois eu vou trazer o flemon do vídeo que todo vídeo tem que ter um
+
+[1:06] flemon né então vamos trabalhar seguinte pessoal o processo que a gente tá seguindo a gente tem um capital locado a
+
+[1:14] risco que a gente mantém esse Capital locado a risco que é o máximo de risco que eu tenho tá aliás Parabéns pela pergunta do pessoal parabéns a galera
+
+[1:23] que tá eh respondendo lá tá tô fazendo shorts à medida que eu tô lendo lá as respostas e as perguntas do último vídeo
+
+[1:29] do vídeo vídeo da e deu ruim mas aos poucos eu vou parar é final de semana que eu paro para dar uma limpeza dar uma respondida boa nos comentários muito
+
+[1:38] grato deixem mais comentários que é sempre bom pro vídeo aqui então bom então captal locada a risco O pessoal já entendeu tá eu estou coberto isso entra
+
+[1:48] o conceito de Custódia funcional que a gente vai desenvolver nos próximos vídeos Ah mas eu quero saber de uma vez
+
+[1:54] e na playlist de membros quem assiste a Playlist inteira nos primeiros vídeos eu falo falo muito sobre o conceito de Custódia funcional e hoje vocês vão
+
+[2:03] entender um pouco sobre o risco laplaciano tá não vou falar muito já falei diversos vídeos aqui no canal sobre ele isso mas
+
+[2:10] eh a ideia da cardinalidade do estudo cardinal então esse que é o Filemon do final então capital locado a risco eu
+
+[2:17] preciso ter eu me dispus a estar vendido em 200 calls e 200 puts por isso porque
+
+[2:24] eu tenho uma custódia de pelo menos 200 Borbas 11 e pelo menos eh
+
+[2:31] 200 200 dinheiros né renda fixa tem renda fixa suficiente para se necessário
+
+[2:37] comprar as puts mas o objetivo aqui é em momento algum eu fazer essa compra de
+
+[2:45] mais ativo mais bova 11 e entregar as minhas bovas 11 não tenho esse objetivo meu objetivo é a partir da
+
+[2:54] Custódia que eu tenho que é funcional eu vou crescer ela tá E isso aí eh é claro
+
+[3:01] Ah vamos botar assim é mais do que isso tá pessoal eu tô tô botando para jogo 200 mas quando eu vou mais para frente a
+
+[3:08] gente vai desenvolver a ideia é que a gente possa eu eu tô colocando 1/5 do esperado Tá eu espero sempre que eu faço uma locação eu divido normalmente em
+
+[3:17] cinco pontos de entrada mas isso é discussão pra frente bom então tem uma operação de entrada é o straddle e ele
+
+[3:24] deu errado a gente vai ver isso aqui né Putz eu não consigo mais aquilo que a gente viu na na no vídeo anterior eu não consigo mais rolar uma semana e limpar a
+
+[3:34] posição reduzir a exposição E aí que que eu faço tá eu tô eu tô querendo reduzir o mais rápido possível a minha exposição
+
+[3:42] eu não vou entrar no mérito porque que eu tô fazendo isso tô fazendo aquilo muito forte nesse vídeo Mas vocês vão ver que nesse vídeo eu resolvi não fazer
+
+[3:52] dinheiro né não fazer mais dinheiro e apertar o cinto de segurança para me preparar me posicionar melhor pro
+
+[4:00] próximo ciclo porque bem ou mal esse ciclo já tem 250 no bolso primeiro ciclo Eu entrei com 250 recebendo 250 no final
+
+[4:09] deu r$ 400 o primeiro mês agora o segundo mês eu já tô eu já recebi 250 já recebi acho que 60 a gente vai ver isso
+
+[4:17] no vídeo mas eu quero correr com a redução da exposição então eu optei por fazer trocar a a operação straddle por
+
+[4:26] outra operação que é o strangle a gente vai ver aqui que é o c de segurança que eu vou aplicar Para quê Para reduzir a minha exposição mais rápido possível tá
+
+[4:35] e depois a gente vai ver a realimentação Então esse é o processo simplificado que a gente tá trabalhando aqui no vídeo tá a partir do processo simplificado isso
+
+[4:43] aqui é como se fosse eh uma forma Cada vez que a gente rodar o ciclo a gente vai rodar esse processo simplificado E
+
+[4:51] aí a gente tem a Instância então o ciclo dois é o bolinho que nasceu desta forma
+
+[4:58] tá é um bolo fiz o um bolo nasceu esse bolo aqui desta forma ele vai solar ele pode solar ele pode sair mais gostoso que o primeiro menos gostoso que o
+
+[5:06] primeiro isso aí é a importância da gente entender que essas anotações aqui é que permitem a gente evoluir E olha
+
+[5:13] que legal se eu perguntar olha capital locada a risco quanto que eu aloquei o risco continuou sendo o quê 200 colas
+
+[5:21] 200 puts até foi menos tá 200 cosas 200 Puts A Nessa segundo ciclo a operação de entrada continuou sendo strel aqui eu
+
+[5:30] consigo enxergar o tamanho da posição tá depois eu faço a próxima vez que a gente fizer esse ciclo eu faço melhorzinho um pouco mas o principal tá aqui o meu
+
+[5:38] objetivo é alcançar 50% da redução do Risco ficar vendido em 160 puts porque
+
+[5:45] 160 gafa porque eu tenho 60 dando cobertura e 120 cols por que 120 porque eu tenho 20 dando cobertura mas é metade
+
+[5:54] do meu risco Inicial que é de 200 eu vou est vendo eu vou est exposto em 100 puts sem calls né vou est exposto nas
+
+[6:02] duas e aí a gente vai e as outras 60 São máquinas já de Fazer Dinheiro essas 60 aqui os outros
+
+[6:10] 20 Tá mas isso aí a gente vai discutir mais pra frente sugiro muito que assistam lá também os vídeos do mestre tá porque é é uma complementação que
+
+[6:19] quando a gente falar olha o que que eu tô que que eu tô fazendo aqui eu tô criando substrato e depois eu vou passar por uma fase de rolagem desse substrato
+
+[6:26] que que é o substrato a cobertura então tô criando abertura para depois até começar a tirar a minha custódia do jogo
+
+[6:34] Eu não quero deixar essa Custódia vinculada a essa jornada tá que que é con Custódia vinculada não quero deixar minhas 200 bovas e meu capital na renda
+
+[6:42] fixa vinculado à operações eu quero liberar liberar que aquela discussão de volta o dinheiro pra corretora tá bom
+
+[6:49] tudo bem gafanhoto E aí quais foram as operações que a gente fez Então a primeira operação do ciclo a gente foi
+
+[6:55] lá vendeu 240 bvas p13 e vendeu deu 200 bova D 123 o ciclo ele está começando na
+
+[7:03] mensal tá é um parâmetro é um parâmetro não precisa ser na mensal tal mas é interessante serar mensal por quê Porque
+
+[7:10] a mensal é que tem mais liquidez então o ciclo ele tá se posicionando a minha meta é sempre olhar pra mensal o
+
+[7:17] encerramento do ciclo que a gente tem um ciclo tranquilo e tal tá e a gente faz as rolagens semanais com aquelas metas um detalhe que vai ser importante pra
+
+[7:25] parte mais para frente do vídeo quando eu fiz essa operação de entrar né do novo ciclo que que eu fiz com ela eu peguei a grana atenção quanto que eu
+
+[7:35] peguei aqui R 700 Guarda esse número peguei esse R 700 e usei ele para quê para eliminar a posição anterior quanto
+
+[7:43] tá custando a posição anterior 298 que é do ciclo 1 eu recebi eu gosto de pensar assim que eu recebi um mandato de um
+
+[7:53] tesoureiro de outra tesouraria então a tesouraria terminou o ciclo dela e passou para mim isso aqui eu vou pegar
+
+[8:00] isso aqui que ela me passou mais a custódia né as 200 bovas 11 que ele tem e as e a renda fixa vou pegar isso aqui
+
+[8:07] e vou iniciar uma nova operação e agora está no meu mandato tá então isso foi a operação Inicial aí a gente viu né não
+
+[8:15] vou repetir aqui assistam o assistam a pista inteira reass pista inteira Ah mas G foi outro não reass vai vai por mim
+
+[8:24] pega a velocidade dois coloca lá re assiste para não ter que ficar repetindo tudo aqui tá Vale muita pena e aí você sabe que eu peguei 50 eh 700 que eu
+
+[8:33] recebi Guarda esse número recebi 700 usei 298 para quitar R 300 sobrou 400
+
+[8:41] esses 400 200 é paraa minha mão meu dinheirinho no bolso e 200 eu vou usar para alavancar garfa eu poderia ter
+
+[8:48] usado tudo para alavancar pode mas é é quanto risco seu Mas tem um mais para frente a gente vai conversar sobre isso vocês vão gostar tá eu peguei o dinheiro
+
+[8:57] da proteção e comprei V L 139 tá percebam que eu eu vendo 200 D 123 mas na hora que eu chegar lá na meta como eu
+
+[9:06] comprei 20 eu vou eh a minha meta de 50% de exposição dos 200 se eu me exponho
+
+[9:14] 200 mas eu tenho 20 aqui que eu ganhei de cobertura eu não vou precisar reduzir de 200 para 100 eu vou reduzir de 200
+
+[9:21] para 120 tá tanto é que eu peguei e já lancei 20d 123 que é o Inicial é 200 tá
+
+[9:30] então isso aqui foi a operação Inicial peguei 700 mais cinquentinha por causa disso aqui tá Então guarda esse número
+
+[9:39] toda vez que eu iniciar a operação eu vou ter 40 bovas 11 p123 vai eu vou T 20
+
+[9:46] l139 vai pelo menos até quando até dezembro então o esperado para o recomeço do
+
+[9:55] ciclo é eu receber quantos reais ah gafo então quando você comear o ciclo no novo
+
+[10:00] strle lá no dia 45 de Maio Quando você começar olha só quando você começar o
+
+[10:07] novo STR lá no 45 de maio na série e e na série mensal fazendo não na série e
+
+[10:16] na S na mensal da série e então quando você começar você tende a receber R
+
+[10:25] 750 pelo straddle ATM guardaram isso quanto que eu vou receber no dia 4 de
+
+[10:33] Maio 5 de Maio quando que vai vai tender a botar no bolso um strad o a nova o
+
+[10:40] novo ciclo um novo ciclo vai começar tender a começar um novo ciclo recebendo
+
+[10:47] um faturamento de R 750 é essa tendência vai ser exatamente isso não a gente vai ver mais paraa frente porque isso aqui é uma renda
+
+[10:55] variável não é renda fixa tá renda extra e a renda Extra variável tem vez que vai melhor tem vez que vai pior mas guardem
+
+[11:03] que no dia 4 de Maio eu vou tender a fazer uma nova operação e essa nova operação vai me levar para
+
+[11:11] eh para pras mensais né E essa nova operação vai me levar para as mensagens e eu tendo a receber R
+
+[11:19] 750 de faturamento no strad Por que que esse valor é importante a gente vai entender na hora que a gente apertar o
+
+[11:26] cinto de segurança Tá bom então beleza destaquei isso aqui tá Agora vamos pra frente bom pra frente a gente viu que aí
+
+[11:34] depois a gente fez a operação né eu peguei isso aqui rolei reduzindo pra
+
+[11:40] semana 4 né Essa redução na semana 4 a gente recebeu como a bova puxou pro 120
+
+[11:49] tá eu comecei com ela lá no 125 lá no 125 a boba puxou pro 120 já deu ruim né
+
+[11:55] já turbulência foi lá mas a gente é bom piloto gente a gente tá treinado né não é a gente não tá não tá aqui
+
+[12:03] e não sai repetindo isso vocês não estão conhecendo muito bem faz pequenininho tá então no caso a Bó foi para 120 eu
+
+[12:12] reduzi a call no limite que podia tá joguei no mesmo strad na linha do 124
+
+[12:19] reduzi na Call recebi aqui 746 mas a não
+
+[12:26] reduziu bom reduziu peguei 20 prata e fiz o que com esses r$ 2 Poxa esses R 20
+
+[12:34] Não dá para comprar mais proteção Ah mas cara eu já não aceitei estar vendido em
+
+[12:40] 220 dentro com a call dentro do dinheiro sim ué você aceitou porque você fez a call no 124 quando a bova tava no 125
+
+[12:49] Então você já aceitou isso então fui lá e vendi 100 para botar 100zinho no bolso botei aqui c r 115 no bolso Botei R 94
+
+[12:58] tá não estou com risco pior o risco está melhor do que esse risco aqui eu vou esperar essa coisa moer tá só foi o
+
+[13:06] seguinte Olha o que que eu fiz eu eu botei né atingi a meta lá na linha do 124 que era a linha com a com a e
+
+[13:13] coloquei uma linha um pouquinho acima r$ 2 acima aqui do R 120 eu joguei o que eu podia aceitar de risco tá na parte da
+
+[13:21] call joguei mais 100 beleza com isso aqui pessoal entrou dinheiro e que que eu fiz com esse dinheiro comprei proteção
+
+[13:29] Já que eu não já que eu não vou reduzir essa 240p 124 eu peguei eu já tinha feito a operação né eu falei ah vou
+
+[13:36] pegar essa grana depois da análise pegar essa grana e vou comprar 10 puts longas T12 né que é no 125 então botei mais 10
+
+[13:46] proteções no bolso e a outra parte da granas R 4$ 48 foi pro meu caixa tá então foi essa operação anterior eu
+
+[13:54] representei isso lá no nosso Nossa ferramentinha de ciclo né né então no ciclo dois eu entrei recebendo 250 já
+
+[14:03] tenho isso aqui acumulado mas no dia 16 de Abril eu recebi mais R 48 e mais 10
+
+[14:10] T12 duas ferramentas Diário de operação e análise patrimonial tá essas duas ferramentas aqui são interessantes E aí
+
+[14:18] tem mais duas ferramentas que hoje eu não vou explorar pro vídeo ficar mais curto e atenção galera que às vezes quer assim eu entendo que a gente quer vídeo
+
+[14:26] mais cursos as pessoas quer aprender rápido mas cara eu fico vendo a turma do do Day trade rala ela fica uma hora assistindo
+
+[14:35] por exemplo Call do Ogro depois fica o dia inteiro olhando no mercado Caraqui uma hora por semana Quanto tempo vocês
+
+[14:43] acham que eu levo fazer uma operação dessa e já tô fazendo o qu botei 425 no bolso mas essa discussão Day trade swing
+
+[14:50] trade vídeo longo víde te deixa para outra hora mas de toda forma então aprendam que eh quando a gente vai PR escola a gente a gente ficava Qual a
+
+[14:59] fase que a gente mais aprendeu Ah quando a gente era era jovem mas espera aí vocês aprenderam porque eram jovens ou
+
+[15:06] porque vocês ficavam 6 horas na escola e e estudando no lombo então assim hoje a gente não tem mais ess essa capacidade não é que a gente não tenha a capacidade
+
+[15:14] de aprender a gente a gente se eh diminui às vezes muito nosso potencial querendo comparar quando a gente era
+
+[15:21] jovem mas muitos de nós não segue o ciclo de aprendizado que a gente aprendia lá na escola Ah mas a gente só fica numa matéria 6 horas caraa na
+
+[15:29] escola não era assim você intercalava matérias Então a gente tem que pensar que olha tem como a gente a gente até que não Até que a idade não atrapalha
+
+[15:38] muito o raciocínio não tá e como morem aqui de vídeo né no caso esse vídeo mas cada um vai dedicar horas de estudo para
+
+[15:47] não só para pra renda variável pr pra bolsa qualquer estudo que vocês façam vocês dedicam uma quantidade de Horas de
+
+[15:54] jornada de estudo muito menor te garanto do que quando a gente era estudante bom mas isso aqui não é vem um caso beleza duas ferramentas essas duas ferramentas
+
+[16:03] aqui tá E vamos para as operação nova a operação nova pessoal hum aí vai ser
+
+[16:11] vocês vão falar assim Caraca gafa você é muito doido olha que que eu fiz
+
+[16:18] bom eu saí do straddle que que é um straddle straddle você vende Call putut tá aqui é 124 ah 122 Tá certo Call
+
+[16:27] na mesma linha então o straddle você vende Call e vende na mesma linha isso
+
+[16:35] aqui é um straddle vendido E se for comprado É só é o straddle também mais e mais por que que se chama straddle
+
+[16:43] straddle quer dizer indecisão Então você não sabe se vai subir se vai vai cair vende os dois E por que que você vende
+
+[16:52] os dois gaf por que aí já tem as perguntas né hoje eu não vou abrir para as perguntas mas eu vou pegar uma pergunta que o pessoal faz Por que que você vende
+
+[16:59] a call na linha do dinheiro e a na linha do dinheiro mais ou menos na linha do dinheiro porque é onde tem o maior
+
+[17:07] valor que que tem no meio dos preços da da das opções ó o preço da Opção Depende do preço do ativo depende da taxa de
+
+[17:14] juros depende do prazo até o vencimento e Depende deais do quê depende do Risco onde eu não vou ter eu não tenho a menor
+
+[17:22] dúvida assim não tem menor eh como é que fala não consigo dar não tem noção para onde vai tem 50% de chance de subir 50%
+
+[17:30] de chance de cair o maior momento de dúvida a maior dúvida o maior risco é na linha do dinheiro por isso que na linha tende né por isso que tende a linha a
+
+[17:39] linha do dinheiro ser aonde tem o maior valor extrínseco tá na verdade o melhor
+
+[17:46] valor extrinsic Vamos botar assim enfim não vamos entrar nessa discussão o gafanhoto pegou o straddle tá ele já
+
+[17:53] estava lá ele tinha também uma d124 que não está aqui Por que que não porque a operação eu não
+
+[18:01] fiz ela a operação que eu fiz eu recomprei as 240 P 124 recomprei a 100 D 122 W4 paguei R
+
+[18:11] 687 peguei esta grana né e fiz o quê E vendi um strangle que que é o strangle
+
+[18:20] out o strangle a diferença do strad pro strangle é que você deixa uma abertura
+
+[18:29] aqui você tem uma Call e uma na mesma linha a bova tava quanto hoje a bova fechou em 121 eu anei aqui bova
+
+[18:37] fechou em C A bova né Deixa eu botar aqui senão isso é muito importante a gente ter esse preço da
+
+[18:43] bova sempre anotado então a bova fechou bova 11 fechou em aproximadamente R
+
+[18:52] 121 tá então o que que aconteceu botei eu já aceitei né eu dec no 124 quando a
+
+[19:00] bóa estava no 125 Então esse racional vocês entendem então já que eu aceitei vender col no 124 quando a bova estava
+
+[19:08] no 125 eu vou vender col no 120 quando a bova está no 1201 então tô botando R 1 realzinho
+
+[19:17] abaixo do Strike e aumentei a posição lamento por quê Porque eu quero reduzir
+
+[19:24] também trazer mais pra linha do dinheiro r$ 2 para baixo a né Eu quero reduzir eu
+
+[19:31] quero reduzir a minha exposição turbulência vou puxar o cinto e ao puxar o cinto eu fiz uma outra operação como eu falei operação fácil era um strad
+
+[19:40] vendi uma Call vendi uma que que você tá fazendo aqui no strangle você tá vendendo uma Call e uma Qual a diferença do strad pro estrang é que você no strad faz numa linha no strang
+
+[19:49] você faz em duas linhas Então pode ah pode ser Na Linha Do 120 no 126 pode mas isso é aula não é não é o momento aqui
+
+[19:58] aqui é jornada semanais e a gente vai eh depois aprimorando eu não tô não consegui ainda gravar um vídeo para
+
+[20:05] vocês até para deixar aqui né pra gente ter como desafio mas depois eh fiquem de olho que provavelmente eu deixo esse
+
+[20:12] vídeo eh Extra tá na na descrição para vocês estudarem mais mas o strangle eu fiz o quê é um straddle que você mudou
+
+[20:21] as linhas eu trouxe pro 120 Ok o meu risco aceitável eraa 220 lá atrás né
+
+[20:28] quando eu alimentei a operação 220 e meu risco da era 240 mas eu consegui reduzir a porque a para rolar
+
+[20:37] estava tava quase dando negativo de novo falei não não vou fazer mais isso deixa puxar pra linha do dinheiro e reduzir o tamanho da operação mas que foi outro eu
+
+[20:46] lembro que tinha tinha aí nessa operação uma tal de 100 de 124 Cadê ela
+
+[20:57] bom já já a gente fala sobre ela tá que é o filé Minon Tá então vamos lá então entendido aqui eu peguei r$ 88 feito
+
+[21:06] strangle tá foi vantagem foi baixei r$ 2 Tá quanto que eu paguei para baixar r$ 2 aqui no final das contas olha para
+
+[21:15] baixar r$ 2 você teria que ter no mínimo r$ 2 aqui de diferença e só teve R 1,50 então consegui baixar r$ 2 pagando R
+
+[21:22] 1,50 joguei pra semana seguinte bati uma semana só paraa frente por quê Porque eu ainda quero pegar a semana dois
+
+[21:29] E aí na semana 3 a gente realimenta e aumenta de novo então pra semana um pr semana dois ainda quero reduzir ainda
+
+[21:36] mais mas percebam o seguinte se eu precisar eliminar essa posição se eu não fosse melhorar essa
+
+[21:44] posição na próximo na próxima rolagem Espero que melhore se não fosse rolar reduzindo na próxima rolagem quanto que
+
+[21:53] eu pagaria para encerrar essa posição 688 quanto que eu recebo para realimentar
+
+[22:01] lembra lá que eu fiquei falando para realimentar você recebe para realimentar você recebe na semana TRS recebe 750
+
+[22:08] então ir para essa posição tá ela me garante ela me traz um conforto de que
+
+[22:15] eu consigo né Eh na realimentação quando lá na frente 7 eu precisar voltar pra exposição
+
+[22:24] Inicial eu pago 750 mas aqui também F É mas aqui aqui eu já tô em R
+
+[22:32] 2,70 na lá no 124 se a bova cair mais r$ 2 Vamos botar que a bova caia mais r$ 2 eu fosse para R 124 ela caísse mais r$ 2
+
+[22:41] que aconteceria eu pegaria 2,70 somaria mais do só que eu não reduzi a exposição E aí vou ter que fazer o quê vezes 240 Ô
+
+[22:49] 1128 eu tenho que apertar o cinto eu tenho que apertar o cinto entenderam vou fazer de novo Olha se eu não tivesse
+
+[22:58] jogado dois R para baixo reajustado a posição fiz de uma maneira eh vocês vão entender por que eu eu
+
+[23:07] botei um estâo se eu não tivesse reajustado a posição que que que que estaria correndo risco beleza eu faria uma rolagem Eu não conseguiria reduzir
+
+[23:15] de novo a 240 porque a bóa no 121 eu não consigo reduzir E se ela caísse mais r$ 2 esse 270 aqui viraria quanto viraria
+
+[23:24] 4,70 por exemplo E se ela virasse 4,70 o que acontece se ela virar 470 x 240 que
+
+[23:31] eu não reduzi a exposição 470 x 240 que eu não reduzi a exposição 1128 lembra lá
+
+[23:38] do 750 não paga o 750 não paga mas agora se cair R 2 eu tô R 2 para baixo
+
+[23:48] Então se cair do 121 R 2 para baixo esse 1,29 eu sei que vai para 2,70 Opa Vocês
+
+[23:55] entenderam a 124 não tá valendo 270 quando a bova tá no
+
+[24:01] 121 tá eu não baixei R 2 aqui baixou então se a bova cair R 2 A 122 vai estar
+
+[24:09] na posição que a 124 estava então a tendência da 120 da 122 é valer Quanto é valer 2,70 e se cair R
+
+[24:18] 2,70 se cair R 2 eu pago 2,70 mas eu não vou pagar mais em 240 vou pagar em 200
+
+[24:26] vou precisar de 540 os 750 pagam entenderam porque que é
+
+[24:32] importante é importantíssimo reduzir a exposição tá então Essa manobra
+
+[24:39] e vou claro a gente traz assim dá para explorar mais reist o vídeo re assistam a Playlist tô falando e Abstrai isso
+
+[24:49] escrevam para vocês isso né qual qual a lógica que o gafanhoto usou aqui Ele olhou pra operação isso a gente vai ver esse é o filion essa é uma parte do
+
+[24:57] filion Ele olhou pra operação Viu como é que estava hoje hoje a bova está no 121 eu estou
+
+[25:06] vendido no 124 a bova vale R 2,70 se a bova cair r$ 2 isso aqui pode
+
+[25:15] ir para R 4 e se for para R 4 é 4 x 240 4 x 240 Milão como é que eu vou
+
+[25:23] pagar isso sabendo que o meu strad me paga 750 lascou vou ter que aumentar a posição
+
+[25:30] não é o que eu quero então o que que eu fiz primeira coisa qual a minha posição aí eu fiz a posição relativa bom se eu
+
+[25:40] baixar o Strike r$ 2 a posição relativa a física aí né se baixar a posição relativa a R
+
+[25:47] 2 significa que se a bova vier para 119 esse
+
+[25:53] 122 vai estar na posição que o 12 124 está tá R 2 para baixo Então 1,29 vira
+
+[26:01] 2,71 mas eu já reduzi 40 show show então aí vai ser 40 x 271 paga 200 x 270 paga
+
+[26:10] 540 entenderam Essa é importante a gente tá Mirando Olha onde eu tô para onde eu vou eu já faço uma análise objetiva não
+
+[26:19] vou ficar sonhando Ah se cair eu me lasco Não não é se cair me lasco se cair vai vai cair para quanto se cair esse
+
+[26:26] 1,29 vai virar 2,70 essa a tendência que é isso que tá acontecendo hoje Daqui a uma semana essa aqui vai ocupar posição dessa em termos
+
+[26:35] de tempo então faltam dois dias pro vencimento essa aqui vai faltar dois dias pro vencimento daqui é uma semana mas em termos de preço aqui vai tá
+
+[26:44] faltando se cair R 2 aí essa aqui assume a posição dessa então é onde eu estou para onde eu vou objetivamente é essa
+
+[26:52] tendência tá E aí já metade do filão entregue né vamos terminar o racional Qual foi o racional Mas gafa então
+
+[27:02] racional eu não estava encaixando a rolagem então não conseguia jogar pro 122 o straddle 122 com 120 eu falei poxa
+
+[27:10] isso eu já aceitei Beleza se isso aqui eu já aceitei eu poderia botar até 200 200q 120 mas também não encaixava o
+
+[27:18] strad do 120 aqui não encaixava o strad do 122 não encaixava que que é não encaixar eu não conseguia dinheiro
+
+[27:25] suficiente para pagar essa conta a menos que eu fizesse com duas semanas só que se eu fizesse com duas semanas eu não fazia redução não faria tanta redução
+
+[27:34] quanto o strangle então strangle foi a ferramenta que eu usei além do strad tá o strad não conseguia reduzir risco e
+
+[27:43] Vocês entenderam objetivo de reduzir esse risco aqui tá bom mas pera aí pera
+
+[27:49] aí gafanhoto e a d124 W4 risco de alerta pô gafa e se é boma subir você continua
+
+[27:56] lá vendido naquele você continua vendido lá naquelas 100 D 124 W4 120 quer dizer você tava
+
+[28:06] vendido nisso aí eu lembro disso lembro disso é de fato estava tá aqui ó de fato
+
+[28:12] estava no dia no dia 16 Eu vendi 120 de 124w botei na redução e agora eu não
+
+[28:21] desfiz isso já foi o outro se subir você tá lascado se subir você tá lascado que que eu ensinei para vocês
+
+[28:30] pessoal Acabei de ensinar para vocês a posição o se a bolva for lá para a bva
+
+[28:38] tá no 121 se ela for para 123 eu consigo prever o valor da da call e será que eu
+
+[28:47] já consigo ter noção do manejo para essa solução Sim esse é o filé miom Mas isso eu vou deixar a gente não quer vídeo de
+
+[28:54] tão grande vou deixar isso pro próximo vídeo semana que vem a gente vê não menti vou falar agora vamos lá pessoal é o seguinte Olha que que eu ensinei PR
+
+[29:02] vocês aqui nesse momento aqui que eu consigo estudar a posição para onde a
+
+[29:10] bova vai então se eu fizer uma análise relativa eu consigo entender onde eu estou e eu consigo ver se ela for para
+
+[29:18] lá como é que vai se comportar se ela for lá para 123 eu tô vendido Olha só Qual o meu problema meu problema eu tô
+
+[29:26] vendido na d14 meu problema é est vendido na d124 Esse é o meu risco só que eu vou tornar ele
+
+[29:33] um risco consciente cardinal ele vai depender do preço não vai depender de notícia não vai depender se e Iraque Irã
+
+[29:42] não vai depender disso vai depender do preço e da minha reação vou deixar minha reação preparada eu não vou falar assim
+
+[29:49] ah se subir 10% não não tem essa né objetivo e aí é uma coisa que eu gosto muito do baster não é o Zé a gente não
+
+[29:56] vai ficar aqui nem o embora eu faça conta tá não é Zé continha não é eu não faço conta eu não me preocupo com detalhes e não fico brigando no book tá
+
+[30:04] E também o Zé detalhinhos exemplo de exceção Vamos pensar objetivamente como eu estou me
+
+[30:12] posicionando como é que eu estou preparado para fazer o quê Tá estou preparado para fazer o quê então vamos entender aqui olha como estamos Olha a
+
+[30:21] situação agora agora hoje hoje quarta-feira 11:20 da noite tá como é que estamos eu vendi ess 120 eu tô
+
+[30:28] vendido na 120 d14 W4 ela vale aproximadamente 5 centavos eu poderia
+
+[30:35] encerrar ela por r$ 6 mas você não encerrou por que gaf porque eu sou professor Quero ensinar isso para
+
+[30:42] vocês tá então assim eu poderia ter encerrado R 6 mesmo não fazer diferença tá E foi um faturamento excelente eu
+
+[30:49] vendi poros 94 centavos né Desculpa vendi por 30 e pouco 30 quantos que eu vendi esse negócio aqui eu vendi por r9
+
+[30:56] centavos agora Vale cinco valeu a pena ter feito essa operação mas é importante esse estudo que eu tô mostrando aqui para vocês porque a bova podia ter
+
+[31:05] subido mais e aqueles 35 isso esse fator que ela ficou no 121 poderia ter tido problema antes então deixa deixa eu
+
+[31:13] ensinar para vocês a conclusão né Por que que eu faria lá naquele dia que eu fiz isso aqui se a bova degringolar
+
+[31:21] subir então no dia que eu fiz isso aqui eu já tava essa exposição e agora eu tô deixando né era mais arriscado tô vendi
+
+[31:27] ido em 300 bovas não 220 vendido em 320 mas aí fica mais daquele aquela tensão
+
+[31:35] gera um emocional em vocês e tem emocional a gente tem aprendizado melhor tá então eu podia ter contado essa
+
+[31:44] história antes mas agora vamos entender melhor essa história que a gente tá focado só neste problema e não na operação inteira também é outra maneira
+
+[31:52] de aprendizado para melhorar o aprendizado tá eventualmente você faz o um que a gente chama de pensamento
+
+[31:59] rizomático né uma análise rizomática
+
+[32:11] risomax a caixinha então aqui eu trouxe para um pensamento mais linear então a 120 D 124 poderia ter encerrado não
+
+[32:19] encerrei mas vamos analisar como então análise consciente cardinal como estamos
+
+[32:25] tô vendido em 120 D 120 44 tô vendido aqui semana quatro faltam dois dias falta quinta e sexta terminou o dia tá
+
+[32:35] valendo até 3 centavos mas ainda tem dois dias aí a bova pode subir do 121 123 rapidinho assim Pode
+
+[32:43] pode ela terminou 120,9 na quarta-feira Então ela pode subir 1% 1% já bate 122 tá então pera aí
+
+[32:52] então você tem um risco aqui gafa tenho beleza Qual a minha preocupação se até
+
+[33:00] sexta-feira a bova sair correndo pro 124 aí eu vou ter que entregar 100 bovas lá da minha Custódia vou ficar triste né E aí eu vou ter que gerenciar a próxima
+
+[33:08] posição beleza mas e se ela não for se ela não fori outro papo Então olha só eu vou colocar como ponto minha preocupação
+
+[33:17] do 124 eu vou colocar como ponto de atenção cardinal cardinal quer dizer em relação ao número ao preço tá não me
+
+[33:25] interessa como eu falei não me interessa notí não preço se bater nesse preço O que acontece se a bóa bater no 123 vamos
+
+[33:33] entender o que acontece eu vou comparar duas situações eu não foi não comparei a situação só que agora vocês vão visualizar Hoje eu tô na posição do 120
+
+[33:42] a bola tá no 121 Então hoje a d122
+
+[33:49] W4 Por que que você tá botando a d122 W4 ela a gente tá falando a nossa posição ó
+
+[33:56] é a 2 mas eu tô olhando eu eu determinei um ponto de atenção lá no
+
+[34:04] 123 quem é que está R 1 acima do 123 é a 124 quem é que está R 1 acima da 121 é a
+
+[34:14] 122 então quando eu faço isso eu tô olhando para 122 para prever Quanto que
+
+[34:21] é 124 vai estar se a bova for do 121 para 123 se a bova sair do 121 e fori
+
+[34:28] para 123 quem é que vai estar qual qual que vai estar R 1 acima a 124 então se
+
+[34:35] eu quero saber como vai estar 124 quando a bova tiver 123 eu olho para 122 agora
+
+[34:43] hoje faltando quinta e sexta eu olho para 121 né eu olho para 122 Disc olho para 122 por quê Porque ela é a danada
+
+[34:53] que tá acima R 1 acima do preço então essa coisinha que tá valendo 5 centavos
+
+[35:00] se a bova for do 121 para 123 Quem é que tá quem é que vai tá R 1 acima não é ela é quem é que tá R 1
+
+[35:09] acima hoje da 121 é a 122 aqui ela tá valendo R7 centavos então se a bóa for
+
+[35:16] para 123 a tendência pode ser mais pode ser menos é que isso aqui de 5 centavos 3 centavos
+
+[35:23] Vá para 37 CAV isso vai me machucar não porque eu não tô vendido em 120 tá então
+
+[35:32] 120 120 x p37 se precisar eu saco R 44 e
+
+[35:39] Quito a posição Então esse é o risco Ah ela pode abrir com GAP aí pode abrir com GAP e outro papo assim não vamos de
+
+[35:46] exceção vamos de maturidade tá maturidade é eu não tô se ela mesmo que ela mesmo que ela abrisse e e 10 vezes
+
+[35:55] mais eu tenho R 400 que eu ganho das outras operações Então eu estou suportando esse risco tá mas aí eu já tenho o plano também então vocês viram
+
+[36:04] que se a bova 11 for para 123 eu já sei quanto vai valer a minha D 124 ela tende
+
+[36:11] a valer o quê 037 Mas gafa você falou que tem um plano
+
+[36:18] é E aí eu começo a aprender manejo sem saber um monte de nome Pera aí qual seu plano olha se a bova sair correndo pro
+
+[36:26] 124 eu não tô vendido em do 122 tá tá
+
+[36:33] não é 200 do 122 é então eu vendo do 124 se ela for lá pro 122
+
+[36:41] se for lá pro 123 eu vendo do 124 pego essa grana e limpo aqui mas
+
+[36:49] gafa como é que você sabe que essa grana vai pagar isso aqui olha o exercício que eu tô fazendo com vocês a gente olha
+
+[36:56] quem é que vai estar R 1 ó 123 124 quem é que vai estar R 1
+
+[37:04] acima da 121 qual essa aqui não tá R 1 acima da 123 está qual que
+
+[37:11] está R 1 acima da 121 a 122 que é a que eu vendi que é que eu vendi então eu já
+
+[37:18] sei o preço da que eu vou receber aqui o preço que eu vou receber aqui eu já sei e já tô projetando Ó se ela for lá pro
+
+[37:24] 123 eu vendo a 124 da semana que vem a  da semana que vem e recompra essa essa coisa aqui não só recompro essa
+
+[37:32] aqui como recompro as puts que é 122 W1 como eu recompro as puts então eu simplesmente faço uma translocação eu
+
+[37:41] não preciso me preocupar Então até sexta-feira eu já tô no straddle Já tô no straddle lá 200 200 Vocês já viram se
+
+[37:48] ela subir eu já faço a rolagem assumo a nova posição e o que der de grana a colagem da né já faça a venda já
+
+[37:56] subo aquela do 122 ela eu vou quitar essa do 122 vou quitar Essa d 124
+
+[38:03] com dinheiro da venda da qw da q14 W1 Esse é o plano dá a grana dá d a grana é
+
+[38:12] suficiente vamos olhar olha funcionará esse plano né eu vou ficar preparado se ela bater 123 eu vendo a 124 vamos ver
+
+[38:21] se vai funcionar bom se ela for para 123 né Eu já sei que a 124 vai assumir
+
+[38:28] né quem é que tá R 1 acima da 123 Hoje é a 121 é 122 Olha o valor da 122 hoje
+
+[38:36] 1,22 1,22 suave então ten eu tenho lá eu tô
+
+[38:43] vendido em 200 da q122 eu tô vendido aqui eu vou ela vai virar a q14 ela vai
+
+[38:51] virar ela vai aqui é 124 que vai est valendo 1.22 só que a vai fazer o qu vai
+
+[39:00] desmilinguida a 122 é que eu tô vendido quanto que ela vai valer olha se a bova for para
+
+[39:07] 123 quem é que vai estar né R 3 abaixo é a 120 né
+
+[39:16] vai tá é a 120 então eu já sei que a 122
+
+[39:22] Olha que assiste isso 10 vezes a 122 vai 124 vai est valendo 1,22 e a 122 R 2
+
+[39:31] acima vai valer o que tá valendo hoje a 120 W1 que é 58 C então eu recebo 1,22
+
+[39:39] tendo a receber 1,22 ou seja o que eu vender de aqui é o suficiente para eliminar as calls eu
+
+[39:48] vou receber 1,22 eu elimino as calls e elimino a mesma quantidade para não aumentar minha exposição de das puts
+
+[39:56] que eu tô vendido ali embaixo estar vendido é uma coisa que eu prego aqui no canal é o risco quando você assume o risco ele tem que est sendo bem
+
+[40:04] remunerado então em resumo né que aconteceu se a bova for para 123 121
+
+[40:13] para 123 não é R 2 acima aqui eu estou vendido R 2 acima então o que hoje Vale C centavos vai
+
+[40:22] valer que é o que tá aqui o que hoje Vale olha só o que hoje Vale 122 W1 Vale
+
+[40:28] 1 22 a tendência é que quem vale vai valer isso R 2 para cima quem vai valer tende valer Isso vai ser essa aqui que
+
+[40:37] vai tá valendo R 1,22 r$ 2 para cima a que eu tô vendido que é 122 hoje já
+
+[40:44] tenho ela lá na meu strad principal ela vai virar para quanto ela vai virar 120 né então o strad que eu já tenho eu sei
+
+[40:52] que eu vou ter que pagar para poder não aumentar minha exposição então para cada uma que eu vender aqui eu tenho que eliminar essa aqui eu vou pagar quanto
+
+[41:00] 58 cavos e a d14 né que é dos R 2 acima
+
+[41:08] 0,37 a conta fecha então se eu precisar Esse é o plano se nesses dois dias
+
+[41:16] quinta e sexta a bova bater lá no 124 eu vendo a do semana que vem no
+
+[41:23] 124 recompro da carga que eu já tenho vendido aqui na operação principal então
+
+[41:31] que que vai acontecer na operação principal né cadê a operação EA que que vai acontecer na operação
+
+[41:37] principal onde tava 200q 122 W1 vai virar o quê 100 q14 W1 100 q122 W1 por
+
+[41:49] exemplo eu vou est na Minas 200 porque as 100 que eu vender aqui eu consigo recomprar 100 daqui não aumento o risco
+
+[41:56] e El as calls entenderam pessoal tá isso aí isso que eu tô passando para vocês pessoal é o princípio do booster
+
+[42:04] horizontal tá da ideia de você bater Booster horizontal para poder e tem aquela playlist de call ITM tá também
+
+[42:12] assistam ela para poder conseguir conduzir a operação tá então esse é o flemon tá hoje eu não vou deixar eh não
+
+[42:22] vou deixar eu ia deixar um desafio mas não vou deixar desafio tá então esse risco objetivo que eu tô falando é essa operação era outra coisa que eu ia falar
+
+[42:30] do Trader Tá mas percebam principal recado aqui tá então assim vamos nos tornar os objetivos quem chegou a esse
+
+[42:39] ponto do vdro # Objetivo tá quem é objetivo Então parabéns aí a galera que chegou e entendeu que a gente vai se
+
+[42:47] tornar objetivo caiu vai subir vai subir quanto então consigo Quanto quanto que
+
+[42:55] vai valer tende a Val a 124 se subir r$ 2 tende a valer R7 centavos quanto
+
+[43:03] objetivamente valor tá a gente vai começar quem prega muito se é Storm a gente vai come ter não começar não a
+
+[43:10] gente sempre tem que ter essa clareza de e de trazer as operações para objetividade beleza pessoal bom deixa eu
+
+[43:20] pensar num desafio like 200 like acho que a gente consegue e se necessário Assista o vídeo mais de uma vez tá é
+
+[43:28] importante esse vídeo infelizmente eu não vou conseguir responder muitas questões mas na medida possível eu vou soltar alguns shorts a mais lá tá eh
+
+[43:37] para responder para comentar a galera comentando o último vídeo então de novo Tragam Tragam questões aqui interajam um
+
+[43:45] responde os outros para vocês construírem um conhecimento Ah tá aí boa eu quero 10 pessoas que escrevam O que é
+
+[43:53] um strang tá 10 comentários O que é um strang tá vocês já quase alcançaram lá a meta acho que foram sete pessoas que
+
+[44:00] sete oito pessoas que comentaram tá tem mais um dia aí quinta e sexta vai conseguir então assim eu quero que vocês
+
+[44:08] botem aí o que é um estrang eu não sei o que é um estrang F out Então pergunta comentário aí o que é um estrang eu não sei o que é estrangulo pergunta Quem
+
+[44:17] souber já responde em cima da pergunta do coleguinha tá que aí a gente já fica pronto eu quero 10 Essa é a meta do vídeo e 10 pessoas perguntando ou
+
+[44:26] perguntando ou respondendo o que é o estrang se o coleguinha não souber o que é o estrang quem não sabe o que é estrang comenta o que é um estrang tá E
+
+[44:34] assim para não virar spam porque às vezes pode parecer spam e se ficar muita gente comentando a mesma coisa tá E aí
+
+[44:41] bota assim o o o Vamos botar Não deixa esse negócio de spam para trás o que é estang gaf e que bota o que é strang e o
+
+[44:50] seu apelido do do YouTube aí pronto a gente não fica igual fica cada um falando uma frase diferente é isso
+
+[44:57] pessoal bom Bons estudos Espero que tenham gostado desse vídeo semana que vem provavelmente a gente vai estar trabalhando já A eh prestes a fazer a
+
+[45:06] realimentação tá porque semana que vem vai ter operação do dia eh e até sexta-feira se bobar já rola
+
+[45:13] pra semana dois tá então até segunda talvez segunda-feira eu role pra semana dois que semana que vem tem feriado e aí depois eu vejo como é que eu faço a
+
+[45:21] realimentação bom segurar que dá tempo tá tudo certinho deixa eu ver que dia que cai aqui é dia 4 então a gente só vai fazer a
+
+[45:30] realimentação dia 6 de maio então tá tranquilo Beleza então até dia 3 a gente essa essa fase já faz a a rolagem passar
+
+[45:38] semana do na semana dia 6 a gente elimina essa posição Valeu pessoal
+
+[45:44] grande abraço até o próximo vídeo

@@ -1,0 +1,213 @@
+Manejo strangle vendido — vídeo 017/018
+Título — Strangle and Straddle Basics - Selling Options for Income
+YouTube — https://www.youtube.com/watch?v=wzVozM9qG54
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 104
+
+[0:00] hi guys welcome back to the channel my name is dave and today we're talking about strangles and straddles strangle what you want to do to your boss and straddle what i did to that poor
+
+[0:07] unsuspecting homeless man at the park wait a second i'm sorry that's for my other channel um please rewind let's start over this is
+
+[0:16] for uh selling options for income using short strangles and straddles that was the topic my bad i apologize probably
+
+[0:24] more appropriate for this channel so today this is a strategy that i use a lot it puts a lot of money in my pocket and we're going to cover all the topics
+
+[0:33] about it so if you can put up with me and that's what you're looking for please stick around
+
+[0:43] so first off all homeless people are safe around me and that controversy second of all this is kind of a if you're if you're into wheeling options selling a put until it gets assigned
+
+[0:52] then selling the call this is kind of like accelerating that process it's like the wheel strategy on steroids right we're putting it all into one step selling a put and a call at the same
+
+[0:59] time and then managing that position so i'll link my video above about wheeling options if that might help you so depending on where you are in the
+
+[1:07] process of learning about options some of this might fly over your head some of it might just be fine so watch and learn i guess that's the whole thing here i want to show people how the mechanics of
+
+[1:15] this trade work and start getting you to think about how this might work out for you we've been talking a lot on this channel about different income etfs and things like
+
+[1:23] that for me i like to have some income etfs i hand it off to somebody else they manage it for me but i do a lot of my options trading myself so learn from
+
+[1:32] this if you're in that you can kind of start picking up little bits of information as you go along that'll help you understand those income etfs as well
+
+[1:40] now this particular video again is about writing options or selling options right so in this case it's going to be short straddles and
+
+[1:48] strangles now there's also long straddles and strangles if you like it from a buying perspective and the mechanics are the same you're just the buyer in that case
+
+[1:56] instead of the seller so all the same kind of concepts would apply so with all that said what is a strangle and what is a straddle so let's start
+
+[2:04] with a short strangle and we're going to use stockxyz which is always conveniently trading at 100 a share in our illustration so the first thing we want to do is we're going to go out
+
+[2:12] we're going to sell our put in our call right those are going to establish those two legs so i've got here we're going to sell to open a call at 105. that's the strike
+
+[2:20] price that i picked for illustration purposes and i'm going to sell to open a put at 95 okay so out of the money put and an out of the money call when we
+
+[2:28] sell these options we get to collect that premium right so down here at the bottom i got okay we collect 200 bucks just to guess
+
+[2:35] right for that 105 dollar call and 200 for that 95 put so all together we collected 400 so
+
+[2:43] just getting started here if you just did this with a put obviously you're gonna have half of that right so this is going to allow us to have a a wider
+
+[2:50] break even across this whole trade so if we look at our break even if you wanted to calculate this right the uh the potential for this to get put to us
+
+[2:59] if the stock falls below 95 by that expiration date which again i picked 14 days in this case and i kind of like to shorten it up it works better for me
+
+[3:07] than got going 30 days or so i like to have kind of a second bite of the apple we'll talk about that but as these things roll
+
+[3:14] along it makes it really easy to adjust that first trade so i'm going to collect that 400 which makes my break even right in case this
+
+[3:23] was going to get it to assign to me at 95 a share in case i have to buy 100 shares of this 100 shares at 95 would be 95 times 100
+
+[3:32] or 9 500 bucks but i collected 400 right so i deduct that from there and i get 90 100. so on a per share basis that's 91
+
+[3:40] dollars per share down here at the bottom you can also look at it on a per share basis and say 95 minus 400 divided by 100 gives you
+
+[3:48] 91. so that's where i get my break even on the bottom and on the top it's the exact same thing our breakeven's 109.
+
+[3:56] so we're looking pretty good right we've got started here we've collected 400.
+
+[4:00] and as long as it stays between these strike prices of 105 and 95 we get to keep all of the premium and as long as it stays between our
+
+[4:08] break evens of 109 and 91 we're going to make some money so at this point we've established our trade and we just let time roll we've got 14 days to see what
+
+[4:16] happens and if we were to go to sleep right now wake up at the end of 14 days we're gonna see as this thing ticks along here
+
+[4:23] do we test these breakeven points of 109 and 91. as long as we stay between there it's going to be a profitable trade and we can take all those same ideas from a
+
+[4:32] short strangle and put them right into a short straddle nothing changes except for the strike price to turn a strangle into a straddle all you have to do is
+
+[4:40] sell your put and your call at the same strike price now i don't really enter into short straddles uh at the open
+
+[4:48] typically i you know that's not how i really initiate trades very often i'm typically going to do a strangle but
+
+[4:55] sometimes i end up in a straddle so it's important just to understand what it is but the nomenclature isn't important but
+
+[5:02] it's the same idea so in this case when we sell to open we're going to collect a larger premium because it's so close to at the money in this case so i use 350
+
+[5:09] as my example so you collect 700 so even though you're selling out the money you collect that larger premium you are narrowing down your ability
+
+[5:18] right to uh stay within those strike prices and make money so in this case we're gonna have to be between 107 and 93 so our window is narrowed down a
+
+[5:26] little bit but if we do hit it just right then obviously we run a lot more premium that we can collect with a short straddle
+
+[5:33] so let's take that strangle idea over to fidelity and set up a trade and see what it might look like now i'm picking spy spy a large s p 500 index etf that
+
+[5:42] trades quite often it's great for these types of trades in my opinion not too volatile not an individual stock i like
+
+[5:50] it for this type of trade so with spy right now at 406.60 i'm going to set up my two legs sell to open and sell to
+
+[5:58] open one of each one's a call one is a put all right and out till september 26th so today is
+
+[6:05] september 10th so and it is on the weekend but uh just about two weeks out all right and
+
+[6:12] uh with that with spy at 406 i picked a 420 strike for the call and a 390 strike for the put and in both these instances the delta is around 20.
+
+[6:24] all right so a 20 chance that the person that is buying these has a chance for this to end up in the money
+
+[6:31] so feel pretty good about that trade now for the 420 strike i'm going to be able to collect about 160
+
+[6:38] and for the 390 put here i'm going to collect about 240 so i'm skewed a little bit towards the put side in this case now you can do
+
+[6:46] this as a naked call you can do it as a covered call it's really up to you and what you're comfortable with but between these two i'm going to collect 398
+
+[6:54] right now that's the premium that i'll put in my pocket so very close to our example so about 400 so we can take that 400 and we can look
+
+[7:02] at our breakevens and i'll spell it out right here right we're going to add about 400 or 2 or 4 points to each side so we got down to 386 and up to 424
+
+[7:11] after we make this trade so that's just an example of what it would look like if you set it up in something like fidelity e-trade or some other brokerage
+
+[7:19] here's an example of a strangle with spy that i just closed out now i did this after we came off that bear market rally and we started to correct right we came
+
+[7:27] back down to about 400 a share and i opened up this trade with spy at 399. so i sold my two legs and we kind of meandered along here so
+
+[7:36] we're at 406.60 now so i closed this on friday but if we look back i took a snapshot on thursday because it hadn't moved anywhere right and that was
+
+[7:44] probably the best time for me to close it but i waited one more day either way i did okay on the trade but if you look at this i've got the uh 412 call
+
+[7:53] and the 380 put with my two picked strike prices there so uh you can see from the call side i sold
+
+[8:01] that for 237 and i've collected all of it except 76 dollars if i wanted to close it if i wanted to buy to close
+
+[8:08] hit that button it cost me 76 dollars which means i collected about 68 of the total amount that i could have right
+
+[8:16] so pretty good and then on the put side that 300 put i sold that for 228
+
+[8:23] and i've collected 86 percent of the premium so far so if i wanted to buy to close that it would cost me 32
+
+[8:31] so overall i did pretty good and this is like i said as of thursday so i finally did close the trade on friday at the end of the day now spy did rally so it did
+
+[8:40] cost me a little bit of money by waiting until friday uh sony they passed me 165 dollars to close the call and about 12 to close the
+
+[8:48] put so it ended up costing about 177 bucks in total versus about 110 dollars if i would have closed it the day before but you can see how finicky they can be
+
+[8:57] when it starts moving towards one of your strike prices so in this case a big rally towards my call side cost me a few bucks so to summarize that particular
+
+[9:05] trade i collected 465.62 cents when i sold my two options then it cost me 177.71
+
+[9:14] to close the options giving me a profit of 287.91 over a 10-day period on something that's
+
+[9:22] trading at 400 a share about 40 000 it was going to get put to me so if i annualized that it was going to give me
+
+[9:28] a return of about 26 if i did that you know every 10 days that's what my return would be so a successful trade not blown
+
+[9:37] away but a good trade putting money in my pocket now let's keep that 177.71 that it cost me to close that option in
+
+[9:45] place because we're going to come back to this in a little bit as we start talking about different options that i could have done instead of just closing those out so based on that one trade it
+
+[9:52] looks like these things just always work out we always make money well obviously that's not true there is risk involved with these and it's one of the reasons that i look for
+
+[10:01] etfs versus individual stocks i look for peace and tranquility ahead for the next few weeks while i'm in this type of trade but let's say it moves quickly towards
+
+[10:10] one of your strike prices let's assume that it's going towards your your put price right so that value of that put option to close it would be pretty expensive right it's going to go up in
+
+[10:18] value whatever you got out of it you're probably not going to whatever you got out of it as far as premium it's probably going to cost you more to close right but on the other hand the one that
+
+[10:27] you sold that sold call will be virtually worthless at this point so you have lots of different options as this moves along at that point you could close out that call it would be very
+
+[10:36] cheap you keep all that money that you had and then you start focusing on that put at that point you could roll it out a few more weeks and roll it down you
+
+[10:43] could also roll both of these options out and down let's say towards the put price or if it was to the call side up towards the call side and again collect
+
+[10:52] a larger premium or more premium i should say which is going to again increase the width of your breakeven points so let's
+
+[11:00] look at what that might look like so let's go back to the strangle that i closed out on friday remember that cost me 177 remember i said to remember that
+
+[11:08] number because now if we actually did this all in one step and we closed those out for 177 and i rolled these out
+
+[11:16] i could collect another 433 dollars as shown here okay so 433 minus the 177 that i cost to close
+
+[11:24] puts an extra 256 dollars a credit in my pocket or increases my breakevens by 202.50 on either side so again in this case i'm
+
+[11:34] selling to open one call and i'm not only doing that but i'm rolling up my strike price from 412 to 416 and i'm still able to generate this
+
+[11:42] extra premium now on the put side i just rolled it straight out but all together my breakevens have expanded even more so
+
+[11:49] that's another option that you could do if you start feeling like you're trapped you could roll these things out even further and continue that process and i think you know with something like
+
+[11:58] spy you're going to be in a pretty good position now to proceed forward from this point of course with any options trade there is risk so we want to be
+
+[12:05] prepared for that risk so what is it that i look for when i'm doing these types of trades remember we've collected maybe four premiums at this point our
+
+[12:12] breakevens are looking better and better so i tend to do this on things like spy and qq it's boring stuff
+
+[12:20] it's well diversified and i can trade all kinds of expiration dates that gives me lots of flexibility so i go out like two weeks and i make
+
+[12:28] this this trade and that gives me about a weekend i can close it out or i can go a little bit further and close it out or i can go in there and if it start really
+
+[12:36] moving quickly towards one of my strike prices i can make an adjustment i can close one out i can roll out and up roll out and down there's lots of flexibility
+
+[12:44] there what i don't look for is something erratic right i'm not trying to get a big premium because i'm doing it with tesla for example right or tesla across
+
+[12:52] uh earnings season or tesla when uh jerome powell is ready to come out and talk monetary policy these are things to avoid i'm looking for a period where not
+
+[13:00] a lot's happening i'm looking for periods where there's no new tops or bottoms as far as the chart goes anything here that can kind of help me
+
+[13:08] and indicate that it's a good time to make this trade and then i'm going to get in and get out i'm not going to get too greedy either if i make 60 70 80 percent i'm going to
+
+[13:17] jump out of that trade close it out on a friday and not carry it over the weekend so those are some ideas to look for all
+
+[13:24] right so strangles and straddles i do like this type of trade especially when i'm not necessarily bullish or bearish and i'm kind of shrugging my shoulders but i want to activate some money i
+
+[13:32] might look to do something like a strangle so if you have any questions on this please ask down below if you like this type of content please like and subscribe and we'll see you next time
+
+[13:40] have a great night
+
+[13:43] [Music]

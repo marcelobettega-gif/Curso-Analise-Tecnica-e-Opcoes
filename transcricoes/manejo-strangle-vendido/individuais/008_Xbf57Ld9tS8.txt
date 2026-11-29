@@ -1,0 +1,363 @@
+Manejo strangle vendido — vídeo 008/018
+Título — Estratégia com Opções - Manejo do SHORT STRANGLE
+YouTube — https://www.youtube.com/watch?v=Xbf57Ld9tS8
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 179
+
+[0:00] Olá pessoal sejam todos muito bem-vindos ao quero taxa opções eu sou o Juliano Pinto criador do canal e aqui nós falamos de mercado financeiro
+
+[0:08] principalmente falamos sobre o mercado de opções essa ferramenta Fabulosa muito versátil que nos ajuda muito na nossa
+
+[0:16] caminhada rumo à nossa liberdade financeira nós vamos tratar hoje de um assunto que é muito peculiar no mercado
+
+[0:23] de opções nós vamos falar hoje de manejo mas manejo de uma estrutura específica hoje nós vamos falar de manejo do short
+
+[0:35] strangle manejo manejo de estruturas Sabe aquela história que diz o seguinte que mais importante do que você entrar
+
+[0:43] num local é você saber como sair dele porque se der algum problema Você tem que saber como escapar rapidamente da
+
+[0:50] onde você está Pois é tem gente que acredita que operar opções também tem essa característica você precisa antes
+
+[0:58] de montar saber como desmontar como sair de uma operação porque evidentemente coisas erradas vão acontecer durante a
+
+[1:07] nossa vida de Traders e saber manejar saber sair de uma estrutura saber se defender de uma situação específica é
+
+[1:15] muito importante e pode salvar muito do nosso dinheiro então acreditando nisso eu vou fazer um vídeo hoje de manejo de
+
+[1:23] uma estrutura específica que é o short strangle Tá mas eu preciso antes de mais nada dizer para você o seguinte eu vou
+
+[1:31] usar alguns conceitos aqui prévios tá que você precisa dominá-los para poder aproveitar o máximo esse nosso vídeo tá
+
+[1:39] então eu vou falar aqui de gráfico de payoff eu vou falar aqui de manejos e reversões e se você não tiver esse
+
+[1:47] conceito bem enraizado Tá eu vou fazer o seguinte eu vou deixar fixado no primeiro comentário desse vídeo e também
+
+[1:54] na descrição outros vídeos aqui do quero taxa opções onde eu já abordei esse assunto tá então fica aqui comigo Assista esse vídeo depois você assiste
+
+[2:03] esses outros e aí volta para esse vídeo aqui porque esse vídeo é um pouquinho denso né se você tá começando agora você vai precisar talvez ver mais de uma vez
+
+[2:12] esse vídeo e até faça isso faça isso porque a primeira vez que a gente vê um vídeo Às vezes a gente não pega todas as nuances daquilo que tá sendo passado na
+
+[2:20] estratégia tá fica aqui a dica veja mais de uma vez use isso aqui como um repositório tá o que eu preciso dizer também é o
+
+[2:28] seguinte essa é uma maneira de fazer o manejo mas não é a única maneira de fazer o manejo existem vários métodos
+
+[2:38] por aí esse método que eu vou compartilhar com vocês é o método que eu usei é o método que eu uso tá E é o
+
+[2:44] método que eu utilizo para me defender E aí quem sabe pode ser que você se identifique com essa maneira que o quero txa opções faz o gerenciamento e o
+
+[2:53] manejo do short strangle mas também pode ser que você vá usar isso que você tá vendo aqui para desenvolver um método seu tá tudo certo gente tá tudo certo o
+
+[3:01] negócio é a gente ganhar dinheiro a gente tirar dinheiro do mercado e a gente se proteger o máximo possível vamos começar então falando
+
+[3:10] aqui do short strangle uma estrutura que a gente já abordou aqui no canal tá então o short strangle ele é composto
+
+[3:18] pela venda ao mesmo tempo para o mesmo Strike de uma [ __ ] e de uma Call E aí ele
+
+[3:26] tem esse gráfico de payoff aqui né de cara a gente percebe que a gente estabelece aqui uma zona de ganho né se
+
+[3:35] esse aqui que é o preço do ativo base oscilar mas ficar dentre esses dois strikes ficar entre esses dois strikes
+
+[3:43] aqui o Strike da [ __ ] vendida e o Strike da call vendida tanto a [ __ ] quanto a call vão perder dinheiro né Essa é uma
+
+[3:52] estrutura teta positivo tanto a [ __ ] quanto a qu vão perder dinheiro vão paraa pó e a gente tem o ganho máximo
+
+[4:00] que é justamente esse que tá aqui porém tudo tem uma relação custo benefício
+
+[4:06] nessa vida e a gente sabe que o short strangle se o ativo base aqui subir
+
+[4:13] demais ou cair demais e ultrapassar Essa zona aqui que é a zona do Break even tá o risco é
+
+[4:21] ilimitado exatamente o risco é ilimitado se o papel subir demais essa cola aqui
+
+[4:29] se valorizar E se passar deste valor aqui que é o valor do baken a gente não sabe o tamanho do prejuízo o prejuízo é
+
+[4:39] ilimitado da mesma forma do lado da [ __ ] se o papel começa a cair né sem parar essa [ __ ] começa a se valorizar essa col
+
+[4:48] começa a desvalorizar e Se ultrapassar aqui a região do Break even esse prejuízo é
+
+[4:55] ilimitado E aí gente quando eu vejo esse tipo de estrutura quando quando eu vejo esse tipo né de gráfico de payoff que
+
+[5:02] mostra ali um um prejuízo ilimitado né eu fico me perguntando como tantas pessoas montam assim short strangle de
+
+[5:12] maneira irresponsável sim irresponsável porque você vê muita gente colocando que sabe fazer manejo aqui nós sabemos fazer
+
+[5:20] o manejo e Montamos o short strangle aqui e manejamos se der coisa errada gente vamos pensar o seguinte tá o
+
+[5:28] manejo ele não é a solução definitiva para os nossos problemas o manejo nem sempre resolve todos os nossos problemas
+
+[5:38] tá se não fosse assim a gente não tinha tanto relato de gente que quebra operando opções tá depois desse
+
+[5:45] disclaimer que eu fiz aqui né dizendo para você que isso que nós vamos estudar aqui hoje é um método e não uma solução definitiva uma solução Cabal vamos
+
+[5:54] começar a entrar nessa história do manejo tá porque eu vejo o manejo do short strangle de duas
+
+[6:02] formas a forma número um que é a forma que eu prefiro operar short strangle tá
+
+[6:08] é o manejo coberto a forma de manejo coberto até por que isso porque é mais
+
+[6:16] tranquilo não tem risco de quebrar né Nós não corremos o risco de quebrar operando opções de forma coberta e o
+
+[6:25] máximo problema que nós vamos ter operando aí short strangle e mane ele de forma coberta tá é ter que entregar uma
+
+[6:32] ação ou ter de comprar uma ação ou seja ter de entregar uma ação caso Aquela nossa Call vendida fique dentro do
+
+[6:41] dinheiro ou a gente ter que comprar uma ação caso aquela [ __ ] vendida fique dentro do dinheiro tá porém se você
+
+[6:49] tiver coberto se você tiver tanto o papel em Custódia quanto o dinheiro para assumir essa compra de [ __ ] ali que D que
+
+[6:56] vai dar exercício tá tudo certo o você não tem risco de quebrar E aí a segunda maneira evidentemente vai ser o manejo
+
+[7:04] descoberto e aí ele é mais complexo ele exige um maior controle emocional do
+
+[7:11] Trader ele exige mais atitude Porque como a gente vai ver ele é galgado muitas vezes em vários manejos
+
+[7:19] sucessivos tá você não pode ficar dormindo no ponto você tem que fazer aquilo que tem que ser feito na hora
+
+[7:25] correta então exige mais atitude e ele e pode acabar no final das contas com um prejuízo financeiro tá isso é muito
+
+[7:33] importante a gente dizer né se você tiver fazendo short strangle de forma descoberta né muitas vezes você vai se
+
+[7:40] defender apenas para você não quebrar né Mas um pouco de prejuízo muitas vezes você vai ter que
+
+[7:48] aceitar bom aqui gente eu preciso rezar o mantra aqui do quero taxa opções tá quer dizer o seguinte opere sempre de
+
+[7:55] forma coberta nós não temos controle sobre o futuro Nós não sabemos o que que o mercado nos reserva daqui paraa frente
+
+[8:01] tá quem tá já há algum tempo no mercado Já conseguiu ver várias situações de calamidade né nós tivemos aí a crise
+
+[8:10] sanitária em 2019 nós tivemos um pouco atrás a greve dos caminhoneiros né nós tivemos lá em 2008 aquela história da
+
+[8:18] crise do subprime tá todo mundo que estava alavancado nessa época teve problema por
+
+[8:25] mais habilidoso por mais conhecedor de estruturas e de defesas por mais conhecedor que essa pessoa fosse ela
+
+[8:34] teve problema nessa época então evite isso afinal de contas nós não estamos aqui para passar uma chuva no mercado nós estamos aqui para ser Traders
+
+[8:43] recorrentes nós vamos ficar aqui tirando dinheiro desse mercado bastante tempo e nós vamos ver a próxima crise nós vamos
+
+[8:51] ver a próxima crise certamente Então temos de estar preparados para ela porque a gente nunca sabe quando ela vai chegar
+
+[8:59] sendo assim prefira montar short strangle coberto coberto por dinheiro para você
+
+[9:07] poder assumir a compra do Papel via exercício da buot se for preciso e coberto por uma ação que você tem em
+
+[9:14] Custódia para assumir a entrega do papel no Exercício da call caso também seja preciso Tá então vamos dar um passo
+
+[9:23] adiante aqui porque para mim o sucesso de um short strangle ele não começa num manejo bem feito o sucesso de um short strangle ele
+
+[9:31] começa lá atrás na hora da Montagem porque existem algumas regrinhas de bolso que a gente tem que seguir aí se a
+
+[9:38] gente seguir fica muito mais fácil o gerenciamento desse short strangle dá uma olhada aqui ó então pra gente ter um manejo
+
+[9:47] facilitado pra gente ter mais chance de ter sucesso nesse short strangle faça o seguinte monte o seu short strangle com
+
+[9:55] IV rank alto de preferência mais de 50% por que isso porque com um IV rank alto
+
+[10:02] os prêmios vão estar maiores os prêmios vão estar mais gordos Você vai vender a tua Call vender a tua [ __ ] você vai
+
+[10:09] ganhar mais dinheiro e isso vai melhorar o teu Break even Vai facilitar bastante se a gente precisar manejar né no futuro
+
+[10:17] depois da da estrutura montada E aí nós temos o seguinte ó venda o teu short strangle com 45 dias PR exercício eu
+
+[10:26] gosto de vender tá faltando 45 dias corridos tem gente que prefere vender 45
+
+[10:33] dias úteis eu prefiro vender 45 dias corridos para o exercício porque com 45 dias nós temos bastante valor de teta
+
+[10:42] para corroer tá e eu gosto né disso eu gosto do tempo corroendo e me ajudando depois nós vamos trazer o seguinte ó
+
+[10:50] venda Call putut 45 dias antes do exercício Delta 16 tanto a call quanto a
+
+[10:57] [ __ ] no Delta 16 tá isso aqui é um desvio padrão e isso aqui dá muita chance pra gente fazer manejos e muita chance até
+
+[11:06] mesmo de ficar ali naturalmente o papel dentro dentre os dois strikes né O que vai levar os dois para paraa pó tanto a
+
+[11:15] call quanto a [ __ ] depois nós temos ainda desmonte com 21 dias para o exercício Tá
+
+[11:23] ok É você monta em 45 e desmonta em 21 dias ok com 21 dias depois disso a gente
+
+[11:31] já começa a ter problema do Risco Gama nós já falamos do Risco Gama aqui no canal tá então monta com 45 del 16
+
+[11:40] desmonta com 21 tá e depois nós vamos ter o seguinte ó desmonte com 60% ou 70%
+
+[11:47] de lucro Ok o que acontecer primeiro 21 dias ou 60 70% de lucro Tá certo se as
+
+[11:55] coisas não acontecerem do jeito que que tá aqui é porque deu errado e nós vamos precisar manejar E aí então eu separei
+
+[12:05] dois grupinhos de manejo Como eu disse ali o manejo coberto né e o manejo descoberto nós vamos começar pelo manejo
+
+[12:14] coberto no manejo coberto que eu gosto de fazer é o seguinte ó vamos imaginar
+
+[12:20] então que esse papel aqui esse papel aqui que o preço dele tá indicado por essa linha amarelinha aqui Laranjinha
+
+[12:29] começou a subir E aí veio a desafiar aqui a nossa Call vendida aqui ó veio a
+
+[12:36] desafiar a nossa Call vendida Tá o que que eu gosto de fazer nesse momento lembre-se nós estamos falando de um
+
+[12:44] manejo coberto então o máximo que vai acontecer aqui é eu ter que entregar um papel que eu tenho porque eu vendi uma Call exatamente como acontece né na
+
+[12:52] venda coberta né no do lançamento coberto quando a gente vai pegar dividendo sintético então já é Mais do Mesmo para para mim né Ness nesse
+
+[13:01] movimento aqui certamente essa Call se valorizou e essa [ __ ] se desvalorizou nessa situação o que que eu
+
+[13:10] faço Eu já não tenho o que entregar aqui eu tenho que entregar eu aceito entregar então eu dou mais uma chance pro trade o
+
+[13:17] que que eu faço eu faço uma rolagem pro mês seguinte então se eu for desafiado dessa maneira eu pego esse camarada aqui
+
+[13:24] e e e e faço uma rolagem pro pró vencimento mantendo o mesmo Strike tá
+
+[13:32] zera aut zero aut completamente porque eu não eu não quero mais me concentrar em duas pontas tá eu mato isso aqui isso
+
+[13:41] aqui certamente ganhou dinheiro eu pego isso aqui e rolo um vencimento pra frente no mesmo Strike e vamos ver o que
+
+[13:48] vai acontecer se o papel continuar subindo eu entrego não tem problema mas essa rolagem aqui certamente é positiva
+
+[13:55] né se eu pegasse e deixasse já no primeiro mês ser exercido né acabava ali
+
+[14:03] a minha esperança acabava ali o meu trade Mas como eu rolo pro próximo vencimento Eu ainda tenho uma chance né
+
+[14:10] do Papel recuar um pouco e eu manter ess esse ativo em carteira ou se isso não acontecer eu peguei um pouquinho mais de dinheiro na rolagem tá então uma rolagem
+
+[14:19] eu faço para me tentar me defender no manejo coberto vamos continuar se for o caso da [ __ ] é a mesma
+
+[14:27] coisa vamos imaginar que o papel começa a cair e vem desafiar essa [ __ ] Aqui
+
+[14:34] tá o que que eu faço eu faço a mesma coisa eu zero a call eu pego essa [ __ ] e
+
+[14:43] rolo pro próximo vencimento no mesmo Strike Tá certo lembre-se nós estamos falando de um manejo coberto Então você
+
+[14:50] precisa ter o dinheiro para assumir essa [ __ ] tá então é a mesma coisa Tira o foco né o foco era gerenciar tanto [ __ ] quanto
+
+[14:59] o col eu eu eu eu mato essa col que tá aqui me concentro só na [ __ ] e rolo ela uma vez rolo ela uma vez mantendo o
+
+[15:07] mesmo Strike para o próximo vencimento com isso eu pego um pouquinho mais de dinheiro essas rolagens normalmente são positivas a gente tem que tomar cuidado
+
+[15:16] porque não pode deixar isso aqui escapar demais tá se isso aqui fica muito dentro do dinheiro essa [ __ ] fica muito dentro
+
+[15:23] do dinheiro ela praticamente perde o valor extrínseco tá E aí a gente não consegue rolar ganhando dinheiro então assim que assim que eu sou desafiado
+
+[15:32] tanto na [ __ ] quanto na Call eu já faço a minha rolagem e tá tudo certo tô coberto vamos agora então pro manejo
+
+[15:41] descoberto tá Gente esse é mais chatinho esse a gente vai ter que prestar um pouco mais de atenção tá mas ele é importante também ok então vamos lá eu
+
+[15:50] vou fazer o mesmo exemplo mas eu vou fazer agora só de um lado tá porque ele é mais extenso Senão nós vamos demorar muito aqui no vídeo O que a gente fizer
+
+[15:57] do lado da call vai funcionar exatamente pro lado da [ __ ] Tá certo nós vamos fazer um estudo do lado da call da [ __ ] é a
+
+[16:04] mesma coisa Segue o mesmo princípio Ok vamos lá então nós vamos usar a mesma lógica
+
+[16:12] né baseado aqui nesse nosso grafico Zinho de payoff que tá aqui e aí vamos lá vamos imaginar então que o ativo base
+
+[16:21] começa a subir e começa a querer desafiar a nossa col que tá do lado de cá tá nesse caso gente você não faz nada
+
+[16:32] tá a qual tá sendo aqui desafiada mas esse papel aqui ainda né essa cola aqui ainda está fora do dinheiro se chegar
+
+[16:41] nessa condição aqui no último dia ou na última semana tá essa cola aqui vai desvalorizar porque ainda está dando
+
+[16:48] certo o teu trade né Se tiver entre o valor da [ __ ] e entre o valor da call mesmo que seja muito perto o teu trade
+
+[16:57] tá dando certo tá Então se o Strike for desafiado mas ainda essa Call estiver
+
+[17:03] otm você não faz nada tá os manejos começam só quando realmente a call
+
+[17:11] começar a estar in the money Então vamos continuar aqui aqui ó pronto chegou o caso pronto essa col aqui ela foi
+
+[17:20] desafiada o papel passou por cima dela e é agora ela está dando exercício tá então aqui começam os maneiros
+
+[17:29] e o que que é o manejo o manejo ele tá galgado do lado dessa [ __ ] tá porque o
+
+[17:35] que aconteceu aqui como o papel subiu essa col se valorizou muito E essa [ __ ]
+
+[17:42] desvalorizou muito então A ideia é fazer o quê é zerar essa [ __ ] vendida e vender
+
+[17:48] novamente uma [ __ ] tá num Strike mais acima no mesmo vencimento Então seria
+
+[17:54] uma rolagem de strike tá mantendo o mesmo vencimento tá então o que que seria isso seria lá vender uma [ __ ] ali
+
+[18:03] um pouco mais perto de mesmo vencimento o que que que que vai acontecer aqui tá como essa aqui desvalorizou e essa aqui
+
+[18:11] tá mais perto do dinheiro essa aqui também é uma rolagem Zinha positiva você tá melhorando o teu Break even você tá
+
+[18:18] colocando dinheiro para dentro e aí você fica montado numa coisa que assim agora tá você fica novamente num short
+
+[18:26] strangle tá mas você aqui uma uma distância muito grande você tá agora reduzindo Tá qual o Strike que a gente
+
+[18:34] escolhe aqui a gente escolhe um Strike para diminuir o delta da posição em aproximadamente 50% tá então lembra que
+
+[18:42] a gente fazia Delta 16 e delta 16 bom agora esse negócio do Delta aí pra gente movimentar essa venda de [ __ ] deixa eu
+
+[18:50] até trazer aqui pra câmera grande pra gente conversar direitinho quando a gente montou lembra que a gente tinha um Delta 16 dos dois lados um era mais 16 o
+
+[18:58] outro era -16 então o strangle ele é uma estrutura de Delta neutro Delta z0 conforme a coisa vai acontecendo
+
+[19:05] conforme o papel vai se movimentando e no nosso caso no nosso exemplo ele puxou né pro lado da da col puxou pro lado da
+
+[19:12] col a col começa a ter um Delta maior e a [ __ ] começa a ter um Delta menor esse Delta essa estrutura começa a ficar
+
+[19:20] desbalanceada em Delta tá vai ter um novo Delta resultante você tem que calcular ele tá soma o da [ __ ] e soma o
+
+[19:28] da qu um é negativo um é positivo você vai ter lá um novo Delta resultante a [ __ ] que você vai escolher é para colocar
+
+[19:34] um Delta do lado da [ __ ] que balanceia isso mas você não vai conseguir tudo tá A ideia é reduzir isso pela metade tá
+
+[19:42] então é um indicativo escolha o delta da [ __ ] para baixar o valor do teu Delta pela metade ele não vai conseguir ser
+
+[19:51] zero novamente como era no início Mas você reduzindo ele pela metade já aumenta bastante as tuas chances
+
+[19:59] Tá bom então depois dessa primeira movimentação de [ __ ] pode acontecer duas coisas o mercado volta aqui para dentro
+
+[20:06] que é tudo que você quer tá esse strle começa a funcionar de novo tá ou esse negócio continua escapando de você e aí
+
+[20:16] você vai precisar fazer uma segunda linha de defesa tá que é essa aqui ó você vai fazer o seguinte lá o mercado
+
+[20:24] escapou você vai fazer o seguinte você vai vender uma na no mesmo valor da tua Call vendida e
+
+[20:32] você vai transformar isso aqui né não num strangle mas num straddle lembra do straddle strle é isso aqui ó quando a
+
+[20:40] gente vende Call e [ __ ] no mesmo Strike tá não tá legal ainda mas você novamente melhorou o teu Break even você fez uma
+
+[20:49] primeira venda de [ __ ] aqui rolando depois você fez uma segunda agora no mesmo valor né Call e [ __ ] no mesmo Strike tá só que o papel tá fora ainda
+
+[20:57] tá você tá melhorando né o teu Break even você tá reduzindo o valor do teu prejuízo Tá certo pois bem novamente
+
+[21:06] aqui pode acontecer duas coisas se isso aqui volta né E fica mais perto aqui do do Miolo né do seu do seu straddle tá
+
+[21:15] tudo certo você vai ganhar dinheiro tá mas ele pode continuar escapando de você tá e aí vem a última linha de defesa que
+
+[21:24] é essa aqui ó é uma inversão tá Seria isso aqui ó seria vender então uma [ __ ] aqui bem
+
+[21:33] perto da linha do dinheiro tá e manter essa col ainda ainda vendida tá nesse caso Olha que coisa interessante que
+
+[21:40] fica fica então as duas dentro do dinheiro tá essa col vendida o papel tá acima tá dando exercício e essa [ __ ] aqui
+
+[21:49] bem perto né a gente espera que caia um pouquinho e as duas ficam dentro do dinheiro tá se isso aqui realmente se
+
+[21:56] mantém tá o o que vai acontecer aqui é o seguinte o valor extrínseco vai acabando Isso aqui vai diminuindo e você vai conseguir zerar ali muito perto né
+
+[22:05] daquilo que que você precisa para sair no zero a zero tá gente mas novamente precisa que o mercado dê uma respirada
+
+[22:13] aqui entre esses dois strikes tá E aí se continuar subindo já não tem mais o que fazer tá já eu já digo para você esquece
+
+[22:22] isso aqui esse papel tá muito direcional tá assuma o prejuízo tá o prejuízo vai ser menor né porque cada rolagem dessa
+
+[22:30] que a gente fez a gente colocou mais dinheiro a gente melhorou o Break EV Mas alguma coisa você vai ter que pagar para
+
+[22:36] sair dessa dessa situação Tá mas saiba que esse prejuízo aí esse tipo de prejuízo calculado é algo que nós
+
+[22:45] vamos ter que conviver com ele durante a nossa vida de de Trader tá o que nós precisamos é ter consciência saber
+
+[22:52] exatamente como estamos fazendo né reduzir ao máximo esse prejuízo e desse jeito que nós fizemos aí nós pegamos vários prêmios adicionais né melhorando
+
+[23:01] o nosso Break evem reduzindo esse esse prejuízo né porque se a gente conseguir fazer dessa maneira né estruturas como
+
+[23:08] essa por exemplo short strangle tem grande capacidade de ser vencedoras se fizer daquela a montagem do jeito que
+
+[23:14] nós colocamos ali 45 dias Delta 16 tal isso tem muitas isso isso dá certo muitas vezes tá o que nós temos que
+
+[23:22] fazer é diminuir o prejuízo quando uma delas dá errado e continuar porque nós estamos aqui para passar uma chuva no
+
+[23:29] mercado nós estamos aqui para fazer isso com longevidade não é isso pessoal era isso que eu tinha para Hoje gostaria de
+
+[23:37] deixar aquele já tradicional Bons estudos bons trades boa sorte e um forte
+
+[23:44] abraço a todos

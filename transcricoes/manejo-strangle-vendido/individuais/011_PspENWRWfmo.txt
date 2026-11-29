@@ -1,0 +1,209 @@
+Manejo strangle vendido — vídeo 011/018
+Título — STRANGLE VENDIDO | Estrutura simples e altamente Lucrativa [90% de acerto com Opções]
+YouTube — https://www.youtube.com/watch?v=PspENWRWfmo
+Fonte — painel de transcrição do YouTube
+Trechos com minutagem — 102
+
+[0:00] se tem uma estratégia que é uma máquina de fazer dinheiro ela se chama strangle vendido no strangle vendido você consegue est ganhando Independente se a
+
+[0:08] ação subir ou cair você vai estar coletando um prêmio dobrado e ganhando muito mais dinheiro no longo prazo no strangle vendido Você tem uma altíssima
+
+[0:15] taxa de acerto Então vou te mostrar em todos os detalhes como você faz para montar como você faz para fazer o manejo da sua posição rolagem tudo completo
+
+[0:23] para você conseguir fazer strangle vendido na prática aqui comigo esse é o vídeo mais completo sobre strangle vendido no YouTube Então bora comigo
+
+[0:31] [Música]
+
+[0:40] aqui Fala amigo Trader beleza quem fala é o Felipe Figueira meu foco é encher su mente de conhecimento o seu bolso de cada vez mais dinheiro se eu só pudesse
+
+[0:48] operar uma estratégia no mercado de opções seria essa o strangle vendido no strangle vendido você vende uma Call fora do dinheiro e vende uma também
+
+[0:57] fora do dinheiro daqui a pouquinho eu vou te mostrar e mais detalhes então a sua taxa de acerto nessa estratégia é muito grande porque você vai est longe
+
+[1:05] do dinheiro para cima e longe do dinheiro para baixo Então você tem uma zona de lucro enorme isso faz a sua taxa de acerto ser muito elevada então para
+
+[1:13] você entender um pouquinho aqui Qual é o conceito principal do strangle vendido é que você coleta o dobro do prêmio e tem uma alta taxa de acerto isso faz Você
+
+[1:22] sempre estar coletando prêmium é uma estratégia ideal para você criar renda no mercado de opções você vai utilizando essa estratégia sempre vendendo em alta
+
+[1:30] volatilidade e todos esses detalhes você vai me acompanhar a partir de agora para você saber tudo sobre strangle vendido e vamos começar aqui o que que é o
+
+[1:38] strangle vendido bom strangle vendido Então você vai estar lançando uma Call acima do dinheiro então se Petrobras tá a r$ 3 você vai lançar uma Call a 32 e
+
+[1:48] você vai lançar uma a 28 Então você cria Essa zona de lucro né entre 28 e 32 a grosso modo em que você ganha dinheiro
+
+[1:56] se Petrobras ficar dentro dessa zona de lucro entendeu então o prêmio é muito elevado já que você vai est e com essa
+
+[2:04] zona de lucro quase que certa né Tem uma altíssima taxa de acerto e caso Vá para uma das pontas você ainda consegue rolar e transformar a sua operação bom o
+
+[2:13] sangle vendido é uma estratégia não direcional Ou seja você não está apostando na direção do mercado se o mercado subir cair ou ficar parado você
+
+[2:21] ganha dinheiro o que você não quer é movimento muito forte de alta e o movimento muito forte de queda Então você evitando esses momento assim em que
+
+[2:30] o papel tá mexendo muito você fizer isso um papel lateral a sua tendência é você ganhar muito dinheiro coletar todo o prêmio do seu strangle vendido e opções
+
+[2:38] você tem três variáveis principais Delta o teta e o Vega beleza no Delta você vai est apostando a direção né que você quer
+
+[2:46] que o ativo vá trava de alta você quer que o ativo suba ã se você tá fazendo uma venda de também você quer que o ativo suba trava de baixa você quer que o ativo caia Essas são jogadas
+
+[2:55] direcionais no triangle vendido nessa estratégia de opções incrível que é o strangle você não aposta na direção Então se o ativo ficar onde tá Você já
+
+[3:04] ganha bastante dinheiro tá então subindo um pouquinho ou caindo um pouquinho você também ganha então importante você saber que o delta é neutro nessa operação e o
+
+[3:13] efeito do teta é o melhor dos cenários Porque como você tá vendido em duas opções você tá coletando muito premmium né rapidamente já que o teta ele cai ao
+
+[3:22] longo do tempo o tempo só anda pra frente então você como vendedor de opções você vai coletando o prêmio sempre né a todo dia que passa você vai
+
+[3:30] coletando um pouco e e e vendendo Call putut junto você coleta o dobro do prêmium ou até mais do que isso tá então O Vega é Outro fator importante
+
+[3:38] volatilidade então o ideal é você montar essa estratégia em cenário de Auto IV rank que que é isso F que que isso
+
+[3:45] significa em cenários de alta volatilidade você consegue ter opções mais gordas tá então você fica com o seu Break even Bem largo Ou seja a sua zona
+
+[3:54] de lucro ela fica maior ainda sua taxa de acerto maior ainda no momento que essa volatilidade ela contrai ela sempre contraem a volatilidade nunca fica
+
+[4:01] sempre alta nessa mera contração Você já ganha dinheiro então você tem que entender o seguinte você vai ter o teta dobrado O Vega você vai est montando
+
+[4:09] então um cenário de alta volatilidade e o delta Você não espera movimentos muito fortes do mercado que é a maioria das vezes isso acontece o mercado fica um
+
+[4:17] pouco lateral sobe um pouquinho cai um pouquinho então sua taxa de acerto é muito alta se você tá gostando desse conteúdo clica no botão inscrever se ativa as notificações para você aprender
+
+[4:25] mais sobre estratégia e opções com quem faz dinheiro e conduz a comunidade os Traders a isso para você aprender cada vez mais ganhar dinheiro com opções
+
+[4:33] então clica no botão inscrever-se e ativa as notificações agora eu vou te mostrar quando montar o strangle vendido essa estratégia de opções maravilhosa
+
+[4:41] para você coletar renda ã no site opções net.br dica de ouro tá você tem aqui em ações ações e volatilidade Beleza você
+
+[4:50] vai estar clicando aqui então e você vai saber quais são as ações que estão com a velocidade implícita alta Então você vai startar essa estratégia você vai montar
+
+[4:58] tua estratégia quando a volatilidade implícita Está Alta Então me acompanhando aqui você consegue verificar e clica aqui em IV rank aí
+
+[5:05] você vai colocar né por ordem em que as Call são com rank mais caro aqui você vai observar papéis como pactual al que é uma estratégia é que eu montei
+
+[5:14] inclusive no dia de ontem né já com a volatilidade bem alta e Eco rodovias e Brasil e BRF Então você consegue ver
+
+[5:22] várias ações cujas opções estão caras então que que você quer como vendedor de opções vender essas opções que estão
+
+[5:29] caras meu amigo Então esse é o pulo do gato para você ter consistência com opções vender um cenário de alta volatilidade então observando a
+
+[5:38] volatilidade mais de perto eu falei de anev nas semanas passadas se você acompanha meu canal Você viu que eu armei um strangle em Ambev Observe aqui
+
+[5:45] como é que o papel de Ambev tava realmente com a validade implícita muito alta aqui no dia 16 de janeiro igual tá aí na tela você vai observar direitinho
+
+[5:54] tá a volatilidade implícita tava de 39% muito alta dado realmente um Spike ela subiu por C dos problemas com americanas
+
+[6:02] questão societárias ela subiu essa volatilidade que que eu fiz vendi volatilidade então eu encerrei essa posição no dia de ontem né tô gravando
+
+[6:11] aqui no dia 25 Então vou mostrar para você também como é que foi o resultado dessa operação né em que eu vendi volatilidade né quando montarem aa
+
+[6:19] estamos aqui 39% e encerrei ela com 28% Então essa queda de volatilidade já me deu bastante retorno em relação à venda
+
+[6:28] do strangle Então se sempre queira montar em cenário de alta volatilidade e volatilidade implícita você também consegue ver no gráfico igual tô te mostrando aqui a posição deev foi
+
+[6:36] desmontada ontem no dia 24/01 ah eu vendi o spread a R2 cavos eram 5.000 papéis aqui tem o resultado aqui da
+
+[6:44] operação essa operação ela foi desmontada no dia de ontem com 50% de lucro então muita gente tem dúvida Nisso quando desmontar um strangle vendido
+
+[6:52] Quando vale a pena você encerrar o strangle vendido então 50% do lucro que você coletou tinha coletado em torno de
+
+[6:59] R 3000 com r00 de lucratividade a gente já sai da operação lucro no bolso e toca me voa Então esse aqui foi o sergon
+
+[7:08] vendido na bev fiz também o sergon vendido na B3 que tá chegando ao fim também é uma estratégia com altíssima taxa de retorno você vai estar sempre
+
+[7:16] colocando uma graninha para dentro gerando renda passiva pro seu portfólio você vai reinvestir isso vai utilizar para viajar Vai utilizar para o que você
+
+[7:25] achar melhor é uma renda recorrente que você recebe no dia seguinte na conta da sua corretora Ah pactual também é uma estratégia que eu tentei vender 5000
+
+[7:34] unidades só consegui vender 500 por falta de liquidez tá aí virou uma operação exemplificação Então impactual como você pode ver aqui voltei para
+
+[7:41] opções net.br mostrando aqui que a o percentil de pacto al estava altíssimo por isso eu montei o strangle no dia de
+
+[7:49] ontem tá o resultado já tá esse aqui de 11% em um dia né então a opção ela já caiu por conta da volatilidade ter caída
+
+[7:56] quem se aproveita desse tipo de oportunidade Quem tá dentro da nossa comunidade tá sabendo o que tá acontecendo tá sabendo as melhores oportunidades tá antenado nisso tudo
+
+[8:04] então o resultado de 11% aí em um dia pequeno porque não consegui entrar com a posição Total mas aqui você consegue
+
+[8:11] verificar a venda de strangle beleza essa aqui é a zona de lucro né que tá no azul aqui então quanto mais o tempo vai
+
+[8:18] passando essa curva Verde ela vai subindo e vai encostando naquela curva Azul tá naquela Quina ali em cima então
+
+[8:26] tempo passando é positivo para estratégia volatil caindo é positivo pra estratégia e o delta você quer que a ação Não mexa tanto ou faça movimentos
+
+[8:35] sutis para que você continue coletando prêmium né então na venda de strangle você vai tocando até 50% de lucro aí
+
+[8:42] você sai da sua posição então e esse rende muito grande te dá uma probabilidade de lucro aí de 71 que é o
+
+[8:49] que aparece ali embaixo em Pop então a sua porcentagem of Profit é de 71 por.
+
+[8:55] agora esse pop ele vale pro vencimento né eu não levo pro vencimento 50% do lucro eu já saio da operação então ess
+
+[9:02] 71 por podem chegar lá facilmente com seus 80 85% de taxa de acerto É muito difícil
+
+[9:10] você levar um prejuízo nesse tipo de estratégia Porque caso o ativo vá muito para um lado ainda tem a rolagem que vou te deixar para trás meu amigo vou te
+
+[9:19] ensinar agora a rolagem se você tá gostando de conteúdos sobre estratégia opções como você faz para ganhar dinheiro na bolsa de valores se inscreva
+
+[9:26] no canal e ative as notificações que meu amigo aqui eu mostro o que eu façil que dá dinheiro para mim e pra minha comunidade Então já mete o dedo no like e se inscreve aí também então vamos lá
+
+[9:35] vou te mostrar agora como fazer a rolagem do strangle beleza bom o que que seria a rolagem na venda de strangle tem duas opções principais tá A primeira é
+
+[9:44] um dos seus strikes ser atacado então ah se a ação cair por exemplo pra Ponta da  né chega se aproximar Strike da
+
+[9:52] você vai pegar a call e colocar no mesmo Strike da vai criar um sadle nisso você vai coletar um prêmio Então você
+
+[9:58] Restart tua operação você repagina é tira a página fora e coloca uma nova ali então você ganha essa oportunidade de
+
+[10:07] ter mais tempo na operação para coletar mais crédito beleza a mesma coisa vale pra sua Call se a sua Call for atacada se a ação subir você vai pegar a push
+
+[10:16] sempre a outra o outro Strike vai trazer pro dinheiro tá vai coletar mais prêmium mesma situação Agora se a sua operação
+
+[10:24] ela tiver abaixo de 15 dias úteis de duração isso aí ninguém fala por aí a você vai encerrar né essa operação e vai
+
+[10:33] restartar uma outra pro próximo vencimento ou seja vai rolar no tempo então duas rolagens no Strike defensiva
+
+[10:41] no tempo se tiver en cortando o tempo você não quer levar esse risco de Gama levar pro vencimento você quer est sempre né no seu r ali de 40 dias úteis
+
+[10:50] 30 dias úteis 25 no mínimo 15 chegou em 15 você já rola pro próximo vencimento para você ganhar mais tempo na operação
+
+[10:57] então rolagem na venda de strangle funciona assim então agora você aprendeu a fazer a rolagem o manejo recomendado é 50% igual mochi no caso da anev né você
+
+[11:07] consegue então estar coletando esse prêmio aí e tendo uma altíssima taxa de acerto tem gente que utiliza 25% eu acho muito pouco no strangle você consegue
+
+[11:16] ter essa lucratividade bem rápido né se você fizer da maneira correta eu tô te ensinando aqui então dessa forma você consegue tá coletando rapidamente seu
+
+[11:24] lucro aí no strangle Então como montar por exemplo uma operação de strangle na Profit pro você vai est então por exemplo pactual já montei a operação mas
+
+[11:33] eu vou est ilustrando uma nova montagem aqui você vai entrar na sua grade de opções e você vai estar fazendo por exemplo eu vou est então vendendo
+
+[11:41] aqui num Delta de 0.2 o que tá bom 0.2 é um bom Delta para você tá vendendo então você vende aqui e você vai clicar em
+
+[11:50] vender também né na proporcional aqui também no Delta 0.2 o próximo disso também a sua Call Beleza então dessa
+
+[11:58] forma forma você vai criar o seu strangle Ok e dessa forma você vai ter esse gráfico a região de zona de lucro aqui igual eu te falei com altíssima
+
+[12:07] taxa de acerto 72 de taxa de acerto se você sair antes você ainda aumenta isso pode rolar Então dessa forma você já
+
+[12:15] consegue né Enviar ordem tudo certinho Você vai est vendendo uma vendendo uma Call simultaneamente carregando essa posição e ficando com uma zona de lucro
+
+[12:24] enorme e alta taxa de acerto então a ideia do strangle é essa é você fazendo a venda do strangle na prática na Profit
+
+[12:32] pro é o recomendado porque o robô de execução ele executa as duas pontas simultaneamente Eu recomendo muito que você opere strangle vendido quando a
+
+[12:39] volatilidade Está Alta dessa forma meu amigo Essa realmente é a chave para você ter consistência no mercado de opções e na Bolsa de Valores no geral para você
+
+[12:48] realmente ganhar dinheiro depois de muita frustração muita gente passa pelo Day trade ou comprando ação ruim nessa estratégia na venda de volatilidade na
+
+[12:57] venda de strangle você com certeza vai ganhar muito mais dinheiro do que perder fica um convite para você participar da nossa mentoria do Trader raiz na mentoria do Trader raiz a gente mostra
+
+[13:06] quais são essas oportunidades como você faz para montar sua estratégia como você faz para fazer o manejo rolagem Então você vai fazer networking dentro da
+
+[13:15] nossa comunidade temos encontros semanais para você participar também tá se desenvolvendo treinamento gravado então é o pacote completo para você
+
+[13:22] gerar renda no mercado de opções de forma séria e multiplicar no seu patrimônio então fica o convite O link tá aqui na descrição da mentoria do Trader raiz para você participar junto
+
+[13:31] com a gente e ter resultados iguais a esses que você tá vendo aí que eu não nego nada se meus mentorados e meus alunos estão ganhando dinheiro Eu Fico
+
+[13:38] orgulhoso e faço questão de ajudar mais pessoas igual você Espero que você tenha gostado desse vídeo sobre strangle vendido como montagem estratégia na prática e tudo mais então te vejo no
+
+[13:46] próximo vídeo grande abraço valeu
