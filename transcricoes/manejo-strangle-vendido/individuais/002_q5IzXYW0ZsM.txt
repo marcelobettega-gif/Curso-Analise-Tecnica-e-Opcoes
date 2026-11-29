@@ -1,0 +1,342 @@
+Manejo strangle vendido — vídeo 002/018
+Título — 📈 Short Straddle vs. Short Strangle: Which Options Strategy is Right for You? 📉
+YouTube — https://www.youtube.com/watch?v=q5IzXYW0ZsM
+Fonte — painel de transcrição do YouTube
+Faixa — Português (Brasil), faixa original
+Trechos com minutagem — 168
+
+[0:00] bom pessoal o objetivo desse vídeo é deixar aqui para vocês Uma Breve comparação entre short strangle e o short straddle então assim é uma visão
+
+[0:07] mais panorâmica é como se fosse by thebook mesmo assim vai ter alguns insights que eu acho importante tá E aí a gente consegue deixar um vídeo
+
+[0:15] registrado como se fosse um dicionário de opções tá vamos conhecer melhor essas duas estruturas de uma maneira comparativa tá o que é um short thread O
+
+[0:23] que é um short trango então lembrando se a gente tá falando que é uma breve não é recomendação e não vamos operar sem estar com Berto né Qual é melhor Poxa
+
+[0:31] isso aí a gente vai quem me conhece já sabe qual que eu acho melhor né aliás eu sou ga fant derivativos muito bem-vindo ao canal Muito obrigado se inscreva compartilhe like essas coisas assim o
+
+[0:39] que é um short trangle o que que é um short trangle e atenção aos veteranos também tá então vamos entender rapidamente como é que funciona essas
+
+[0:48] duas estruturas tá embora você possa ser veterano tem muito veterano que ainda não sabia que quando a gente usa o termo
+
+[0:55] short operar short a gente está operando vendido nas opções ou nas ações quando a gente usa o termo long a gente está
+
+[1:03] operando comprado tá então lembrando cuidado não vai fazer essas operações descobertos e a gente está falando da operação a gente vai comparar a operação
+
+[1:12] short tá vender um strad ou vender um strang Lembrando que a gente não entende essas operações como
+
+[1:19] eh como Bala de Prata então elas são ferramentas que a gente vai usar conforme a necessidade talvez até mostre
+
+[1:28] se der tempo eh como é que uma pode complementar a outra tá bom então vamos lá o que que é um short straddle que que é um short
+
+[1:36] straddle dentro de uma estrutura de opções basicamente no short treadle você vende uma Call e vende uma tá também
+
+[1:45] você faz a mesma coisa se for um strangle Ah então qual que é a diferença entre elas é aqui no short strle a gente
+
+[1:53] faz o que a gente vende uma Call e uma  no mesmo tá no mesmo Strike
+
+[2:00] enquanto no strangle a gente vende em strikes diferentes tá E só por causa
+
+[2:09] dessa palavra strikes diferentes os trangulos já se abrem três tipos mas três tipos mesmo né diferente por
+
+[2:17] exemplo de você fazer o strad que você fazer ATM se você fizer não tem como fazer um strad ITM porque ou uma vai
+
+[2:24] ficar como elas estão no mesmo Strike ou uma vai ficar dentro do dinheiro ou outra vai ficar fora do dinheiro tá já o strangle tem aí já começa maluqui mas
+
+[2:32] não é o objetivo desse vídeo é visão Ampla então uma visão é maior tá visão de dicionário Então você fazend no straddle quando é short você tá operando
+
+[2:40] vendido você vende uma col uma uma col uma tanto isso no strangle tanto no strad como no Strike a no strang a
+
+[2:48] diferença é que por exemplo se o ativo está a R 35 bom deixa para cima seu ativo está a R
+
+[2:55] 35 e o e você vai fazer um strad quando você tá falando que você vai fazer no mesmo Strike eu posso por exemplo vender
+
+[3:03] uma Call a35 posso vender uma m35 mas gaf isso é muito básico Calma que for chegar um pouquinho mais à frente tá
+
+[3:12] pessoal que é veterana calma e vamos lá e aí se for um estrang tá se for um estrang eu vou botar em strikes
+
+[3:19] diferentes por exemplo uma a32 e uma m38 tá então assim quando eu tô operando
+
+[3:26] essas duas eh operando não quando eu tô pensando nessas duas estruturas Beleza eu vejo que aqui eu poderia fazer no 34 se
+
+[3:35] comportaria de uma uma maneira diferente poderia fazer no 36 embora o ativo esteja 35 aqui a gente poderia est
+
+[3:42] fazendo invertido inclusive seria um short tradle também short strangle também porque tão strikes diferentes tá que que significa essas letrinhas gafa
+
+[3:50] significa que eu estou vendendo uma Call quando a a gente tá botando letra A é uma Call para Janeiro tá eu tô falando isso para vocês também poderem
+
+[3:57] encaminhar pros seus amigos iniciantes para gente falar o que que é o strad aí vocês mandam esse vídeo aqui tá então assim quando você bota o a significa que eu tô vendendo uma Call Janeiro é a
+
+[4:06] Fevereiro é b Maro C E por aí vai até a letra L quando você vende uma Você vende a m a n a o então aqui eu tô
+
+[4:14] vendendo uma Call e Tô vendendo uma no mesmo Strike porque meu compromisso meu contrato É no Strike 35 tá então isso aqui é só pros iniciantes se
+
+[4:23] posicionarem Então essa esse esse essa maneira que eu escrevo aqui é isso e aqui também você faz strangle tá são
+
+[4:30] contratos em strikes diferentes aqui eu tô vendendo uma Call no 32 e aqui eu tô vendendo uma Call no 38 vamos entender
+
+[4:39] é já vimos várias diferenças aqui vamos entender mais uma diferença Olha que pouco a gente fala é o seguinte na
+
+[4:46] entrada Qual dos dois você acha que você recebe mais no no strad ou no strangle aqui é um ponto que engana as pessoas
+
+[4:55] porque na entrada por exemplo um strad você pode receber R 7 e aí você vai fazer um estâo e na
+
+[5:05] entrada você não vai receber R 7 numa a32 porque se eu botei aqui a35 e m35 eu tô vendendo uma Call e uma no 35 vou
+
+[5:14] supor que as duas o risco é mesmo PR os dois é se fosse sem considerar taxa de juros então tem 3,50 essa aqui 3,50 essa
+
+[5:22] aqui porque as duas estão juntas ali no 35 agora a32 e a38 vai valer mais então na entrada enquanto no strad você recebe
+
+[5:30] R 7 no strangle você recebe vamos supor aqui cinco aqui e cinco aqui botar 5 E5 tá porque tá R 2 dentro do dinheiro
+
+[5:39] teria que valer até mais do que isso é tá R 3 abaixo teria que valer até mais mas vamos supor que aqui você receba 11
+
+[5:45] 11 ou seja recebe 38 né do 38 você recebe 5,5 daqui você recebe 5,5 quando
+
+[5:54] você olha PR os dois você vai falar eu recebo mais aqui é só que não não por quê Porque quando você faz um estrang
+
+[6:03] Obrigatoriamente na saída não tem como o ativo parar no zero
+
+[6:10] né no strad Teoricamente lá no vencimento o ativo pode parar no 35
+
+[6:18] então na saída quando você tem teórico máximo né Acerta no miolo en cheio no
+
+[6:25] olho da mosca no máximo né o máximo que você pode perceber aqui são sete que você entrou por na saída se ele tiver no
+
+[6:34] 35 lá no 35 no dia do vencimento em tese cada uma vai valer zero Então você
+
+[6:41] recebe R 7 o máximo que você pode sair é com 7 você entrou com sete você pode sair com sete já o strangle não por se
+
+[6:50] você onde você pode acertar aqui qualquer lugar que ele parar entre 32 tá
+
+[6:56] e 38 é o seu ponto melhor por quê Porque você vai pagar R 6
+
+[7:04] para sair como assim gafa que eu vou pagar r$ 6 Olha vou pegar aqui um exemplo se ela para no 34 Se ela parar
+
+[7:11] no 34 se o ativo termina no 34 que que vai acontecer a a32 você vai tá devendo r$ 2 porque você
+
+[7:21] vai ter que ir no mercado comprar por 34 gasto 34 e vou ter que entregar por 32
+
+[7:28] que foi esse compromisso que eu fiz aqui então você perde R 2 aqui e na m38 você
+
+[7:35] perde mais ainda você perde R 4 por ela te obriga a fazer o quê Ela te
+
+[7:42] obriga a comprar o ativo você vai ter que comprar por 38 um ativo que tá 34 como é que é a operação contrária Olha
+
+[7:51] eu não quero ficar com ativo eu vou lá pago 38 e vendo no mercado por4 eu perco
+
+[7:58] R 4 qualquer lugar que parar aqui eu vou ter que pagar R
+
+[8:04] 6 Então qual meu ganho máximo no extremo se eu ganho o máximo no extremo é R 4
+
+[8:12] não tem como você receber mais tá Teoricamente Essa é a teoria como eu falei aqui a ideia é passar algo by the
+
+[8:20] book como se fosse no livro e muitas pessoas adoram strangle porque olha esse recebimento e pronto é isso que eu quero
+
+[8:27] é isso que eu vou pegar tá então basicamente Essa é a diferença dos dois e como é que isso se reflete no payoff
+
+[8:34] tá no payoff como é que isso se reflete no payoff vamos entender pra gente falar assim olha Eh por que que essa operação
+
+[8:42] pode ser aparentemente mais segura do que essa quando a gente faz o POF das duas operações tá Eh vamos entender o
+
+[8:49] POF como o seguinte é o Quais são os resultados lá no vencimento que que pode acontecer lá no vencimento Olha o POF é
+
+[8:57] uma uma é um gráfico que a gente traça que nesta neste eixo a gente vai colocar
+
+[9:03] o lucro tá é o lucro seria o POF e aqui a gente vai botar o preço do ativo
+
+[9:12] quanto tá valendo o ativo então se eu fiz esta operação aqui na entrada eu recebo 35 eh eu recebo desculpa eu
+
+[9:20] recebo R 7 se lá no vencimento se lá no vencimento o ativo terminar exatamente a
+
+[9:27] 35 Qual o meu lucro meu lucro lucro é R 7 Esse é o lucro máximo que eu ganho beleza só isso só isso Tá Mas tem um
+
+[9:36] detalhe A partir de quanto que eu perco Olha é só você imaginar o seguinte se não terminar no 35 se terminar no 34 ó
+
+[9:44] se não terminar no 34 a a35 vira pó e a m35 acontece o que com ela tá que que
+
+[9:53] vira pó a35 por para que que alguém vai querer comprar de mim isso aqui uma Call uma Call sou obrigado entregar para que
+
+[10:00] que alguém vai querer comprar de mim por 35 se ela pode ir no mercado e comprar por 34 então é a call vira pó então no
+
+[10:10] 34 por exemplo aqui só deixar um exemplo no 34 a35 vira pó e a m35 que acontece com a
+
+[10:18] m35 olha na m35 você perde R 1 por quê Porque você é obrigado a comprar na m35 você se compromete a comprar eu sou
+
+[10:26] obrigado a comprar por 35 a algo que está por 34 esse raciocínio Zinho quando vocês estão é é comum a gente se
+
+[10:34] confundir então assim repitam diversas vezes para vocês entenderem e não se confundirem mais tá então aqui ela vai
+
+[10:41] tá valendo men-1 então a m35 quando ativo tiver no 34 Vale -1 olha Ora se eu
+
+[10:49] recebi S -1 então aqui eu vou receber só R 6 no final é o sete que eu recebi pago
+
+[10:57] R 1 no 34 é -1 e a mesma coisa aqui no 36 só que só muda o quê que a a35 vai
+
+[11:05] estar valendo -1 tá e a m35 vai est valendo zero vai virar pó isso é só um exemplo ora então qual a ideia do
+
+[11:13] gráfico a ideia do gráfico é isso aqui ó que você vai ter uma curva em que você recebe R 7 e enquanto a m por exemplo se
+
+[11:23] ela tiver caindo a vai aumentando de valor no 34 ela vale men-1 no 33 men2 2
+
+[11:29] Men 3 Então você tem uma folga de r$ 7 cada real que passar você cada real que
+
+[11:37] a valorizar você perde R 1 então lá no 35 Men 7 lá no 28 é a hora que você
+
+[11:45] teria entre aspas o seu Break even Por que Break even Break even é onde você sai no zer a zer você recebe 7 na
+
+[11:54] entrada mas tem que devolver pro mercado r$ 7 porque lá no 28 a m35 vai estar
+
+[12:01] valendo - tá é só isso e no estrang então e para cima e para cima mesma
+
+[12:09] coisa até a call virar ficar R 7 dentro
+
+[12:15] do dinheiro então só lá no 42 que é o seu Break even tá isso aqui é uma
+
+[12:22] folhinha de resumo Então beleza entendi o e o strang bom o strang a diferença dele é bem grande tá
+
+[12:32] Por quê Porque o strang o que que eu falo para vocês Vocês não tem como lucrar R 7 Qual o máxximo que eu posso lucrar Olha o máximo que você pode
+
+[12:41] lucrar você recebe 11 o máximo que você pode ganhar é o quê é R 5 eu botei r$ 4 mas tá errado é r$ 5 tá R 5 máximo que
+
+[12:50] você pode ganhar é r$ 5 porque você recebe 11 na entrada mas na melhor hipótese se ela terminar entre 32 e 38
+
+[12:58] você recebe r$ 6 na saída você paga r$ 6 na saída você paga r$ 6 na saída sobra
+
+[13:04] r$ 5 Então vamos entender aqui entre 32 e 38 o que que acontece o máximo que
+
+[13:13] eu posso ganhar é o quê é oos R 5 Esse é o máximo que eu posso ganhar tá esse é o máximo que eu posso
+
+[13:22] ganhar entre 32 e 38 então tem uma curvinha aqui ó Beleza se essa esse é o máximo que eu posso posso ganhar nessa
+
+[13:30] curvinha daqui para cá eu começo a perder dos r$ 1 eu começo a perder ainda mais porque olha só eu recebo R
+
+[13:39] 11 neste ponto aqui em 32 o que que vai tá acontecendo a 32 vira pó vira pó e a
+
+[13:49] m38 vai tá valendo quanto quando a aqui é o preço do ativo se terminar no 32 A m38 vai est valendo - 6 por quê Porque
+
+[13:59] eu sou obrigado a comprar por 38 algo que no mercado está 32 então é por isso
+
+[14:06] Beleza e se é acontecer isso você neste cenário aqui você recebeu 11 - 6 Então
+
+[14:15] você recebe cinco a mesma coisa vale aqui ó Tá o que que acontece aqui a a38
+
+[14:21] já é o contrário A a38 tá ela vale -6 que você vai ter que entregar por 38
+
+[14:29] algo que tá 32 e a m38 vai virar pó aí que vem o detalhe até onde que eu
+
+[14:38] tenho uma segurança Ora se eu ainda tenho R 5 no bolso se eu
+
+[14:45] ainda tenho R 5 no bolso nessas duas extremidades qualquer lugar que terminar aqui eu tenho R 5 Eu ainda posso perder mais R 5 como é
+
+[14:54] que eu perco esses R 5 que que vai que cenários que eu perco mais R 5 olha se parar por exemplo no
+
+[15:00] 30 o que acontece a m38 vai valer quanto a m38 vai valer -8 a m38 vale
+
+[15:10] -8 então no cenário que a m38 Vale -8 o que aconteceu eu recebi 11 paguei oit
+
+[15:17] então sobram para mim quanto sobram para mim três Então ainda tenho depois que sai dessa faixa aqui né eu recebi 11 já
+
+[15:26] deixei seis para trás ainda tenho cinco então se a cada real que passar aqui eu vou perdendo R 1 o que que vai acontecer
+
+[15:34] se ainda sobrou cinco Depois daqui eu só vou começar a perder dinheiro no 27
+
+[15:40] porque no 27 A m38 vai valer quanto r$ 1 sou obrigado a comprar por 38 algo que
+
+[15:48] tá 27 compro por 38 entrego por 27 então aqui seria o Break even tá e a mesma
+
+[15:56] coisa aqui você ainda tem chegou aqui a tua Call tá valendo menos 6 Mas você ainda tem r$ 5 no bolso então daqui até
+
+[16:04] pra frente o seu Break even vai ser o quê do R 38 mais R 5 então R 38 + R 5 vai dar eh
+
+[16:13] 43 tá que que já dá para perceber aqui que a diferença entre o straddle e strangle tá eles têm amplitudes
+
+[16:21] diferentes de recebimento um recebe mais do que o outro só que para sair o strad tem uma oportunidade de sair ganhando
+
+[16:28] mais mais tá mas o strang por sua vez ele protege no Range maior vamos entender isso aqui O importante aqui que
+
+[16:37] você já aguardou sete na entrada 11 na saída tá sete na entrada 11 na entrada não quer dizer que esse aqui vai dar
+
+[16:45] mais lucro do que esse esse tem chance de dar mais lucro do que esse não tem como se você acertar no miolo esse aqui
+
+[16:52] pagar mais quem vai pagar mais é esse aqui tá E aí a diferença que que é é interessante também ficar Evidente Por
+
+[17:00] que que a gente usa o strad o strangle você imagina o ativo tá andando tá quando ela chegou o ativo chegou aqui no
+
+[17:06] 35 o mundo se abriu você fez uma pessoa escolheu strad a outra escolheu strangle que que a gente viu com Quem escolheu
+
+[17:14] strangle Quem escolheu trango ele vai fazer o quê ele recebe R 11 na entrada ele recebe R 11 na entrada então para
+
+[17:21] baixo né ele tem aqui ó ele recebe R 11 na entrada e para baixo ele vai poder
+
+[17:30] perder né Vai poder perder esse dinheiro aqui só
+
+[17:36] que para cima também então por exemplo se a gente fez lá o stro a32 Men
+
+[17:44] m38 eu até recebi R 11 mas eu já saio com uma dívida de cara né De quanto de R
+
+[17:52] 6 no final tá de 6 no final a gente viu que se bater no 32 ela fica estabilizada
+
+[18:00] e o meu Break even Aqui é onde é quando eu pego 32 tiro 5 que sobrou meu Break
+
+[18:08] even aqui do estrangulo é 27 é o que sobrou é o que tá mostrando aqui é o que está mostrando aqui recebi 11 paguei se
+
+[18:16] sobrou C então entre 32 entre 32
+
+[18:24] 38 tá o que acontece aqui o estrang o estrang você recebe no máximo R 5 no
+
+[18:32] strang e você sai no zero a zero né entre 27 e
+
+[18:39] 43 agora se você fez um straddle tá isso aqui vamos botar 32 e 38 se você fez um
+
+[18:46] strad você tem a oportunidade de acertar bem na mosca E aí o strad ele te paga quanto ele te Paga até R 7 Mas em
+
+[18:55] compensação o strle ele vai ter uma amplitude te proteger Menor teu Break
+
+[19:02] even noad é 42 por exemplo e aqui teu Break even pode ser 28 o ele vai ter uma
+
+[19:10] amplitude menor de defesa o que que eu acho legal você acha legal ga agora conta PR gente você acha
+
+[19:17] legalo aqui é a visão geral chegou ao fim e mais um minutinho só para mostrar o que que eu acho legal
+
+[19:25] or objetivo aqui objetivo é a gente ganhar dinheiro com passagem do tempo por quê a gente recebe um dinheir um valor na entrada tanto para um quanto
+
+[19:34] para outro tá façam es coberto por favor tá então assim a gente recebe o valor na entrada e a gente espera que a gente na
+
+[19:41] saída essa coisa vire pó vale Vale a menos eu pego esse dinheiro que entrou e eu pago Então olha que
+
+[19:49] legal dica do final né Então olha que legal aliás quem chegou até o final bota lá dica do final tá é então assim olha
+
+[19:57] que legal então se eu tenho um strle se por exemplo eu fiz um strad e eu recebi R 7 num entrada do
+
+[20:06] strad se foi feito lá no 35 que o ativo vai para 28 né o ativo sai do 35 fiz um
+
+[20:14] streo lá Men a35 - m35 o ativo vai para 28 deu extremamente errado é deu errado
+
+[20:23] gafa isso mas que que eu percebi eu percebi que um strang por exemplo de é 32 com 38 ele me paga
+
+[20:33] 11 Quem sabe um strang 28 né com é desculpa a gente foi 26 25
+
+[20:43] com aqui tem 6 25 comita agora tô ruim de conta como é que pode errar 31 quem sabe se eu
+
+[20:52] fizer um estrang aqui 25 com 31 eu recebi S eu vou ter que devolver o sete aqui pro mercado né vai saindo zero
+
+[21:01] a zero mas eu posso fazer um estâo desse aqui ou até maior Ou até menor e receber 11 e aí eu embolo esse set para mim
+
+[21:08] paguei a dívida com o strangle tá então ah mas foi mais Ah beleza foi para 25
+
+[21:15] puts gafa agora que que acontece a m35 vai tá valendo - R 10 né poxa eu entrei
+
+[21:24] recebendo sete agora vale -10 eu posso por exemplo fazer um strangle para defender isso aqui se eu
+
+[21:33] vou receber 11 e no final a m35 Vale menos 10 Então qual foi a minha dívida a minha dívida foi se eu recebi 7 Men 10 a
+
+[21:42] minha dívida foi de 3 olha não preciso fazer um estâo inteiro Já deu errado fica um pouquinho de castigo faz o estâo
+
+[21:48] menorzinho por exemplo 1/3 do estrangulo só para segurar ali até o mercado acalmar tá então o strad o
+
+[21:56] strangle pode servir servir como defesa do straddle e o contrário também é verdade mas isso fica pro próximo vídeo que esse vídeo era só um vídeo de
+
+[22:04] comparação não era vídeo de R não tá até o próximo vídeo obrigado pela companhia tá deixa aí o like curta não sei o que e
+
+[22:11] comenta e abração valei Valeu galera
