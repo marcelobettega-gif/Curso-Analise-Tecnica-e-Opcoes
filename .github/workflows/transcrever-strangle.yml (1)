@@ -1,0 +1,109 @@
+name: Transcrever Manejo strangle vendido
+
+'on':
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: transcrever-strangle-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  transcrever:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      PASTA_TRANSCRICOES: transcricoes/manejo-strangle-vendido
+
+    steps:
+      - name: Baixar a branch selecionada
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Instalar Playwright e Chromium
+        run: |
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Baixar TXT no TubeTranscript
+        id: transcricoes
+        run: |
+          lista="$RUNNER_TEMP/links-manejo-strangle-vendido.txt"
+          cat > "$lista" <<'LINKS'
+          https://www.youtube.com/watch?v=izh98w8gIgU
+          https://www.youtube.com/watch?v=q5IzXYW0ZsM
+          https://www.youtube.com/watch?v=K9YSWlO33eQ
+          https://www.youtube.com/watch?v=V4fICEowxx8
+          https://www.youtube.com/watch?v=VY9o51f5KQQ
+          https://www.youtube.com/watch?v=YaD9GYxjUFI
+          https://www.youtube.com/watch?v=7YtdE9mdSPU
+          https://www.youtube.com/watch?v=Xbf57Ld9tS8
+          https://www.youtube.com/watch?v=mpCmqq9A49Q
+          https://www.youtube.com/watch?v=iNQNiNewW5M
+          https://www.youtube.com/watch?v=PspENWRWfmo
+          https://www.youtube.com/watch?v=DXPcmwznJ0w
+          https://www.youtube.com/watch?v=C1c_Ujf4reY
+          https://www.youtube.com/watch?v=bRnh1phWaDk
+          https://www.youtube.com/watch?v=zqdR4q-N5KQ
+          https://www.youtube.com/watch?v=uXWpE55C6n8
+          https://www.youtube.com/watch?v=wzVozM9qG54
+          https://www.youtube.com/watch?v=Bh0pToQ6wvg
+          LINKS
+
+          status=0
+          python scripts/transcrever_tubetranscript.py \
+            --links "$lista" \
+            --saida "$PASTA_TRANSCRICOES" \
+            --perfil "$RUNNER_TEMP/tubetranscript-strangle-profile" \
+            --headless || status=$?
+
+          if [[ -f "$PASTA_TRANSCRICOES/pendencias.txt" ]]; then
+            {
+              printf '### TubeTranscript — Manejo strangle vendido\n\n'
+              printf '~~~text\n'
+              cat "$PASTA_TRANSCRICOES/pendencias.txt"
+              printf '~~~\n'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          printf 'status=%s\n' "$status" >> "$GITHUB_OUTPUT"
+          # O script retorna 10 se parte dos vídeos continuar pendente.
+          if [[ "$status" != 10 ]]; then
+            exit "$status"
+          fi
+        shell: bash
+
+      - name: Salvar os TXT na branch
+        run: |
+          shopt -s nullglob
+          arquivos=("$PASTA_TRANSCRICOES"/individuais/*.txt)
+          if ((${#arquivos[@]} == 0)); then
+            exit 0
+          fi
+          git add -f -- "${arquivos[@]}"
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Salvar transcrições de Manejo strangle vendido"
+          git fetch --no-tags origin "$GITHUB_REF"
+          git rebase FETCH_HEAD
+          git push origin "HEAD:$GITHUB_REF"
+        shell: bash
+
+      - name: Sinalizar vídeos pendentes
+        if: steps.transcricoes.outputs.status == '10'
+        run: |
+          echo "Há vídeos pendentes. Confira o resumo da execução."
+          exit 1
