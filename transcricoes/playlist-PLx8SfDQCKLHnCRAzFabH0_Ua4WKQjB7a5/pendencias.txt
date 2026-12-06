@@ -1,0 +1,12 @@
+1 de 11 transcrições disponíveis.
+Lote pausado. O TubeTranscript exibiu uma prévia e solicitou a extensão.
+002 | https://www.youtube.com/watch?v=55txb6Q8BKs | 002_55txb6Q8BKs.txt | O TubeTranscript exibiu uma prévia e solicitou a extensão.
+003 | https://www.youtube.com/watch?v=Kyj3yqQsJ5s | 003_Kyj3yqQsJ5s.txt | Aguardando TXT.
+004 | https://www.youtube.com/watch?v=TpijEQ0ThV0 | 004_TpijEQ0ThV0.txt | Aguardando TXT.
+005 | https://www.youtube.com/watch?v=hLTV5GAACkA | 005_hLTV5GAACkA.txt | Aguardando TXT.
+006 | https://www.youtube.com/watch?v=s1Y3rwUam8E | 006_s1Y3rwUam8E.txt | Aguardando TXT.
+007 | https://www.youtube.com/watch?v=SlVnj-v7c_s | 007_SlVnj-v7c_s.txt | Aguardando TXT.
+008 | https://www.youtube.com/watch?v=ItELYoLA2hQ | 008_ItELYoLA2hQ.txt | Aguardando TXT.
+009 | https://www.youtube.com/watch?v=sMjTKlYz2NY | 009_sMjTKlYz2NY.txt | Aguardando TXT.
+010 | https://www.youtube.com/watch?v=hBBzoKbZJnM | 010_hBBzoKbZJnM.txt | Aguardando TXT.
+011 | https://www.youtube.com/watch?v=Sce5rdbZeiI | 011_Sce5rdbZeiI.txt | Aguardando TXT.
