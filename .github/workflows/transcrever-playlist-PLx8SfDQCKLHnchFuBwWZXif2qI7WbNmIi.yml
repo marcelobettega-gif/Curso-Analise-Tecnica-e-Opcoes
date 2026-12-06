@@ -2,10 +2,14 @@ name: Transcrever playlist PLx8SfDQCKLHnchFuBwWZXif2qI7WbNmIi
 
 'on':
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/transcrever-playlist-PLx8SfDQCKLHnchFuBwWZXif2qI7WbNmIi.yml'
+    inputs:
+      modo:
+        description: 'Transcrever pelo site ou compilar os TXT exportados pela extensão oficial'
+        type: choice
+        options:
+          - transcrever
+          - compilar
+        default: transcrever
 
 permissions:
   contents: write
@@ -36,6 +40,7 @@ jobs:
           python-version: '3.12'
 
       - name: Instalar Playwright, Chromium e enumerador de playlist
+        if: inputs.modo != 'compilar'
         run: |
           python -m pip install -r requirements.txt yt-dlp
           python -m playwright install --with-deps chromium
@@ -74,13 +79,19 @@ jobs:
       - name: Baixar transcrições TXT exclusivamente no TubeTranscript
         id: transcricoes
         shell: bash
+        env:
+          MODO: ${{ inputs.modo }}
         run: |
           status=0
+          extra=()
+          if [[ "$MODO" == compilar ]]; then
+            extra+=(--compilar-apenas)
+          fi
           timeout --signal=INT --kill-after=60s 300m python scripts/transcrever_tubetranscript.py \
             --links "$PASTA_TRANSCRICOES/links.txt" \
             --saida "$PASTA_TRANSCRICOES" \
             --perfil "$RUNNER_TEMP/tubetranscript-playlist-profile" \
-            --headless || status=$?
+            --headless "${extra[@]}" || status=$?
           printf 'status=%s\n' "$status" >> "$GITHUB_OUTPUT"
           if [[ -f "$PASTA_TRANSCRICOES/pendencias.txt" ]]; then
             {
@@ -117,13 +128,16 @@ jobs:
           git rebase FETCH_HEAD
           git push origin "HEAD:$GITHUB_REF"
 
-      - name: Sinalizar vídeos pendentes ou erros
+      - name: Informar resultado real da transcrição
         if: always()
         env:
           STATUS: ${{ steps.transcricoes.outputs.status }}
         shell: bash
         run: |
-          if [[ "$STATUS" != 0 ]]; then
-            echo "Transcrição incompleta (status: ${STATUS:-não executada}). Confira os logs e o resumo; execute novamente para retomar."
+          if [[ "$STATUS" == 10 ]]; then
+            echo "::warning::Transcrições pendentes. Consulte pendencias.txt. Se o site exigir a extensão oficial, exporte os TXT pelo navegador e envie à pasta individuais com os nomes indicados; depois execute no modo compilar."
+            exit 1
+          elif [[ "$STATUS" != 0 ]]; then
+            echo "::error::Etapa interrompida ou falhou (status: ${STATUS:-não executada}). Consulte os logs da etapa anterior."
             exit 1
           fi
