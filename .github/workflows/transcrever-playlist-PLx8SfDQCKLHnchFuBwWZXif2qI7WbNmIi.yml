@@ -4,7 +4,7 @@ name: Transcrever playlist PLx8SfDQCKLHnchFuBwWZXif2qI7WbNmIi
   workflow_dispatch:
     inputs:
       modo:
-        description: 'Transcrever pelo site ou compilar os TXT exportados pela extensão oficial'
+        description: 'Transcrever com fallback de serviços ou compilar os TXT existentes'
         type: choice
         options:
           - transcrever
@@ -45,6 +45,9 @@ jobs:
           python -m pip install -r requirements.txt yt-dlp
           python -m playwright install --with-deps chromium
 
+      - name: Validar sintaxe dos scripts
+        run: python -m py_compile scripts/transcrever_tubetranscript.py scripts/transcrever_multifonte.py
+
       - name: Enumerar os vídeos da playlist sem baixar mídia ou legendas
         shell: bash
         run: |
@@ -76,7 +79,7 @@ jobs:
           fi
           printf 'Vídeos únicos na lista: %s\n' "$(wc -l < "$lista")" >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Baixar transcrições TXT exclusivamente no TubeTranscript
+      - name: Baixar transcrições TXT com fallback de seis serviços
         id: transcricoes
         shell: bash
         env:
@@ -87,7 +90,7 @@ jobs:
           if [[ "$MODO" == compilar ]]; then
             extra+=(--compilar-apenas)
           fi
-          timeout --signal=INT --kill-after=60s 300m python scripts/transcrever_tubetranscript.py \
+          timeout --signal=INT --kill-after=60s 300m python scripts/transcrever_multifonte.py \
             --links "$PASTA_TRANSCRICOES/links.txt" \
             --saida "$PASTA_TRANSCRICOES" \
             --perfil "$RUNNER_TEMP/tubetranscript-playlist-profile" \
@@ -95,7 +98,7 @@ jobs:
           printf 'status=%s\n' "$status" >> "$GITHUB_OUTPUT"
           if [[ -f "$PASTA_TRANSCRICOES/pendencias.txt" ]]; then
             {
-              printf '### TubeTranscript — Resultado\n\n'
+              printf '### Transcrições multifonte — Resultado\n\n'
               printf '~~~text\n'
               cat "$PASTA_TRANSCRICOES/pendencias.txt"
               printf '~~~\n'
@@ -112,7 +115,7 @@ jobs:
           fi
           shopt -s nullglob
           arquivos=("$PASTA_TRANSCRICOES"/links.txt "$PASTA_TRANSCRICOES"/individuais/*.txt)
-          for arquivo in transcricoes_compiladas.txt pendencias.txt; do
+          for arquivo in transcricoes_compiladas.txt pendencias.txt fontes.tsv; do
             if [[ -f "$PASTA_TRANSCRICOES/$arquivo" ]]; then
               arquivos+=("$PASTA_TRANSCRICOES/$arquivo")
             fi
@@ -135,7 +138,7 @@ jobs:
         shell: bash
         run: |
           if [[ "$STATUS" == 10 ]]; then
-            echo "::warning::Transcrições pendentes. Consulte pendencias.txt. Se o site exigir a extensão oficial, exporte os TXT pelo navegador e envie à pasta individuais com os nomes indicados; depois execute no modo compilar."
+            echo "::warning::Transcrições pendentes. Consulte pendencias.txt. Confira os motivos por serviço; exporte manualmente os TXT ainda indisponíveis quando necessário."
             exit 1
           elif [[ "$STATUS" != 0 ]]; then
             echo "::error::Etapa interrompida ou falhou (status: ${STATUS:-não executada}). Consulte os logs da etapa anterior."
