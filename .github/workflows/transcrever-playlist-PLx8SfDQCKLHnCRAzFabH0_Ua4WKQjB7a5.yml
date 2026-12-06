@@ -1,0 +1,129 @@
+name: Transcrever playlist PLx8SfDQCKLHnCRAzFabH0_Ua4WKQjB7a5
+
+'on':
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/transcrever-playlist-PLx8SfDQCKLHnCRAzFabH0_Ua4WKQjB7a5.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: transcrever-playlist-PLx8SfDQCKLHnCRAzFabH0_Ua4WKQjB7a5-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  transcrever:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      PLAYLIST_URL: 'https://www.youtube.com/playlist?list=PLx8SfDQCKLHnCRAzFabH0_Ua4WKQjB7a5'
+      PASTA_TRANSCRICOES: transcricoes/playlist-PLx8SfDQCKLHnCRAzFabH0_Ua4WKQjB7a5
+
+    steps:
+      - name: Baixar a branch selecionada
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Instalar Playwright, Chromium e enumerador de playlist
+        run: |
+          python -m pip install -r requirements.txt yt-dlp
+          python -m playwright install --with-deps chromium
+
+      - name: Enumerar os vídeos da playlist sem baixar mídia ou legendas
+        shell: bash
+        run: |
+          mkdir -p "$PASTA_TRANSCRICOES"
+          lista="$PASTA_TRANSCRICOES/links.txt"
+          if [[ -s "$lista" ]]; then
+            echo "Usando a lista original para preservar a ordem e retomar pendências."
+          else
+            yt-dlp --flat-playlist --skip-download --dump-single-json --yes-playlist "$PLAYLIST_URL" > "$RUNNER_TEMP/playlist.json"
+            python - "$RUNNER_TEMP/playlist.json" "$lista" <<'PY'
+          import json, re, sys
+          from pathlib import Path
+          data = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          entries = data.get("entries") or []
+          ids = []
+          seen = set()
+          for entry in entries:
+              video_id = (entry or {}).get("id") or ""
+              if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
+                  raise SystemExit("Entrada sem ID válido; a lista não foi gravada para evitar omissões.")
+              if video_id not in seen:
+                  seen.add(video_id)
+                  ids.append(video_id)
+          if not ids:
+              raise SystemExit("Playlist vazia ou inacessível.")
+          Path(sys.argv[2]).write_text("".join(f"https://www.youtube.com/watch?v={v}\n" for v in ids), encoding="utf-8")
+          print(f"Playlist: {data.get('title', '')}; {len(ids)} vídeos únicos; {len(entries)} entradas.")
+          PY
+          fi
+          printf 'Vídeos únicos na lista: %s\n' "$(wc -l < "$lista")" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Baixar transcrições TXT exclusivamente no TubeTranscript
+        id: transcricoes
+        shell: bash
+        run: |
+          status=0
+          timeout --signal=INT --kill-after=60s 300m python scripts/transcrever_tubetranscript.py \
+            --links "$PASTA_TRANSCRICOES/links.txt" \
+            --saida "$PASTA_TRANSCRICOES" \
+            --perfil "$RUNNER_TEMP/tubetranscript-playlist-profile" \
+            --headless || status=$?
+          printf 'status=%s\n' "$status" >> "$GITHUB_OUTPUT"
+          if [[ -f "$PASTA_TRANSCRICOES/pendencias.txt" ]]; then
+            {
+              printf '### TubeTranscript — Resultado\n\n'
+              printf '~~~text\n'
+              cat "$PASTA_TRANSCRICOES/pendencias.txt"
+              printf '~~~\n'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          # Salvar resultados parciais mesmo quando existirem pendências.
+
+      - name: Salvar arquivos TXT na branch
+        if: always()
+        shell: bash
+        run: |
+          if [[ ! -s "$PASTA_TRANSCRICOES/links.txt" ]]; then
+            exit 0
+          fi
+          shopt -s nullglob
+          arquivos=("$PASTA_TRANSCRICOES"/links.txt "$PASTA_TRANSCRICOES"/individuais/*.txt)
+          for arquivo in transcricoes_compiladas.txt pendencias.txt; do
+            if [[ -f "$PASTA_TRANSCRICOES/$arquivo" ]]; then
+              arquivos+=("$PASTA_TRANSCRICOES/$arquivo")
+            fi
+          done
+          git add -f -- "${arquivos[@]}"
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Salvar transcrições da playlist PLx8SfDQCKLHnCRAzFabH0_Ua4WKQjB7a5"
+          git fetch --no-tags origin "$GITHUB_REF"
+          git rebase FETCH_HEAD
+          git push origin "HEAD:$GITHUB_REF"
+
+      - name: Sinalizar vídeos pendentes ou erros
+        if: always()
+        env:
+          STATUS: ${{ steps.transcricoes.outputs.status }}
+        shell: bash
+        run: |
+          if [[ "$STATUS" != 0 ]]; then
+            echo "Transcrição incompleta (status: ${STATUS:-não executada}). Confira os logs e o resumo; execute novamente para retomar."
+            exit 1
+          fi
