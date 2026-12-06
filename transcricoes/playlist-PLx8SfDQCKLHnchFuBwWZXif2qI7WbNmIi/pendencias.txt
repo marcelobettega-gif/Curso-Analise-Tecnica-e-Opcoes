@@ -1,7 +1,6 @@
-2 de 17 transcrições disponíveis.
+3 de 17 transcrições disponíveis.
 Lote pausado. O TubeTranscript exibiu uma prévia e solicitou a extensão.
-003 | https://www.youtube.com/watch?v=fIozJwtIPSI | 003_fIozJwtIPSI.txt | O TubeTranscript exibiu uma prévia e solicitou a extensão.
-004 | https://www.youtube.com/watch?v=_vvBqyN-TL4 | 004__vvBqyN-TL4.txt | Aguardando TXT.
+004 | https://www.youtube.com/watch?v=_vvBqyN-TL4 | 004__vvBqyN-TL4.txt | O TubeTranscript exibiu uma prévia e solicitou a extensão.
 005 | https://www.youtube.com/watch?v=sL61aZVj7DQ | 005_sL61aZVj7DQ.txt | Aguardando TXT.
 006 | https://www.youtube.com/watch?v=WNmN2rT_2IM | 006_WNmN2rT_2IM.txt | Aguardando TXT.
 007 | https://www.youtube.com/watch?v=4tjA4Qqb5T4 | 007_4tjA4Qqb5T4.txt | Aguardando TXT.
